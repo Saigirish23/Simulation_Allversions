@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/self_test
+
+Name: self_test
+Description: Description of self_test
+Version: 1.12.1
+Cflags: -I/home/b24me1066/ros1_noetic_ws/src/diagnostics/self_test/include
+Libs: -L${prefix}/lib 
+Requires: diagnostic_msgs diagnostic_updater roscpp

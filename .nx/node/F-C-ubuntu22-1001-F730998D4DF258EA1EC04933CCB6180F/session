@@ -1,0 +1,34 @@
+
+NXAGENT - Version 9.2.18
+
+Copyright (C) 2001, 2025 NoMachine.
+See http://www.nomachine.com/ for more information.
+
+Session: Starting session at Tue Dec  2 17:39:30 2025.
+Info: Agent running with pid 8082.
+Info: Slave server running with pid 8109.
+Info: Display running with pid 8111.
+Info: Listening to slave connections on port 12001.
+Info: Audio server started with pid 8136.
+Info: Audio client started with pid 8137.
+8082 8128 2025-12-02 17:39:30 452.846 SlaveParser/SlaveConfigParser: ERROR! Authentication cookie '2A9A17FE9BEC7FD8D4FCDDCFD1A22292' doesn't match '7aa6a19d8002f041946de57bfa2ffec2'.
+Error: Authentication cookie '2A9A17FE9BEC7FD8D4FCDDCFD1A22292' doesn't match '7aa6a19d8002f041946de57bfa2ffec2'.
+8082 8128 2025-12-02 17:39:30 452.877 SlaveConfigSession/Threadable: WARNING! Aborting threadable 0x7250a8019590.
+8082 8128 2025-12-02 17:39:30 452.884 SlaveConfigSession/Threadable: WARNING! Error is 22, 'Invalid argument'.
+8082 8128 2025-12-02 17:39:30 452.890 SlaveConfigSession/Threadable: WARNING! Threadable 0x7250a8019590 aborted.
+8082 8128 2025-12-02 17:39:30 452.893 SlaveConfigSession/Threadable: WARNING! Setting error in threadable 0x7250a8019590.
+8082 8128 2025-12-02 17:39:30 452.897 SlaveConfigSession/Threadable: WARNING! Restoring context from threadable 0x7250a8019590.
+Info: Display server started with pid 8142.
+"The XKEYBOARD keymap compiler (nxkb) reports:"
+"> "Warning:          Unsupported high keycode 372 for name <I372> ignored
+"> "                  X11 cannot support keycodes above 255.
+"> "                  This warning only shows for the first high keycode.
+"Errors from nxkb are not fatal to the X server"
+Session: Session started at Tue Dec  2 17:39:30 2025.
+"The XKEYBOARD keymap compiler (nxkb) reports:"
+"> "Warning:          Unsupported high keycode 372 for name <I372> ignored
+"> "                  X11 cannot support keycodes above 255.
+"> "                  This warning only shows for the first high keycode.
+"Errors from nxkb are not fatal to the X server"
+Session: Terminating session at Tue Dec  2 17:44:46 2025.
+Session: Session terminated at Tue Dec  2 17:44:46 2025.

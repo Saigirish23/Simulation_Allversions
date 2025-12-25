@@ -1,0 +1,9 @@
+# Save Checkpoint Service
+int32 waypoint_index     # Current waypoint index
+float32 elapsed_time     # Elapsed mission time
+string[] completed_racks # List of completed rack IDs
+int32 total_qr_count     # Total QR codes detected
+---
+bool success             # True if checkpoint saved
+string checkpoint_file   # Path to checkpoint file
+string message           # Status message

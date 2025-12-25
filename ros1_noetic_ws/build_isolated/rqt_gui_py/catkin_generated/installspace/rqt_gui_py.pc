@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: rqt_gui_py
+Description: Description of rqt_gui_py
+Version: 0.5.5
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

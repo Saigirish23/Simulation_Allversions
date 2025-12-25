@@ -1,0 +1,1507 @@
+================================================================================
+                    AUTONOMOUS WAREHOUSE ROBOT
+                        USER MANUAL v1.0
+================================================================================
+
+Date: December 2025
+Robot Type: Differential Drive Mobile Robot with Vertical Camera System
+Platform: ROS 2 Humble
+
+================================================================================
+TABLE OF CONTENTS
+================================================================================
+
+1. OVERVIEW
+2. SPECIFICATIONS
+3. MECHANICAL COMPONENTS
+4. ELECTRONICS & ELECTRICAL COMPONENTS
+5. SETUP GUIDE
+6. OPERATIONAL PROCEDURES
+7. TROUBLESHOOTING
+8. MAINTENANCE
+9. SAFETY GUIDELINES
+
+================================================================================
+1. OVERVIEW
+================================================================================
+
+This autonomous mobile robot is designed for warehouse inventory management
+and QR code scanning applications. It features:
+
+- Differential drive mobility system
+- 360-degree LiDAR for SLAM and navigation
+- Vertical camera slider (1.5m height) for multi-level scanning
+- ROS 2 Humble navigation stack integration
+- Emergency stop safety system
+- Autonomous waypoint navigation capability
+
+Primary Applications:
+- Warehouse inventory scanning
+- Autonomous rack-to-rack navigation
+- Multi-level QR code detection (0.2m - 1.5m height)
+- Real-time mapping and localization
+
+================================================================================
+2. SPECIFICATIONS
+================================================================================
+
+2.1 MECHANICAL CHASSIS FEATURES
+--------------------------------
+Dimensions:
+  - Length: < 600 mm
+  - Width: < 450 mm
+  - Height (base): ~300 mm
+  - Height (with tower): ~1800 mm
+  - Weight: < 25 kg
+
+Design Features:
+  - Low center of gravity design for stability
+  - Anti-tip base geometry
+  - 4-wheel configuration (2 driven + 2 castor)
+  - Emergency stop mechanism
+  - 1.5 m vertical tower for camera slider
+  - Aluminium extrusion frame construction
+
+2.2 PERFORMANCE SPECIFICATIONS
+--------------------------------
+Maximum Speed: 1.0 m/s
+Minimum Speed: 0.3 m/s
+Angular Velocity: 0.5 rad/s
+Positioning Accuracy: ±8 cm RMS
+Battery Runtime: ~2-3 hours (continuous operation)
+Scanning Height Range: 20 cm - 150 cm
+LiDAR Range: 0.15 m - 12 m
+Camera Resolution: 1920 x 1080 pixels
+
+2.3 OPERATING ENVIRONMENT
+--------------------------------
+Temperature: 10°C to 40°C
+Humidity: 20% - 80% (non-condensing)
+Surface: Flat indoor floors (concrete, tiles)
+Lighting: Indoor warehouse lighting (QR scanning requires adequate lighting)
+
+================================================================================
+3. MECHANICAL COMPONENTS
+================================================================================
+
+3.1 CHASSIS AND FRAME STRUCTURE
+--------------------------------
+
+20x20 Aluminium Extrusion Rod (HW016)
+  - Total Length: 4 meters
+  - Profile: 20mm x 20mm T-slot extrusion
+  - Purpose: Main chassis frame and vertical tower construction
+  - Features: Lightweight, modular, rigid structure
+  
+20mm L Corner Brackets (HW014)
+  - Quantity: 15 pieces
+  - Purpose: Stabilizes 90-degree joints in frame
+  - Material: Aluminium
+  
+GA20 Hammer Nuts (HW015)
+  - Quantity: 30 pieces
+  - Purpose: Sliding T-slot nuts for component mounting
+  - Thread: M5
+  
+Frame Assembly Notes:
+  - Base frame provides stable platform for all components
+  - Vertical tower (1.5m) constructed from extrusion rods
+  - Corner brackets reinforce critical joints
+  - Low center of gravity maintained by mounting heavy components (batteries,
+    Jetson) near base
+  - Anti-tip geometry achieved through wide wheelbase relative to height
+
+3.2 DRIVE SYSTEM
+--------------------------------
+
+Planetary Gear DC Motor with Encoder (HW004)
+  - Model: Pro-Range PG36M555 series
+  - Quantity: 2 (left wheel + right wheel)
+  - Voltage: 12V DC
+  - Built-in Encoder: Quadrature encoder for odometry
+  - Gear Ratio: Provides torque for 25kg payload
+  - Mounting: Direct shaft coupling to drive wheels
+  
+Drive Wheels
+  - Diameter: ~100-120 mm
+  - Material: Rubber for traction
+  - Configuration: Differential drive (independent left/right control)
+  
+Castor Wheels (HW017)
+  - Quantity: 2 (front or rear support)
+  - Type: Passive swivel casters
+  - Purpose: Stability without restricting steering
+  - Mounting: Low-friction bearings for smooth motion
+
+3.3 VERTICAL CAMERA SLIDER MECHANISM
+--------------------------------
+
+NEMA 17 Stepper Motor (HW005)
+  - Quantity: 1
+  - Steps per Revolution: 200 (1.8° step angle)
+  - Holding Torque: ~40 Ncm
+  - Purpose: Precise vertical camera positioning
+  - Microstepping: 1/16 via TMC2208 driver
+  
+2GT Open Timing Belt (HW012)
+  - Width: 6 mm
+  - Type: GT2 profile (2mm pitch)
+  - Length: ~3.5 meters (for 1.5m travel + wrap)
+  - Purpose: Belt-driven linear motion for camera carriage
+  
+2GT 20T Pulley (HW013)
+  - Quantity: 2
+  - Teeth: 20
+  - Bore: 5mm (stepper motor shaft)
+  - Purpose: Drive pulley (motor) + idler pulley (top of tower)
+  
+V-slot Wheels (HW010)
+  - Quantity: 4
+  - Type: Delrin/POM wheels with bearings
+  - Purpose: Linear carriage wheels running on extrusion V-groove
+  - Configuration: Camera mount plate rides smoothly on vertical rails
+
+Slider Mechanism Operation:
+  1. Stepper motor rotates drive pulley at base
+  2. Timing belt moves vertically along tower
+  3. Camera carriage attached to belt via 3D-printed bracket
+  4. V-slot wheels constrain motion to vertical axis only
+  5. Achieves 20cm - 150cm scanning range with ±2cm accuracy
+
+3.4 FASTENERS AND HARDWARE
+--------------------------------
+
+M5 Nuts & Bolts (HW020)
+  - Quantity: 30 pieces
+  - Length: Various (16mm, 25mm, 35mm)
+  - Purpose: Primary structural fasteners for frame assembly
+  
+M3 45mm Bolts (HW021)
+  - Quantity: 6 pieces
+  - Purpose: Electronics mounting, stepper motor mount
+  
+M3 10mm Bolts (HW022)
+  - Quantity: 8 pieces
+  - Purpose: PCB standoffs, sensor brackets, driver boards
+
+3.5 3D PRINTED COMPONENTS
+--------------------------------
+
+PLA Filament (HW023)
+  - Quantity: 2 kg
+  - Color: Black/Gray (for UV resistance)
+  - Purpose: Custom brackets and mounts
+  
+Printed Parts List:
+  - Camera mount carriage (attaches to timing belt)
+  - Stepper motor mounting bracket
+  - Belt tensioner mechanism
+  - LiDAR mounting ring/bracket
+  - Webcam housing with adjustable tilt
+  - Cable management clips
+  - Emergency stop button housing
+  - Battery tray holders
+  - Arduino/driver enclosure brackets
+  
+Design Files:
+  - STL files available in repository: ros_workspace/3d_models/
+  - Print Settings: 0.2mm layer height, 20% infill, PLA 210°C
+
+3.6 EMERGENCY STOP MECHANISM
+--------------------------------
+
+Emergency Stop Button (HW018)
+  - Type: Twist-release mushroom head button
+  - Quantity: 1
+  - Mounting: Top of chassis, easily accessible
+  - Wiring: Normally-closed (NC) contacts
+  - Circuit: Interrupts motor power when pressed
+  - Response Time: < 500 ms hardware cutoff
+  
+Safety Features:
+  - Mechanical latching (must be twisted to reset)
+  - Redundant software e-stop via GPIO monitoring
+  - Visible red indicator light when activated
+
+================================================================================
+4. ELECTRONICS & ELECTRICAL COMPONENTS
+================================================================================
+
+4.1 COMPUTING & PROCESSING UNITS
+--------------------------------
+
+Jetson Orin Nano Developer Kit (HW001)
+  - Manufacturer: NVIDIA
+  - Quantity: 1
+  - CPU: 6-core ARM Cortex-A78AE
+  - GPU: 1024-core NVIDIA Ampere with 32 Tensor Cores
+  - RAM: 8 GB
+  - Storage: microSD card (128 GB minimum recommended)
+  - Power: 12V DC via barrel jack or GPIO header
+  - Operating System: Ubuntu 22.04 (Jetpack 6.0)
+  - ROS Version: ROS 2 Humble
+  
+  Role:
+    - Main onboard computer running all ROS 2 nodes
+    - SLAM (slam_toolbox) processing
+    - Nav2 path planning and control
+    - Camera image processing for QR detection
+    - Real-time mission logic and waypoint navigation
+    - WebSocket server for HMI dashboard
+  
+  Connections:
+    - USB 3.0: Webcam, LiDAR, Arduino Mega
+    - GPIO: Emergency stop monitoring (optional)
+    - Ethernet: Optional remote connection
+    - Power: From battery via buck converter (12V regulated)
+
+4.2 SENSING & PERCEPTION
+--------------------------------
+
+RPLiDAR (HW002)
+  - Manufacturer: Slamtec
+  - Model: A1M8 or A2M8 (360° scanning)
+  - Quantity: 1
+  - Range: 0.15m - 12m
+  - Scan Rate: 5.5 Hz (A1) or 10 Hz (A2)
+  - Angular Resolution: 1 degree
+  - Interface: USB to Jetson
+  - Mounting: Center-top of chassis, elevated for clear 360° view
+  
+  Role:
+    - Real-time 2D laser scanning for SLAM
+    - Obstacle detection for costmap generation
+    - Dynamic object avoidance
+    - Publishes /scan topic (sensor_msgs/LaserScan)
+  
+  ROS 2 Driver: rplidar_ros package
+  Launch: Configured in warehouse_mission.launch.py
+
+1080p USB Webcam (HW011)
+  - Manufacturer: Adonis AV
+  - Resolution: 1920 x 1080 @ 30 fps
+  - Quantity: 1
+  - Interface: USB 2.0/3.0 to Jetson
+  - Mounting: On vertical slider carriage (1.5m range)
+  - Focus: Manual or fixed-focus (30cm - infinity)
+  
+  Role:
+    - QR code detection and decoding
+    - Visual inspection of rack shelves
+    - Real-time image enhancement for scanning
+    - Publishes /camera/image_raw topic
+  
+  ROS 2 Driver: cv_bridge + OpenCV
+  Processing: 95% QR detection rate with image enhancement
+
+4.3 MICROCONTROLLERS & CONTROL BOARDS
+--------------------------------
+
+Arduino Mega 2560 Rev3 (HW003)
+  - Quantity: 1
+  - Microcontroller: ATmega2560
+  - Digital I/O Pins: 54
+  - Analog Input Pins: 16
+  - PWM Pins: 15
+  - Flash Memory: 256 KB
+  - Interface: USB to Jetson (serial communication)
+  
+  Role:
+    - Low-level motor control (PWM generation for L298N drivers)
+    - Encoder pulse counting for odometry
+    - Stepper motor control via CNC shield
+    - Emergency stop signal monitoring
+    - Real-time actuation loop (100 Hz)
+  
+  Firmware: Custom ROS Serial Arduino sketch
+  Protocol: rosserial for ROS 2 communication
+  
+CNC Shield V3 (HW006)
+  - Quantity: 1
+  - Compatibility: Arduino Mega/Uno
+  - Axes: X, Y, Z, A (4-axis control)
+  - Stepper Drivers: Compatible with A4988, DRV8825, TMC2208
+  - Endstop Inputs: 6 (min/max for X/Y/Z)
+  
+  Role:
+    - Expansion board for Arduino to drive stepper motors
+    - Provides step/direction signals to TMC2208 driver
+    - Controls NEMA17 stepper for vertical camera slider
+    - Endstop inputs for homing (optional limit switches)
+  
+  Wiring:
+    - Mounts on top of Arduino Mega (stacked configuration)
+    - Power: 12V from battery via screw terminals
+    - TMC2208 driver plugs into X-axis socket
+
+TMC2208 Stepper Motor Driver (HW007)
+  - Quantity: 1
+  - Max Current: 1.4A RMS, 2A peak
+  - Microstepping: Up to 1/256 (configured to 1/16 for smooth motion)
+  - Features: Silent StealthChop mode, stallGuard
+  - Interface: Step/Dir/Enable from CNC shield
+  
+  Role:
+    - Drives NEMA17 stepper motor for camera slider
+    - Precise vertical positioning (±2 cm accuracy)
+    - Silent operation (no audible motor noise)
+  
+  Configuration:
+    - UART mode disabled (standalone operation)
+    - Current limit set via onboard potentiometer
+    - Microstepping jumpers: MS1=HIGH, MS2=HIGH (1/16 step)
+
+L298N Dual H-Bridge Motor Driver (HW008)
+  - Quantity: 2 (one for each wheel)
+  - Max Current: 2A per channel
+  - Operating Voltage: 5V - 35V (using 12V from battery)
+  - Logic Voltage: 5V (from Arduino)
+  - Channels: 2 (can drive 2 motors per board, using 1 per board for simplicity)
+  
+  Role:
+    - Drives 12V planetary gear DC motors (left and right wheels)
+    - Enables bidirectional speed and direction control
+    - PWM input from Arduino controls motor speed
+    - Enable pins for motor on/off control
+  
+  Connections:
+    - IN1, IN2: Direction control (forward/reverse)
+    - ENA: PWM speed control (0-255)
+    - OUT1, OUT2: Motor terminals
+    - 12V: Battery input
+    - 5V: Logic power from Arduino
+    - GND: Common ground
+
+4.4 ACTUATORS & MOTORS
+--------------------------------
+
+(See Section 3.2 and 3.3 for mechanical details)
+
+Motor Specifications Summary:
+  - Drive Motors (HW004): 12V DC, ~100 RPM at load, with quadrature encoders
+  - Stepper Motor (HW005): NEMA17, 1.8° step, 12V, 1.5A rated current
+  - Castor Wheels (HW017): Passive support, no actuation
+
+Encoder Specifications:
+  - Type: Quadrature optical encoders (A/B channels)
+  - Pulses per Revolution: ~360 PPR (check motor datasheet)
+  - Interface: Direct to Arduino digital pins
+  - Purpose: Odometry calculation for Nav2 localization
+
+4.5 POWER SYSTEM
+--------------------------------
+
+3S LiPo Battery (HW009)
+  - Manufacturer: Pro Range
+  - Quantity: 2
+  - Configuration: 3S (3 cells in series)
+  - Voltage: 11.1V nominal (12.6V full charge, 9.0V cutoff)
+  - Capacity: 5000 mAh - 10000 mAh (typical)
+  - Discharge Rate: 25C - 35C
+  - Connector: XT60 or Deans
+  
+  Role:
+    - Main power supply for entire robot
+    - Battery 1: Jetson Orin Nano, LiDAR, Webcam (via buck converter to 12V/5V)
+    - Battery 2: Motors, Arduino, stepper driver (motor loads)
+  
+  Battery Management:
+    - Low voltage alarm/cutoff: 9.0V (3.0V per cell)
+    - Charging: External LiPo balance charger
+    - Storage Voltage: 11.4V (3.8V per cell)
+    - Runtime: 2-3 hours typical use
+  
+  Safety:
+    - LiPo fireproof bag for storage/charging
+    - Voltage monitoring via Arduino analog input (optional)
+    - Never discharge below 3.0V per cell
+
+Power Distribution:
+  - Main power switch: Inline on battery positive lead
+  - Fuse: 20A blade fuse for overcurrent protection
+  - Buck converters: 
+      * 12V regulated output for Jetson (3A)
+      * 5V regulated output for Arduino/logic (2A)
+  - Direct 12V: Motor drivers, stepper driver (high current loads)
+
+Emergency Stop Circuit:
+  - E-stop button (HW018) interrupts motor power line
+  - Normally-closed contact in series with L298N/TMC2208 power
+  - When pressed: Motors instantly lose power, robot stops
+  - Jetson/Arduino remain powered for safe shutdown
+
+4.6 ELECTRICAL ACCESSORIES
+--------------------------------
+
+2-Pin Quick Push Electrical Connectors (HW019)
+  - Quantity: 10 pieces
+  - Type: Lever-lock wire connectors (WAGO style)
+  - Wire Gauge: 18-24 AWG
+  - Purpose: Tool-free wiring for battery, motors, LiDAR, power distribution
+  
+  Usage:
+    - Battery to power distribution
+    - Motor driver outputs to motors
+    - Power distribution to subsystems
+    - Enables quick disconnect for maintenance
+
+Additional Wiring:
+  - Silicone wire: 18 AWG for motor power, 22 AWG for signal
+  - USB cables: Type-A to Micro-B (LiDAR), Type-A to Type-B (Arduino),
+                 Type-A (Webcam)
+  - Dupont connectors: For Arduino GPIO to drivers
+  - Heat shrink tubing: Insulation and strain relief
+  - Cable ties: Cable management along frame
+
+================================================================================
+5. SETUP GUIDE
+================================================================================
+
+5.1 MECHANICAL ASSEMBLY
+--------------------------------
+
+STEP 1: Frame Construction
+  1. Cut aluminium extrusion rods to required lengths:
+     - Base frame: 4 pieces (2 x 550mm, 2 x 400mm)
+     - Vertical tower: 2 pieces (1800mm each)
+     - Cross braces: As needed
+  
+  2. Assemble base frame:
+     - Use L corner brackets (HW014) at each corner
+     - Insert GA20 hammer nuts (HW015) into T-slots before tightening
+     - Secure with M5 bolts (HW020)
+     - Ensure frame is square (measure diagonals)
+  
+  3. Attach vertical tower:
+     - Mount two 1800mm rods vertically at rear of base frame
+     - Use multiple L brackets for rigidity
+     - Add cross-brace at 900mm height for stability
+     - Verify tower is perpendicular (use level or square)
+
+STEP 2: Drive System Installation
+  1. Mount planetary gear motors (HW004):
+     - Position at center-rear of base frame
+     - Use 3D-printed motor brackets or aluminium angle brackets
+     - Secure with M3 bolts (HW021, HW022)
+     - Ensure motor shafts are parallel and level
+  
+  2. Attach drive wheels:
+     - Press-fit or set-screw coupling to motor shafts
+     - Wheels should rotate freely without wobble
+     - Check that robot sits level on flat surface
+  
+  3. Install castor wheels (HW017):
+     - Mount at front (or rear) of base frame
+     - Position symmetrically for balance
+     - Verify smooth rotation and swivel
+  
+  4. Route encoder wires:
+     - From motor encoders to Arduino
+     - Use cable ties along frame extrusion
+     - Leave slack for wheel movement
+
+STEP 3: Vertical Camera Slider Assembly
+  1. Install V-slot wheels (HW010):
+     - Mount 4 wheels on 3D-printed carriage plate
+     - Position to engage V-groove of vertical extrusion
+     - Adjust eccentric spacers for smooth motion without play
+  
+  2. Mount stepper motor (HW005):
+     - Position at base of vertical tower
+     - Use 3D-printed motor mount bracket
+     - Secure with M3 45mm bolts (HW021)
+     - Attach 20T drive pulley (HW013) to motor shaft
+  
+  3. Install idler pulley:
+     - Mount 20T pulley (HW013) at top of vertical tower
+     - Use bearing with smooth rotation
+     - Align vertically with drive pulley
+  
+  4. Install timing belt (HW012):
+     - Loop belt around drive pulley and idler pulley
+     - Attach belt to camera carriage via 3D-printed clamp
+     - Tension belt using adjustable idler mount
+     - Belt should be taut but not over-tensioned (slight deflection OK)
+  
+  5. Test slider motion:
+     - Manually rotate stepper motor shaft
+     - Camera carriage should move smoothly up and down
+     - No binding or jerking motion
+     - Full 1.5m travel range achievable
+
+STEP 4: Sensor Mounting
+  1. Mount RPLiDAR (HW002):
+     - Position at center-top of chassis
+     - Height: ~0.5m above ground
+     - Use 3D-printed LiDAR bracket
+     - Ensure 360° clear line of sight (no obstructions)
+     - Secure with M3 10mm bolts (HW022)
+  
+  2. Mount webcam (HW011):
+     - Attach to camera carriage on vertical slider
+     - Use 3D-printed camera housing with tilt adjustment
+     - Angle camera slightly downward (5-10°)
+     - Route USB cable along vertical tower with cable clips
+
+STEP 5: Electronics Mounting
+  1. Install Jetson Orin Nano (HW001):
+     - Mount on base frame (low position for center of gravity)
+     - Use plastic standoffs or 3D-printed tray
+     - Ensure adequate ventilation (fan should be unobstructed)
+     - Position for easy access to ports
+  
+  2. Install Arduino Mega (HW003):
+     - Mount near motor drivers
+     - Use M3 standoffs to secure to frame
+     - Allow space for CNC shield on top
+  
+  3. Mount CNC Shield (HW006):
+     - Stack directly onto Arduino Mega headers
+     - Insert TMC2208 driver (HW007) into X-axis socket
+     - Orient heatsink upward, driver chip facing pins
+  
+  4. Mount L298N motor drivers (HW008):
+     - Position near drive motors to minimize wire length
+     - Secure with M3 bolts or double-sided tape
+     - Ensure heatsinks have airflow
+  
+  5. Install emergency stop button (HW018):
+     - Mount on top surface of chassis
+     - Highly visible and easily reachable
+     - Route wires to motor power circuit
+
+STEP 6: Battery Installation
+  1. Position 3S LiPo batteries (HW009):
+     - Mount low and centered for balance
+     - Use battery trays or velcro straps
+     - Separate battery 1 (computing) from battery 2 (motors) if possible
+  
+  2. Install main power switch:
+     - Inline switch on battery positive lead
+     - Accessible from outside without disassembly
+
+5.2 ELECTRICAL WIRING
+--------------------------------
+
+CAUTION: Disconnect all power before wiring. Double-check polarity.
+
+WIRING DIAGRAM OVERVIEW:
+
+Battery 1 (Computing Power):
+  [3S LiPo] --(+)--> [Main Switch] --> [Buck Converter 12V] --> Jetson barrel jack
+                                    --> [Buck Converter 5V] --> Arduino 5V pin
+             --(-)----------------------> Common Ground
+
+Battery 2 (Motor Power):
+  [3S LiPo] --(+)--> [E-Stop Button] --> [L298N Driver 1] --> Left Motor
+                                      --> [L298N Driver 2] --> Right Motor
+                                      --> [CNC Shield 12V] --> TMC2208 --> Stepper
+             --(-)----------------------> Common Ground
+
+Signal Wiring:
+  - Jetson USB --> RPLiDAR (USB)
+  - Jetson USB --> Webcam (USB)
+  - Jetson USB --> Arduino Mega (USB, rosserial)
+  - Arduino PWM pins --> L298N IN1, IN2, ENA (left motor)
+  - Arduino PWM pins --> L298N IN1, IN2, ENA (right motor)
+  - Arduino digital pins --> Encoder A/B channels (left motor)
+  - Arduino digital pins --> Encoder A/B channels (right motor)
+  - CNC Shield STEP/DIR/EN --> TMC2208 driver
+  - Arduino analog pin --> Battery voltage divider (optional monitoring)
+
+STEP-BY-STEP WIRING:
+
+1. Power Distribution:
+   - Connect battery 1 positive to main switch
+   - From switch, branch to 12V buck converter input
+   - Buck converter 12V output to Jetson
+   - Buck converter 5V output to Arduino 5V pin
+   - Connect all grounds together (star ground topology)
+
+2. Motor Drivers (L298N):
+   Left Motor Driver:
+     - 12V input from battery 2 (through e-stop)
+     - 5V logic from Arduino
+     - IN1 --> Arduino Pin 5 (PWM)
+     - IN2 --> Arduino Pin 6 (PWM)
+     - ENA --> Arduino Pin 7
+     - OUT1, OUT2 --> Left motor terminals
+     - GND --> Common ground
+   
+   Right Motor Driver:
+     - 12V input from battery 2 (through e-stop)
+     - 5V logic from Arduino
+     - IN1 --> Arduino Pin 8 (PWM)
+     - IN2 --> Arduino Pin 9 (PWM)
+     - ENA --> Arduino Pin 10
+     - OUT1, OUT2 --> Right motor terminals
+     - GND --> Common ground
+
+3. Encoder Connections:
+   Left Motor Encoder:
+     - VCC --> Arduino 5V
+     - GND --> Arduino GND
+     - Channel A --> Arduino Pin 2 (interrupt pin)
+     - Channel B --> Arduino Pin 3 (interrupt pin)
+   
+   Right Motor Encoder:
+     - VCC --> Arduino 5V
+     - GND --> Arduino GND
+     - Channel A --> Arduino Pin 18 (interrupt pin)
+     - Channel B --> Arduino Pin 19 (interrupt pin)
+
+4. Stepper Motor (via CNC Shield):
+   - 12V power to CNC shield screw terminals (from battery 2, through e-stop)
+   - GND to CNC shield
+   - TMC2208 driver in X-axis socket (orientation: heatsink up)
+   - Stepper motor 4-wire to TMC2208: 2B, 2A, 1A, 1B (check motor datasheet)
+   - Arduino digital pins connected to CNC shield headers:
+       * STEP (X-axis) --> CNC shield generates from Arduino Pin 2 (reconfigure)
+       * DIR (X-axis) --> CNC shield generates from Arduino Pin 5 (reconfigure)
+       * ENABLE --> Arduino control
+
+5. Emergency Stop Circuit:
+   - E-stop button wired in series with battery 2 positive lead
+   - Normally-closed (NC) contact used
+   - When button pressed, contact opens, motor power cut
+   - Optional: E-stop signal wire to Arduino GPIO for software detection
+
+6. Sensors:
+   - RPLiDAR: USB cable from LiDAR to Jetson USB 3.0 port
+   - Webcam: USB cable from camera to Jetson USB 3.0 port
+   - Use cable ties and clips for clean routing along frame
+
+7. Verification:
+   - Use multimeter to verify voltage levels before connecting components
+   - 12V at Jetson input
+   - 5V at Arduino input
+   - 12V at motor driver inputs
+   - Check for short circuits: Disconnect loads, measure resistance to ground
+   - Ensure correct polarity on all connections
+
+5.3 SOFTWARE SETUP
+--------------------------------
+
+STEP 1: Jetson Orin Nano Initial Setup
+  1. Flash Jetpack 6.0 to microSD card (includes Ubuntu 22.04):
+     - Download Jetpack from NVIDIA website
+     - Use Etcher or dd command to write image
+     - Insert microSD card into Jetson
+  
+  2. Boot Jetson and complete initial setup:
+     - Connect monitor, keyboard, mouse
+     - Follow on-screen setup wizard
+     - Create user account
+     - Connect to WiFi network
+  
+  3. Update system:
+     $ sudo apt update
+     $ sudo apt upgrade -y
+  
+  4. Install ROS 2 Humble:
+     $ sudo apt install software-properties-common
+     $ sudo add-apt-repository universe
+     $ sudo apt update
+     $ sudo apt install curl gnupg lsb-release
+     $ sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
+     $ sudo sh -c 'echo "deb [arch=$(dpkg --print-architecture)] http://packages.ros.org/ros2/ubuntu $(lsb_release -cs) main" > /etc/apt/sources.list.d/ros2-latest.list'
+     $ sudo apt update
+     $ sudo apt install ros-humble-desktop
+     $ sudo apt install python3-argcomplete python3-colcon-common-extensions
+  
+  5. Source ROS 2 setup:
+     $ echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
+     $ source ~/.bashrc
+
+STEP 2: Install Navigation Dependencies
+  $ sudo apt install ros-humble-navigation2 ros-humble-nav2-bringup
+  $ sudo apt install ros-humble-slam-toolbox
+  $ sudo apt install ros-humble-cv-bridge
+  $ sudo apt install ros-humble-tf2-ros
+  $ sudo apt install ros-humble-rplidar-ros
+
+STEP 3: Install Python Dependencies
+  $ pip3 install opencv-python>=4.8.0
+  $ pip3 install pyzbar>=0.1.9
+  $ pip3 install numpy>=1.24.0
+  $ pip3 install PyYAML>=6.0
+  $ pip3 install aiohttp>=3.9.0
+  $ pip3 install python-socketio>=5.10.0
+  $ pip3 install aiohttp-cors>=0.7.0
+
+STEP 4: Setup Workspace
+  1. Create workspace directory:
+     $ mkdir -p ~/ros_workspace/src
+     $ cd ~/ros_workspace
+  
+  2. Copy/clone robot packages to src/ directory:
+     - warehouse_robot_bringup
+     - warehouse_navigation
+     - warehouse_scanning
+     - warehouse_msgs
+     - warehouse_hmi
+  
+  3. Build workspace:
+     $ cd ~/ros_workspace
+     $ colcon build --symlink-install
+     $ source install/setup.bash
+
+STEP 5: Arduino Setup
+  1. Install Arduino IDE on Jetson (or separate PC):
+     $ sudo apt install arduino
+  
+  2. Install rosserial library:
+     $ sudo apt install ros-humble-rosserial-arduino
+     $ sudo apt install ros-humble-rosserial
+  
+  3. Upload firmware:
+     - Open Arduino IDE
+     - File > Examples > ros_lib > HelloWorld (modify for motor control)
+     - Upload custom firmware sketch (provided in repository)
+     - Verify serial communication: $ ros2 run rosserial_arduino serial_node.py /dev/ttyACM0
+
+STEP 6: Device Permissions
+  $ sudo usermod -a -G dialout $USER
+  $ sudo chmod 666 /dev/ttyUSB0  # RPLiDAR
+  $ sudo chmod 666 /dev/ttyACM0  # Arduino
+  $ sudo chmod 666 /dev/video0   # Webcam
+  Reboot for changes to take effect.
+
+STEP 7: Network Configuration (Optional)
+  - Static IP for robot: 192.168.1.100
+  - HMI backend: Port 3001
+  - SSH server: $ sudo apt install openssh-server
+
+5.4 TESTING AND CALIBRATION
+--------------------------------
+
+TEST 1: LiDAR Verification
+  $ ros2 launch rplidar_ros view_rplidar_launch.py
+  - Expected: RViz opens showing laser scan points
+  - Verify 360° coverage, no dead zones
+  - Check scan rate: $ ros2 topic hz /scan
+
+TEST 2: Camera Verification
+  $ ros2 run image_view image_view --ros-args --remap /image:=/camera/image_raw
+  - Expected: Camera feed displays
+  - Check resolution: 1920x1080
+  - Verify frame rate: ~30 fps
+
+TEST 3: Motor Control Test
+  $ ros2 topic pub /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.2}, angular: {z: 0.0}}"
+  - Robot should move forward at 0.2 m/s
+  - Test reverse: linear.x = -0.2
+  - Test rotation: angular.z = 0.5
+  - Emergency stop: Press e-stop button, robot should stop immediately
+
+TEST 4: Encoder Odometry Test
+  $ ros2 topic echo /odom
+  - Drive robot forward 1 meter (use tape measure)
+  - Check odometry reports ~1.0m in x-axis
+  - Calibrate encoder ticks per meter if needed
+
+TEST 5: Vertical Slider Test
+  $ ros2 topic pub /slider/target_height std_msgs/msg/Float32 "data: 1.0"
+  - Camera should move to 1.0m height
+  - Test range: 0.2m to 1.5m
+  - Verify position feedback: $ ros2 topic echo /slider/height_feedback
+
+TEST 6: Navigation Stack Test
+  $ ros2 launch warehouse_robot_bringup warehouse_mission.launch.py
+  - Map server loads
+  - Localization initializes
+  - Send test goal via RViz: "2D Goal Pose"
+  - Robot should plan path and navigate autonomously
+
+5.5 FINAL INTEGRATION CHECK
+--------------------------------
+
+Checklist:
+[ ] All mechanical components securely mounted
+[ ] No loose wires or connections
+[ ] Batteries fully charged
+[ ] E-stop button tested and functional
+[ ] LiDAR spinning and publishing data
+[ ] Camera capturing images
+[ ] Motors responding to commands
+[ ] Encoders providing odometry
+[ ] Vertical slider moving smoothly
+[ ] Navigation stack launched without errors
+[ ] QR code detection tested (scan test QR codes)
+[ ] WiFi/network connectivity established
+[ ] All ROS 2 topics publishing at expected rates
+
+================================================================================
+6. OPERATIONAL PROCEDURES
+================================================================================
+
+6.1 STARTUP PROCEDURE
+--------------------------------
+
+1. Pre-Flight Checklist:
+   [ ] Inspect robot for damage or loose components
+   [ ] Verify e-stop button is released (twisted out)
+   [ ] Check battery charge levels (> 11.1V per battery)
+   [ ] Clear operating area of obstacles
+   [ ] Ensure adequate lighting for camera
+
+2. Power-On Sequence:
+   - Connect battery 1 (computing power)
+   - Wait 60 seconds for Jetson to boot
+   - Connect battery 2 (motor power) AFTER Jetson boot
+   - Verify power LEDs on all components
+
+3. SSH Login (if remote):
+   $ ssh user@192.168.1.100
+
+4. Launch ROS 2 Stack:
+   $ cd ~/ros_workspace
+   $ source install/setup.bash
+   $ ros2 launch warehouse_robot_bringup warehouse_mission.launch.py
+
+5. Verify System Health:
+   $ ros2 topic list
+   Expected topics:
+     /scan
+     /camera/image_raw
+     /odom
+     /cmd_vel
+     /map
+     /mission/status
+
+6. Start HMI Dashboard (optional):
+   Terminal 1: $ python3 ~/ros_workspace/src/warehouse_hmi/backend/ros2_bridge.py
+   Terminal 2: $ cd ~/ros_workspace/src/warehouse_hmi/frontend && npm run dev
+   Browser: http://192.168.1.100:5173
+
+6.2 MAPPING PROCEDURE
+--------------------------------
+
+To create a new map of the environment:
+
+1. Launch in mapping mode:
+   $ ros2 launch warehouse_robot_bringup warehouse_mission.launch.py mode:=mapping
+
+2. Manual teleoperation:
+   (New terminal)
+   $ ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
+3. Drive robot around area:
+   - Cover all navigable space
+   - Drive slowly (< 0.3 m/s) for best map quality
+   - Get close to walls and obstacles
+   - Complete at least 2 full loops
+
+4. Record waypoints (if needed):
+   $ ros2 run warehouse_scanning geotagging.py
+   - Drive to each rack location
+   - Press 'r' to record waypoint
+   - Verify alignment (15-25cm from rack, parallel ±5°)
+
+5. Save map:
+   $ ros2 run nav2_map_server map_saver_cli -f maps/warehouse_map
+
+6. Shutdown mapping:
+   Ctrl+C in launch terminal
+
+Files created:
+  - maps/warehouse_map.yaml (map metadata)
+  - maps/warehouse_map.pgm (occupancy grid)
+  - config/waypoints.yaml (recorded waypoints)
+
+6.3 AUTONOMOUS MISSION
+--------------------------------
+
+1. Ensure map exists:
+   $ ls maps/warehouse_map.yaml
+
+2. Launch mission:
+   $ ros2 launch warehouse_robot_bringup warehouse_mission.launch.py
+
+3. Set initial pose in RViz:
+   - Click "2D Pose Estimate"
+   - Click on map at robot's current location
+   - Drag arrow to match robot's orientation
+
+4. Mission starts automatically:
+   - Robot navigates to waypoint 1 (Rack R01)
+   - Vertical scanner activates (scans 20cm - 150cm)
+   - QR codes detected and logged
+   - Proceeds to next waypoint
+   - Repeats for all 10 racks
+
+5. Monitor progress:
+   $ ros2 topic echo /mission/status
+   
+   Fields:
+     - progress_percent: 0-100%
+     - elapsed_seconds: Mission time
+     - racks_completed: Number of racks scanned
+     - total_qr_detected: QR codes found
+
+6. Mission completion:
+   - Robot returns to home position
+   - Results saved to: scanned_qrs.json
+   - Review log for any errors
+
+6.4 MANUAL CONTROL
+--------------------------------
+
+Emergency Manual Override:
+
+1. Teleoperation:
+   $ ros2 run teleop_twist_keyboard teleop_twist_keyboard
+   
+   Keys:
+     i = forward
+     k = stop
+     , = backward
+     j = turn left
+     l = turn right
+     q/z = increase/decrease max speed
+
+2. Manual camera height control:
+   $ ros2 topic pub /slider/target_height std_msgs/msg/Float32 "data: 1.0"
+   - data: Height in meters (0.2 - 1.5)
+
+3. Single waypoint navigation:
+   $ ros2 run warehouse_navigation path_planner.py
+   - Send goal via RViz "2D Goal Pose"
+
+6.5 SHUTDOWN PROCEDURE
+--------------------------------
+
+1. Stop mission (if running):
+   - Ctrl+C in launch terminal
+   - Or press e-stop button for immediate stop
+
+2. Shutdown ROS 2 nodes:
+   $ ros2 lifecycle set /all shutdown (if supported)
+   - Or Ctrl+C in all terminal windows
+
+3. Power-Off Sequence:
+   - Disconnect battery 2 (motor power) first
+   - Wait 10 seconds
+   - Disconnect battery 1 (computing power)
+   - Jetson will shut down automatically
+
+4. Post-Operation:
+   [ ] Charge batteries (to storage voltage if not using soon)
+   [ ] Inspect robot for wear/damage
+   [ ] Clean sensors (LiDAR lens, camera lens)
+   [ ] Review mission logs
+   [ ] Backup data if needed
+
+================================================================================
+7. TROUBLESHOOTING
+================================================================================
+
+7.1 POWER ISSUES
+--------------------------------
+
+Problem: Robot does not power on
+  Cause: Dead batteries, loose connections
+  Solution:
+    1. Check battery voltage with multimeter (should be > 11.1V)
+    2. Charge batteries if voltage low
+    3. Verify main power switch is ON
+    4. Check battery connector seating
+    5. Inspect fuse (replace if blown)
+
+Problem: Jetson boots but motors don't work
+  Cause: Battery 2 not connected, e-stop pressed, motor driver failure
+  Solution:
+    1. Verify battery 2 is connected
+    2. Check e-stop button is released (twisted out)
+    3. Measure 12V at motor driver inputs
+    4. Check motor driver LED indicators (should be lit)
+    5. Test motor directly with power supply to isolate issue
+
+Problem: Random shutdowns during operation
+  Cause: Low battery voltage, loose connections, overcurrent
+  Solution:
+    1. Charge batteries fully before operation
+    2. Tighten all power connectors
+    3. Check for short circuits
+    4. Monitor battery voltage during operation (should stay > 10.5V)
+    5. Reduce motor speed if voltage sags under load
+
+7.2 SENSOR ISSUES
+--------------------------------
+
+Problem: LiDAR not spinning or no data
+  Cause: USB connection, power issue, driver not running
+  Solution:
+    1. Check USB cable connection to Jetson
+    2. Verify LiDAR power LED is on (if present)
+    3. Try different USB port
+    4. Check device permissions: $ ls -l /dev/ttyUSB*
+    5. Restart LiDAR driver: $ ros2 launch rplidar_ros rplidar_launch.py
+    6. Check for obstacles blocking LiDAR rotation
+
+Problem: Camera not detected or no image
+  Cause: USB connection, wrong device, driver issue
+  Solution:
+    1. Check USB cable connection
+    2. Verify camera device: $ ls /dev/video*
+    3. Test with simple app: $ cheese or $ ffplay /dev/video0
+    4. Check device permissions: $ sudo chmod 666 /dev/video0
+    5. Try different USB port (prefer USB 3.0)
+    6. Adjust camera focus if image blurry
+
+Problem: QR codes not detected
+  Cause: Poor lighting, incorrect focus, camera height
+  Solution:
+    1. Increase warehouse lighting
+    2. Clean camera lens
+    3. Adjust camera focus for 30cm-1m range
+    4. Verify camera tilt angle (5-10° downward)
+    5. Test QR detection with test image:
+       $ ros2 run warehouse_scanning qr_code_scanner.py
+    6. Check QR code size (minimum 5cm x 5cm recommended)
+
+7.3 MOTOR & ACTUATION ISSUES
+--------------------------------
+
+Problem: Motors not responding to commands
+  Cause: Arduino not connected, firmware issue, driver failure
+  Solution:
+    1. Check Arduino USB connection: $ ls /dev/ttyACM*
+    2. Verify Arduino power LED is on
+    3. Check motor driver power and connections
+    4. Test Arduino communication: $ ros2 topic echo /odom
+    5. Re-upload Arduino firmware if needed
+    6. Check motor power supply (12V present at drivers)
+
+Problem: Robot moves in wrong direction
+  Cause: Motor wiring reversed, encoder polarity
+  Solution:
+    1. Swap motor wires on one motor (left or right)
+    2. Or reverse in software: multiply velocity by -1
+    3. Update motor control code to correct polarity
+
+Problem: Encoders not working / odometry incorrect
+  Cause: Encoder wiring, loose connection, wrong pins
+  Solution:
+    1. Check encoder A/B channel wiring to Arduino
+    2. Verify encoder power (5V)
+    3. Test encoder pulses with oscilloscope or LED
+    4. Check Arduino interrupt pins are used (2, 3, 18, 19)
+    5. Calibrate encoder ticks per meter in software
+
+Problem: Vertical slider not moving / jerky motion
+  Cause: Belt tension, stepper driver current, wiring
+  Solution:
+    1. Check timing belt tension (should be taut)
+    2. Adjust TMC2208 current with potentiometer (measure ~0.5V = 1.4A)
+    3. Verify stepper motor wiring (4-wire: 2B, 2A, 1A, 1B)
+    4. Check for binding or obstructions on V-slot wheels
+    5. Test stepper manually: rotate motor shaft, carriage should move
+    6. Update microstepping settings if motion too coarse
+
+Problem: E-stop button not working
+  Cause: Wiring, switch failure
+  Solution:
+    1. Test button continuity with multimeter (NC contact should be closed)
+    2. Verify wiring in series with motor power
+    3. Press button and check motor power is cut
+    4. Replace button if mechanically damaged
+
+7.4 NAVIGATION ISSUES
+--------------------------------
+
+Problem: Robot won't localize on map
+  Cause: Incorrect map, bad initial pose, sensor data
+  Solution:
+    1. Verify map file loaded: $ ros2 topic echo /map --once
+    2. Set initial pose accurately in RViz
+    3. Drive robot slowly in small circle to help AMCL converge
+    4. Check LiDAR data matches map features
+    5. Re-run mapping if environment has changed significantly
+
+Problem: Robot stops mid-navigation / "stuck"
+  Cause: Obstacle in path, costmap inflation, recovery failure
+  Solution:
+    1. Check for obstacles in front of robot (clear if present)
+    2. Increase costmap clearance in nav2_params.yaml
+    3. Reduce obstacle layer inflation radius
+    4. Verify LiDAR sees obstacles: $ ros2 topic echo /scan
+    5. Restart navigation stack
+    6. If persistent, re-send goal or use manual control
+
+Problem: Robot oscillates or wobbles during navigation
+  Cause: Controller gains too high, wheel slippage
+  Solution:
+    1. Reduce DWB controller gains in nav2_params.yaml
+    2. Check for wheel slippage (increase traction or reduce speed)
+    3. Verify odometry is accurate (check encoder connections)
+    4. Reduce angular velocity limits
+
+Problem: Path planning fails
+  Cause: No valid path, incorrect map, costmap issue
+  Solution:
+    1. Check map is loaded and correct
+    2. Verify goal is in free space (not in obstacle on map)
+    3. Increase global planner tolerance
+    4. Check costmap layers are configured correctly
+    5. Try alternative planner (NavFn vs SmacPlanner)
+
+7.5 SOFTWARE / ROS 2 ISSUES
+--------------------------------
+
+Problem: ROS 2 nodes not communicating
+  Cause: Network configuration, domain ID mismatch
+  Solution:
+    1. Check ROS_DOMAIN_ID environment variable
+       $ export ROS_DOMAIN_ID=0
+    2. Verify network interface: $ ifconfig
+    3. Test topic list: $ ros2 topic list
+    4. Restart ROS 2 daemon: $ ros2 daemon stop && ros2 daemon start
+
+Problem: High CPU usage / Jetson overheating
+  Cause: Too many processes, inefficient code
+  Solution:
+    1. Monitor CPU: $ htop
+    2. Reduce camera resolution if not needed (1080p to 720p)
+    3. Lower LiDAR scan rate if possible
+    4. Disable RViz on Jetson (use remote RViz on PC)
+    5. Clean Jetson heatsink and fan
+    6. Check thermal throttling: $ cat /sys/devices/virtual/thermal/thermal_zone*/temp
+
+Problem: Mission aborts unexpectedly
+  Cause: Timeout, error condition, sensor failure
+  Solution:
+    1. Check mission logs: $ ros2 topic echo /diagnostics
+    2. Verify all sensors publishing data
+    3. Increase mission timeout in code (default 20 minutes)
+    4. Check for errors: $ ros2 topic echo /mission/status
+    5. Review checkpoint system: $ cat checkpoint.json
+
+Problem: HMI dashboard not connecting
+  Cause: Backend not running, network issue, firewall
+  Solution:
+    1. Verify backend server running: $ curl http://localhost:3001/health
+    2. Check firewall: $ sudo ufw allow 3001
+    3. Restart backend: $ python3 ros2_bridge.py
+    4. Verify WebSocket connection in browser console (F12)
+
+7.6 MECHANICAL ISSUES
+--------------------------------
+
+Problem: Robot pulling to one side
+  Cause: Unequal wheel diameter, motor speed mismatch, floor slope
+  Solution:
+    1. Measure wheel diameters (should be equal)
+    2. Calibrate motor speeds in software
+    3. Check for debris on wheels
+    4. Test on level floor
+
+Problem: Vertical slider binding or noisy
+  Cause: Belt tension, wheel alignment, debris
+  Solution:
+    1. Check timing belt alignment (not rubbing frame)
+    2. Adjust V-slot wheel eccentric spacers
+    3. Lubricate wheels with dry lube if needed
+    4. Clean extrusion V-grooves
+    5. Check for cable snagging on moving parts
+
+Problem: Excessive vibration or noise
+  Cause: Loose components, unbalanced motors, resonance
+  Solution:
+    1. Tighten all frame bolts
+    2. Check motor mounts are secure
+    3. Verify wheels are balanced
+    4. Dampen vibration with rubber mounts if needed
+
+================================================================================
+8. MAINTENANCE
+================================================================================
+
+8.1 DAILY MAINTENANCE (After Each Use)
+--------------------------------
+
+[ ] Visual inspection for damage or loose parts
+[ ] Clean LiDAR lens with microfiber cloth
+[ ] Clean camera lens
+[ ] Wipe chassis to remove dust/debris
+[ ] Check wheel treads for wear or debris
+[ ] Verify e-stop button functionality
+[ ] Charge batteries to storage voltage if not using next day
+[ ] Review mission logs for errors
+
+8.2 WEEKLY MAINTENANCE
+--------------------------------
+
+[ ] Tighten all frame bolts and fasteners
+[ ] Check timing belt tension (adjust if loose)
+[ ] Inspect V-slot wheels for wear
+[ ] Check motor encoder connections
+[ ] Clean castor wheels (remove hair/debris)
+[ ] Test all sensors (LiDAR, camera, encoders)
+[ ] Verify software updates available
+[ ] Backup important data (maps, waypoints, logs)
+
+8.3 MONTHLY MAINTENANCE
+--------------------------------
+
+[ ] Deep clean entire robot
+[ ] Inspect wiring for fraying or damage
+[ ] Check motor brushes (if applicable)
+[ ] Lubricate castor wheel bearings
+[ ] Test battery capacity (measure runtime)
+[ ] Verify all fasteners still tight
+[ ] Update firmware/software if available
+[ ] Recalibrate odometry if drift noticed
+[ ] Re-tension timing belt if needed
+[ ] Test emergency stop circuit thoroughly
+
+8.4 COMPONENT REPLACEMENT
+--------------------------------
+
+Batteries (HW009):
+  - Replace when runtime drops below 1 hour
+  - Dispose of old LiPo batteries safely (do not throw in trash)
+  - Match voltage and capacity of original
+
+Wheels:
+  - Replace when tread worn down or cracked
+  - Check for equal diameter on both drive wheels
+
+Timing Belt (HW012):
+  - Replace if teeth damaged or belt stretches
+  - Symptoms: skipping, inaccurate camera positioning
+
+V-slot Wheels (HW010):
+  - Replace when worn flat or not rolling smoothly
+  - Always replace in sets to maintain balance
+
+Stepper Motor (HW005):
+  - Replace if losing steps, overheating, or noisy
+  - Test with known good driver first
+
+Webcam (HW011):
+  - Replace if image quality degrades or USB connection unreliable
+
+8.5 SOFTWARE UPDATES
+--------------------------------
+
+1. Update ROS 2 packages:
+   $ sudo apt update
+   $ sudo apt upgrade ros-humble-*
+
+2. Update workspace:
+   $ cd ~/ros_workspace
+   $ git pull (if using version control)
+   $ colcon build
+   $ source install/setup.bash
+
+3. Update Python packages:
+   $ pip3 install --upgrade opencv-python pyzbar numpy
+
+4. Backup before major updates:
+   $ tar -czf ~/ros_workspace_backup.tar.gz ~/ros_workspace
+
+================================================================================
+9. SAFETY GUIDELINES
+================================================================================
+
+9.1 GENERAL SAFETY
+--------------------------------
+
+WARNINGS:
+- Robot weighs up to 25 kg - use proper lifting techniques
+- LiPo batteries can catch fire if damaged or mishandled
+- Moving parts can pinch - keep hands clear during operation
+- Emergency stop button must be easily accessible at all times
+- Never operate robot unsupervised in public areas
+
+PERSONAL PROTECTIVE EQUIPMENT:
+- Safety glasses recommended during maintenance
+- Closed-toe shoes required during operation
+- Gloves when handling batteries
+
+9.2 BATTERY SAFETY
+--------------------------------
+
+CAUTION: LiPo batteries are hazardous if mishandled.
+
+DO:
+- Charge batteries in fireproof LiPo bag
+- Store at storage voltage (11.4V / 3.8V per cell)
+- Inspect batteries before each use (check for puffing, damage)
+- Use proper LiPo balance charger
+- Disconnect batteries when not in use
+- Keep away from flammable materials
+
+DO NOT:
+- Over-discharge below 9.0V (3.0V per cell)
+- Overcharge above 12.6V (4.2V per cell)
+- Short circuit terminals
+- Puncture or drop batteries
+- Charge unattended
+- Use damaged or puffy batteries
+- Dispose in regular trash
+
+EMERGENCY:
+- If battery catches fire: Use Class D fire extinguisher or sand (NOT water)
+- If battery damaged: Place in salt water bucket for 24 hours, then dispose
+
+9.3 OPERATIONAL SAFETY
+--------------------------------
+
+Before Operating:
+- Ensure e-stop button is functional
+- Clear operating area of people and obstacles
+- Verify adequate lighting
+- Check battery levels
+- Test sensors before autonomous operation
+
+During Operation:
+- Keep operator within visual range of robot
+- Monitor robot motion continuously
+- Be ready to press e-stop immediately
+- Do not touch moving parts
+- Keep loose clothing/hair away from robot
+
+Emergency Stop Procedure:
+1. Press red emergency stop button (immediate power cut)
+2. Robot will stop within 0.5 seconds
+3. To resume: Twist button to release, restart system
+
+9.4 ELECTRICAL SAFETY
+--------------------------------
+
+- Disconnect all power before servicing
+- Do not short circuit batteries
+- Use proper gauge wire for current loads
+- Insulate all exposed connections
+- Check for damaged wires regularly
+- Follow proper polarity (+/- connections)
+
+9.5 REGULATORY COMPLIANCE
+--------------------------------
+
+- Robot should be operated in accordance with local safety regulations
+- Radio frequency equipment (WiFi, Bluetooth) must comply with regional standards
+- Obtain necessary permits for operation in public spaces
+- Follow OSHA guidelines if used in industrial setting
+
+================================================================================
+10. APPENDIX
+================================================================================
+
+10.1 PARTS LIST SUMMARY
+--------------------------------
+
+Computing & Sensing:
+  HW001: Jetson Orin Nano Dev Kit (1)
+  HW002: RPLiDAR (1)
+  HW011: 1080p USB Webcam (1)
+
+Controllers & Drivers:
+  HW003: Arduino Mega 2560 Rev3 (1)
+  HW006: CNC Shield V3 (1)
+  HW007: TMC2208 Stepper Driver (1)
+  HW008: L298N Motor Driver (2)
+
+Actuators:
+  HW004: Planetary Gear DC Motor with Encoder (2)
+  HW005: NEMA 17 Stepper Motor (1)
+  HW017: Castor Wheels (2)
+
+Power:
+  HW009: 3S LiPo Battery (2)
+  HW018: Emergency Stop Button (1)
+
+Transmission:
+  HW010: V-slot Wheels (4)
+  HW012: 2GT Timing Belt 6mm (1)
+  HW013: 2GT 20T Pulley 6mm (2)
+
+Frame & Hardware:
+  HW016: 20x20 Aluminium Extrusion (4 meters)
+  HW014: 20mm L Corner Brackets (15)
+  HW015: GA20 Hammer Nuts (30)
+  HW020: M5 Nuts & Bolts (30)
+  HW021: M3 45mm Bolts (6)
+  HW022: M3 10mm Bolts (8)
+  HW023: PLA Filament (2 kg)
+
+Electrical:
+  HW019: 2-Pin Quick Push Connectors (10)
+
+10.2 RECOMMENDED TOOLS
+--------------------------------
+
+Assembly:
+- Allen key set (metric: 2mm, 2.5mm, 3mm, 4mm, 5mm)
+- Screwdriver set (Phillips and flathead)
+- Wire cutters and strippers
+- Soldering iron and solder
+- Heat shrink tubing and heat gun
+- Multimeter (voltage, current, resistance)
+- Crimping tool for connectors
+- 3D printer (for brackets and mounts)
+
+Maintenance:
+- Microfiber cloths (for sensor cleaning)
+- Isopropyl alcohol (for lens cleaning)
+- Small brush (for dust removal)
+- Zip ties and velcro straps
+- Spare bolts and nuts
+
+10.3 USEFUL COMMANDS REFERENCE
+--------------------------------
+
+ROS 2 Commands:
+  $ ros2 topic list                    # List all topics
+  $ ros2 topic echo /topic_name        # View topic data
+  $ ros2 topic hz /topic_name          # Check publishing rate
+  $ ros2 node list                     # List running nodes
+  $ ros2 launch <package> <launch>     # Launch file
+  $ ros2 run <package> <node>          # Run single node
+  $ ros2 bag record -a                 # Record all topics
+
+System Monitoring:
+  $ htop                               # CPU/memory usage
+  $ jtop                               # Jetson-specific monitoring
+  $ df -h                              # Disk space
+  $ iwconfig                           # WiFi signal strength
+
+Network:
+  $ ifconfig                           # Network interfaces
+  $ ping 192.168.1.100                 # Test connectivity
+  $ ssh user@192.168.1.100             # Remote login
+
+10.4 CONTACT & SUPPORT
+--------------------------------
+
+For technical support, replacement parts, or software updates:
+
+Repository: ros_workspace (GitHub)
+Documentation: See COMPETITION_SETUP_GUIDE.md
+Firmware: Arduino sketches in /firmware directory
+3D Models: STL files in /3d_models directory
+
+Community Support:
+- ROS 2 Discourse: https://discourse.ros.org/
+- Nav2 Documentation: https://navigation.ros.org/
+- NVIDIA Jetson Forums: https://forums.developer.nvidia.com/
+
+10.5 REVISION HISTORY
+--------------------------------
+
+Version 1.0 - December 2025
+  - Initial release
+  - Robot specifications finalized
+  - Setup guide completed
+  - Troubleshooting section added
+
+================================================================================
+END OF MANUAL
+================================================================================
+
+Thank you for choosing the Autonomous Warehouse Robot platform. For the latest
+updates and community contributions, visit the project repository.
+
+Safe and happy robotics!

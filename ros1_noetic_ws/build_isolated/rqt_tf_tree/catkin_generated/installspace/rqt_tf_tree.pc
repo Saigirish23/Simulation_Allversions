@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: rqt_tf_tree
+Description: Description of rqt_tf_tree
+Version: 0.6.5
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

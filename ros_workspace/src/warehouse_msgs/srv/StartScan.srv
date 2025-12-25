@@ -1,0 +1,6 @@
+# Start Scanning Service
+string rack_id           # Rack to scan
+int32 waypoint_number    # Waypoint number for reference
+---
+bool success             # True if scan started successfully
+string message           # Status message

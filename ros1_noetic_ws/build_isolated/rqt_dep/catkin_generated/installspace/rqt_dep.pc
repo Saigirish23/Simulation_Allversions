@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: rqt_dep
+Description: Description of rqt_dep
+Version: 0.4.14
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/b24me1066/ros1_noetic_ws/devel_isolated/roslz4/setup.sh

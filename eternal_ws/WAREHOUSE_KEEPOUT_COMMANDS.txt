@@ -1,0 +1,233 @@
+================================================================================
+WAREHOUSE NAVIGATION WITH KEEPOUT FILTER - TERMINAL COMMANDS
+================================================================================
+
+UPDATED COMMANDS - USING YOUR ORIGINAL WORKFLOW + KEEPOUT FILTER
+
+All commands use your existing launch files with keepout filter integrated!
+
+================================================================================
+TERMINAL 1: GAZEBO (WAREHOUSE WORLD)
+================================================================================
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_gazebo_ros2 warehouse_launch.py
+
+What it does:
+  ✓ Launches Gazebo with warehouse world
+  ✓ Spawns SCUTTLE robot
+  ✓ Loads warehouse environment
+
+Wait for Gazebo to fully load (~10 seconds)
+
+
+================================================================================
+TERMINAL 2: LOCALIZATION + KEEPOUT FILTER (COMBINED)
+================================================================================
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_navigation2 localization_keepout_launch.py map:=/home/b24me1066/eternal_ws/maps/scuttle_slam_map.yaml
+
+What it does:
+  ✓ Map Server (loads scuttle_slam_map.yaml)
+  ✓ AMCL (localization)
+  ✓ Keepout Filter Mask Server (loads keepout_mask.yaml)
+  ✓ Costmap Filter Info Server
+  ✓ Two lifecycle managers
+
+Wait for all nodes to activate (~5 seconds)
+
+
+================================================================================
+TERMINAL 3: RVIZ (SET INITIAL POSE + VIEW KEEPOUT)
+================================================================================
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && rviz2 -d src/scuttle_navigation2/config/nav2_scuttle.rviz
+
+What to do in RViz:
+  1. Add display: /keepout_filter_mask → Map
+  2. Add display: /global_costmap/costmap → Map
+  3. Click "2D Pose Estimate" and set robot's initial pose
+  4. Verify keepout zones appear on costmap
+
+
+================================================================================
+TERMINAL 4: NAVIGATION (WITH KEEPOUT ENABLED)
+================================================================================
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_navigation2 navigation_launch.py
+
+What it does:
+  ✓ Controller Server (with keepout in local costmap)
+  ✓ Planner Server (with keepout in global costmap)
+  ✓ Behavior Server
+  ✓ BT Navigator
+  ✓ Waypoint Follower
+
+Robot will now AVOID keepout zones during navigation!
+
+
+================================================================================
+TERMINAL 5: WAYPOINT NAVIGATION (RESPECTS KEEPOUT ZONES)
+================================================================================
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && python3 ~/eternal_ws/src/scuttle_navigation2/launch/waypoint_navigator.py
+
+What it does:
+  ✓ Navigates through predefined waypoints
+  ✓ Automatically routes around keepout zones
+  ✓ Uses paths from planner that respect keepout filter
+
+
+================================================================================
+ALTERNATIVE: USE ORIGINAL LOCALIZATION (WITHOUT INTEGRATED KEEPOUT)
+================================================================================
+
+If you want to keep localization and keepout filter separate:
+
+TERMINAL 2A: LOCALIZATION ONLY
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_navigation2 localization_launch.py map:=/home/b24me1066/eternal_ws/maps/scuttle_slam_map.yaml
+
+TERMINAL 2B: KEEPOUT FILTER (NEW TERMINAL)
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_gazebo_ros2 keepout_filter.launch.py
+
+Then continue with Terminals 3, 4, 5 as above.
+
+
+================================================================================
+VERIFY KEEPOUT FILTER IS WORKING
+================================================================================
+
+Check topics are publishing:
+  ros2 topic list | grep -E "(keepout|costmap_filter)"
+
+Expected output:
+  /costmap_filter_info
+  /keepout_filter_mask
+
+Check filter info:
+  ros2 topic echo /costmap_filter_info --once
+
+Check keepout mask:
+  ros2 topic hz /keepout_filter_mask
+
+Check global costmap includes keepout:
+  ros2 topic hz /global_costmap/costmap
+
+
+================================================================================
+TESTING KEEPOUT ZONES
+================================================================================
+
+In RViz (Terminal 3):
+
+1. Set initial pose with "2D Pose Estimate"
+
+2. Try setting goal through keepout zone:
+   - Click "Nav2 Goal" or "2D Goal Pose"
+   - Click in middle of BLACK keepout area
+   - Result: Path should route AROUND the keepout zone!
+
+3. Try setting goal beyond keepout zone:
+   - Click destination on other side of keepout
+   - Result: Planner finds path avoiding keepout
+
+4. If planning fails:
+   - Goal might be inside keepout zone
+   - Try goal in WHITE (free) area
+   - Check global_costmap shows keepout as obstacles
+
+
+================================================================================
+COMPLETE STARTUP SEQUENCE (RECOMMENDED)
+================================================================================
+
+Terminal 1:
+  cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_gazebo_ros2 warehouse_launch.py
+
+Wait 10 seconds
+
+Terminal 2:
+  cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_navigation2 localization_keepout_launch.py map:=/home/b24me1066/eternal_ws/maps/scuttle_slam_map.yaml
+
+Wait 5 seconds
+
+Terminal 3:
+  cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && rviz2 -d src/scuttle_navigation2/config/nav2_scuttle.rviz
+
+In RViz: Add /keepout_filter_mask, set 2D Pose Estimate
+
+Terminal 4:
+  cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_navigation2 navigation_launch.py
+
+Wait for navigation stack to activate
+
+Terminal 5 (when ready to run mission):
+  cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && python3 ~/eternal_ws/src/scuttle_navigation2/launch/waypoint_navigator.py
+
+
+================================================================================
+WHAT'S CHANGED FROM ORIGINAL SETUP
+================================================================================
+
+✓ Terminal 2 now uses localization_keepout_launch.py instead of localization_launch.py
+  - This integrates keepout filter into localization step
+  - No need for separate keepout filter terminal
+
+✓ nav2_params.yaml updated with keepout filter in both costmaps:
+  - global_costmap has keepout filter → planning avoids keepout zones
+  - local_costmap has keepout filter → controller won't drive through keepout
+
+✓ Map path changed to scuttle_slam_map.yaml:
+  - Uses the map you created with SLAM
+  - Keepout mask overlays on this map
+
+✓ Everything else stays THE SAME:
+  - Same Terminal 1 (Gazebo warehouse)
+  - Same Terminal 3 (RViz)
+  - Same Terminal 4 (Navigation)
+  - Same Terminal 5 (Waypoint navigator)
+
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Issue: "Failed to load map yaml file"
+Solution:
+  - Check map exists: ls /home/b24me1066/eternal_ws/maps/scuttle_slam_map.yaml
+  - If missing, use warehouse_map.yaml instead in Terminal 2 command
+
+Issue: Keepout filter not working
+Solution:
+  - Verify keepout_mask.yaml and keepout_mask.pgm exist in maps/
+  - Check both files created properly with GIMP
+  - Ensure dimensions match scuttle_slam_map.pgm
+
+Issue: Navigation still goes through keepout zones
+Solution:
+  - Check /costmap_filter_info is publishing
+  - Check /keepout_filter_mask is publishing
+  - Verify nav2_params.yaml has filters enabled (already done)
+  - Restart Terminal 2 and Terminal 4
+
+Issue: Lifecycle manager errors
+Solution:
+  - Increase wait time between terminal launches
+  - Check all required nodes are running: ros2 node list
+  - Restart from Terminal 1
+
+
+================================================================================
+QUICK REFERENCE - COPY/PASTE ALL COMMANDS
+================================================================================
+
+# T1: Gazebo Warehouse
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_gazebo_ros2 warehouse_launch.py
+
+# T2: Localization + Keepout (wait 10 sec)
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_navigation2 localization_keepout_launch.py map:=/home/b24me1066/eternal_ws/maps/scuttle_slam_map.yaml
+
+# T3: RViz (wait 5 sec)
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && rviz2 -d src/scuttle_navigation2/config/nav2_scuttle.rviz
+
+# T4: Navigation (after setting initial pose in RViz)
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_navigation2 navigation_launch.py
+
+# T5: Waypoint Mission (after navigation stack ready)
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && python3 ~/eternal_ws/src/scuttle_navigation2/launch/waypoint_navigator.py
+
+================================================================================

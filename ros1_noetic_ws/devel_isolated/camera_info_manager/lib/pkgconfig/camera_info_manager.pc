@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/camera_info_manager
+
+Name: camera_info_manager
+Description: Description of camera_info_manager
+Version: 1.12.1
+Cflags: -I/home/b24me1066/ros1_noetic_ws/src/image_common/camera_info_manager/include -I/usr/include
+Libs: -L${prefix}/lib -lcamera_info_manager
+Requires: camera_calibration_parsers roscpp sensor_msgs

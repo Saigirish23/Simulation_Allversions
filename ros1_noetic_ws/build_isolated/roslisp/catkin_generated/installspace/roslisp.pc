@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: roslisp
+Description: Description of roslisp
+Version: 1.9.25
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

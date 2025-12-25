@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/visualization_msgs
+
+Name: visualization_msgs
+Description: Description of visualization_msgs
+Version: 1.13.2
+Cflags: -I/home/b24me1066/ros1_noetic_ws/devel_isolated/visualization_msgs/include
+Libs: -L${prefix}/lib 
+Requires: geometry_msgs message_runtime std_msgs

@@ -1,0 +1,18 @@
+# GIMP action-history
+
+(history-item "edit-cut" 2)
+(history-item "tools-pencil" 2)
+(history-item "edit-fill-bg" 0)
+(history-item "file-quit" 0)
+(history-item "windows-tab-position" 0)
+(history-item "file-export-as" 1)
+(history-item "dialogs-toolbox" 1)
+(history-item "tools-zoom" 0)
+(history-item "view-display-filters" 0)
+(history-item "dialogs-preferences" 0)
+(history-item "windows-recent-0001" 0)
+(history-item "windows-dock-0004" 0)
+(history-item "windows-dock-0005" 0)
+(history-item "file-save-and-close" 1)
+
+# end of action-history

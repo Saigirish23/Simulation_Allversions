@@ -1,0 +1,178 @@
+================================================================================
+QUICK FIX: KEEPOUT FILTER "MASK NOT RECEIVED" ERROR
+================================================================================
+
+The warning "Filter mask was not received" means the navigation stack started
+before the keepout filter mask server published the map.
+
+SOLUTION: Launch terminals in correct order with proper wait times.
+
+================================================================================
+CORRECTED TERMINAL SEQUENCE
+================================================================================
+
+TERMINAL 1: GAZEBO
+------------------
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_gazebo_ros2 warehouse_launch.py
+
+⏱️ WAIT 10 SECONDS
+
+
+TERMINAL 2: LOCALIZATION + KEEPOUT FILTER
+------------------------------------------
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_navigation2 localization_keepout_launch.py map:=/home/b24me1066/eternal_ws/maps/scuttle_slam_map.yaml
+
+⏱️ WAIT 10 SECONDS (Important! Wait for keepout mask to publish)
+
+Verify keepout is publishing:
+  ros2 topic hz /keepout_filter_mask
+
+You should see: "average rate: ~1.000"
+
+
+TERMINAL 3: RVIZ
+----------------
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && rviz2 -d src/scuttle_navigation2/config/nav2_scuttle.rviz
+
+Set initial pose with "2D Pose Estimate"
+
+
+TERMINAL 4: NAVIGATION (ONLY AFTER T2 FULLY READY)
+---------------------------------------------------
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_navigation2 navigation_launch.py
+
+⚠️ Make sure you waited 10 seconds after Terminal 2!
+
+
+TERMINAL 5: WAYPOINT NAVIGATION
+--------------------------------
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && python3 ~/eternal_ws/src/scuttle_navigation2/launch/waypoint_navigator.py
+
+
+================================================================================
+VERIFICATION BEFORE LAUNCHING TERMINAL 4
+================================================================================
+
+After launching Terminal 2, check these topics are publishing:
+
+# Check keepout mask is ready
+ros2 topic hz /keepout_filter_mask
+
+# Check costmap filter info is ready  
+ros2 topic echo /costmap_filter_info --once
+
+# Check map server is ready
+ros2 topic hz /map
+
+If all three are publishing, then launch Terminal 4!
+
+
+================================================================================
+ALTERNATIVE: DISABLE KEEPOUT FILTER (FOR TESTING)
+================================================================================
+
+If you want to test without keepout filter first:
+
+Option 1: Use original localization launch
+------------------------------------------
+TERMINAL 2 (alternative):
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_navigation2 localization_launch.py map:=/home/b24me1066/eternal_ws/maps/scuttle_slam_map.yaml
+
+Then skip keepout verification and proceed with Terminals 3, 4, 5
+
+
+Option 2: Temporarily disable keepout filter in nav2_params.yaml
+-----------------------------------------------------------------
+Edit: src/scuttle_navigation2/config/nav2_params.yaml
+
+Find in global_costmap section:
+  keepout_filter:
+    enabled: True
+
+Change to:
+  keepout_filter:
+    enabled: False
+
+Do the same for local_costmap section, then rebuild:
+  cd ~/eternal_ws && source /opt/ros/humble/setup.bash && colcon build --packages-select scuttle_navigation2 --symlink-install
+
+
+================================================================================
+WHY THE ERROR HAPPENS
+================================================================================
+
+The keepout filter subscribes to two topics:
+  1. /keepout_filter_mask (the map with keepout zones)
+  2. /costmap_filter_info (metadata about the filter)
+
+When navigation_launch.py starts, it immediately activates the costmaps which
+try to subscribe to these topics. If Terminal 2 hasn't finished publishing
+these topics yet, you get the warning.
+
+The filter will keep waiting and will work once the topics appear, but it's
+better to ensure proper startup order.
+
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Issue: Still getting "mask not received" warnings
+Solution:
+  1. Kill Terminal 4 (Ctrl+C)
+  2. In Terminal 2, verify: ros2 topic hz /keepout_filter_mask
+  3. Wait until you see "average rate: ~1.000"
+  4. Then relaunch Terminal 4
+
+Issue: keepout_filter_mask_server fails to start
+Solution:
+  - Check: ls /home/b24me1066/eternal_ws/maps/keepout_mask.yaml
+  - Check: ls /home/b24me1066/eternal_ws/maps/keepout_mask.pgm
+  - If files missing, create them first (see GIMP instructions)
+
+Issue: Terminal 2 shows lifecycle errors
+Solution:
+  - Make sure Terminal 1 (Gazebo) is fully loaded first
+  - Wait 10 seconds after Terminal 1 before launching Terminal 2
+  - Check /tf is publishing: ros2 topic hz /tf
+
+
+================================================================================
+RECOMMENDED WAIT TIMES
+================================================================================
+
+Terminal 1 → Wait 10 seconds  → Terminal 2
+Terminal 2 → Wait 10 seconds  → Verify topics → Terminal 3
+Terminal 3 → Set initial pose → Terminal 4
+Terminal 4 → Wait for "ready" → Terminal 5
+
+Total startup time: ~30-40 seconds for full system
+
+
+================================================================================
+COPY-PASTE COMMANDS WITH CORRECT TIMING
+================================================================================
+
+# T1: Gazebo
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_gazebo_ros2 warehouse_launch.py
+
+# ⏱️ WAIT 10 SECONDS ⏱️
+
+# T2: Localization + Keepout
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_navigation2 localization_keepout_launch.py map:=/home/b24me1066/eternal_ws/maps/scuttle_slam_map.yaml
+
+# ⏱️ WAIT 10 SECONDS ⏱️
+# VERIFY: ros2 topic hz /keepout_filter_mask
+
+# T3: RViz
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && rviz2 -d src/scuttle_navigation2/config/nav2_scuttle.rviz
+
+# Set 2D Pose Estimate in RViz
+
+# T4: Navigation (ONLY after keepout_filter_mask is publishing)
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_navigation2 navigation_launch.py
+
+# T5: Waypoint Mission
+cd ~/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && python3 ~/eternal_ws/src/scuttle_navigation2/launch/waypoint_navigator.py
+
+================================================================================

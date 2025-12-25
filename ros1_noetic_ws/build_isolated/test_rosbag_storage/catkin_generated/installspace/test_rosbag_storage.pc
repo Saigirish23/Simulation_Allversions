@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: test_rosbag_storage
+Description: Description of test_rosbag_storage
+Version: 1.17.4
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

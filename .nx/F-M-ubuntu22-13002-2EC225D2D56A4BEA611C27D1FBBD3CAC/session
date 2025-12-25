@@ -1,0 +1,8 @@
+Info: Slave server running with pid 2004.
+Info: Listening to slave connections on port 25002.
+Info: Starting NoMachine Monitor version '9.2.18'.
+Info: Loaded translation files for 'English'.
+1969 1969 2025-12-05 10:49:52 322.755 OsDetect: Setting os type to 'Ubuntu'.
+1969 1969 2025-12-05 10:49:52 322.780 Main: Creating a new connection monitor.
+1969 1969 2025-12-05 10:49:52 831.182 MonitorService: Enabled drag and drop feature.
+Info: Server subscription reported as 'valid'.

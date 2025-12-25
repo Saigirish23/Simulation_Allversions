@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: test_rosservice
+Description: Description of test_rosservice
+Version: 1.17.4
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,141 @@
+waypoints:
+- id: 1
+  name: Rack R01
+  rack_id: R01
+  x: 0.2239555832764734
+  y: 3.3200704623081525
+  z: 0.0
+  yaw: 0.040902358506220246
+  validation:
+    front_wheel_distance: 0.18937875080108643
+    base_link_distance: 0.4013787508010864
+    parallel_angle_deg: 2.3435325145374426
+    obstacle_clearance: 0.49206873774528503
+    timestamp: '2025-12-03T20:33:54.644613'
+    operator_notes: North wall waypoint 1 - lateral distance to rack
+- id: 2
+  name: Rack R02
+  rack_id: R02
+  x: 0.8002117543521655
+  y: 3.339950349643589
+  z: 0.0
+  yaw: 0.02801746211573422
+  validation:
+    front_wheel_distance: 0.0
+    base_link_distance: 0.0
+    parallel_angle_deg: 1.6052823318992449
+    obstacle_clearance: 1.5596059560775757
+    timestamp: '2025-12-03T20:34:00.930077'
+    operator_notes: North wall waypoint 2 - lateral distance to rack
+- id: 3
+  name: Rack R03
+  rack_id: R03
+  x: 1.3675597235730983
+  y: 3.3733386246429307
+  z: 0.0
+  yaw: 0.029110706596754667
+  validation:
+    front_wheel_distance: 0.16417307901382447
+    base_link_distance: 0.37617307901382446
+    parallel_angle_deg: 1.6679206266376865
+    obstacle_clearance: 2.2736077308654785
+    timestamp: '2025-12-03T20:34:06.424558'
+    operator_notes: North wall waypoint 3 - lateral distance to rack
+- id: 4
+  name: Rack R04
+  rack_id: R04
+  x: 2.0256510415581177
+  y: 3.3847870256966557
+  z: 0.0
+  yaw: 0.01522565177565248
+  validation:
+    front_wheel_distance: 0.0
+    base_link_distance: 0.0
+    parallel_angle_deg: 0.8723655870807548
+    obstacle_clearance: 0.8838563561439514
+    timestamp: '2025-12-03T20:34:12.843920'
+    operator_notes: North wall waypoint 4 - lateral distance to rack
+- id: 5
+  name: Rack R05
+  rack_id: R05
+  x: 1.9906685799361732
+  y: 3.53821888741076
+  z: 0.0
+  yaw: -1.5004348456917533
+  validation:
+    front_wheel_distance: 0.24708519625663758
+    base_link_distance: 0.4590851962566376
+    parallel_angle_deg: 4.031415907499607
+    obstacle_clearance: 0.6079088449478149
+    timestamp: '2025-12-03T20:35:41.940839'
+    operator_notes: East wall waypoint 5 - lateral distance to rack
+- id: 6
+  name: Rack R06
+  rack_id: R06
+  x: 2.0374137749834267
+  y: 2.8337970010635094
+  z: 0.0
+  yaw: -1.5084260292420368
+  validation:
+    front_wheel_distance: 0.0
+    base_link_distance: 0.0
+    parallel_angle_deg: 3.5735548167539832
+    obstacle_clearance: 1.996828556060791
+    timestamp: '2025-12-03T20:35:50.300364'
+    operator_notes: East wall waypoint 6 - lateral distance to rack
+- id: 7
+  name: Rack R07
+  rack_id: R07
+  x: 2.059936795979539
+  y: 2.345733473039158
+  z: 0.0
+  yaw: -1.5293109842708064
+  validation:
+    front_wheel_distance: 0.21641678857803345
+    base_link_distance: 0.42841678857803345
+    parallel_angle_deg: 2.3769350382849694
+    obstacle_clearance: 2.0174689292907715
+    timestamp: '2025-12-03T20:35:55.705132'
+    operator_notes: East wall waypoint 7 - lateral distance to rack
+- id: 8
+  name: Rack R08
+  rack_id: R08
+  x: 2.0919579764445366
+  y: 1.7747712824989816
+  z: 0.0
+  yaw: -1.514994709867503
+  validation:
+    front_wheel_distance: 0.0
+    base_link_distance: 0.0
+    parallel_angle_deg: 3.1971971399454304
+    obstacle_clearance: 2.0328056812286377
+    timestamp: '2025-12-03T20:36:01.929809'
+    operator_notes: East wall waypoint 8 - lateral distance to rack
+- id: 9
+  name: Rack R09
+  rack_id: R09
+  x: 2.1357079456666126
+  y: 1.1728350886336536
+  z: 0.0
+  yaw: -1.5663701714022558
+  validation:
+    front_wheel_distance: 0.18912581849098206
+    base_link_distance: 0.40112581849098206
+    parallel_angle_deg: 0.25360002346738497
+    obstacle_clearance: 2.047703504562378
+    timestamp: '2025-12-03T20:36:15.533541'
+    operator_notes: East wall waypoint 9 - lateral distance to rack
+- id: 10
+  name: Rack R10
+  rack_id: R10
+  x: 2.16119905469597
+  y: 0.4174330016225363
+  z: 0.0
+  yaw: -1.5250636895796337
+  validation:
+    front_wheel_distance: 0.0
+    base_link_distance: 0.0
+    parallel_angle_deg: 2.620287098437487
+    obstacle_clearance: 0.5105527639389038
+    timestamp: '2025-12-03T20:37:13.115837'
+    operator_notes: East wall waypoint 10 - lateral distance to rack

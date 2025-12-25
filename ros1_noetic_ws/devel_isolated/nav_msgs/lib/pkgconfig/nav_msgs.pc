@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/nav_msgs
+
+Name: nav_msgs
+Description: Description of nav_msgs
+Version: 1.13.2
+Cflags: -I/home/b24me1066/ros1_noetic_ws/devel_isolated/nav_msgs/include
+Libs: -L${prefix}/lib 
+Requires: geometry_msgs message_runtime std_msgs actionlib_msgs

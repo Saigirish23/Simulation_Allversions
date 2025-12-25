@@ -1,0 +1,8 @@
+Info: Slave server running with pid 33582.
+Info: Listening to slave connections on port 25002.
+Info: Starting NoMachine Monitor version '9.1.24'.
+Info: Loaded translation files for 'English'.
+33570 33570 2025-12-02 17:20:16 976.130 OsDetect: Setting os type to 'Ubuntu'.
+33570 33570 2025-12-02 17:20:16 976.150 Main: Creating a new connection monitor.
+33570 33570 2025-12-02 17:20:17 115.823 MonitorService: Enabled drag and drop feature.
+33570 33570 2025-12-02 17:25:52 618.852 TrayHandler: ERROR! Could not use any notification area.

@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: genmsg
+Description: Description of genmsg
+Version: 0.6.1
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

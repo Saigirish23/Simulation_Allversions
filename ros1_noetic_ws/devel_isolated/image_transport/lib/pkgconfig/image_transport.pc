@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/image_transport
+
+Name: image_transport
+Description: Description of image_transport
+Version: 1.12.1
+Cflags: -I/home/b24me1066/ros1_noetic_ws/src/image_common/image_transport/include
+Libs: -L${prefix}/lib -limage_transport
+Requires: message_filters pluginlib rosconsole roscpp roslib sensor_msgs

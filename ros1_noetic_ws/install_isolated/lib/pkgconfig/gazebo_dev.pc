@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: gazebo_dev
+Description: Description of gazebo_dev
+Version: 2.9.3
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

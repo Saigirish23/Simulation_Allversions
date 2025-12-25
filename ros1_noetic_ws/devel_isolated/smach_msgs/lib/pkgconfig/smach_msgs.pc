@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/smach_msgs
+
+Name: smach_msgs
+Description: Description of smach_msgs
+Version: 2.5.3
+Cflags: -I/home/b24me1066/ros1_noetic_ws/devel_isolated/smach_msgs/include
+Libs: -L${prefix}/lib 
+Requires: message_runtime

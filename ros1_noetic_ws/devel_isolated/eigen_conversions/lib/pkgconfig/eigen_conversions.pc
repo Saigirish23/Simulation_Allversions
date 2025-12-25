@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/eigen_conversions
+
+Name: eigen_conversions
+Description: Description of eigen_conversions
+Version: 1.13.4
+Cflags: -I/home/b24me1066/ros1_noetic_ws/src/geometry/eigen_conversions/include -I/usr/include/eigen3
+Libs: -L${prefix}/lib -leigen_conversions -lorocos-kdl
+Requires: geometry_msgs std_msgs

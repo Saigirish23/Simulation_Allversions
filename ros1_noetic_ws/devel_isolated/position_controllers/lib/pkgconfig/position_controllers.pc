@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/position_controllers
+
+Name: position_controllers
+Description: Description of position_controllers
+Version: 0.22.0
+Cflags: -I/home/b24me1066/ros1_noetic_ws/src/ros_controllers/position_controllers/include
+Libs: -L${prefix}/lib -lposition_controllers
+Requires: forward_command_controller hardware_interface

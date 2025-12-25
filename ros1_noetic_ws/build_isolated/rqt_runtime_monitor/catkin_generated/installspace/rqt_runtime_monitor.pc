@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: rqt_runtime_monitor
+Description: Description of rqt_runtime_monitor
+Version: 0.5.10
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

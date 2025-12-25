@@ -1,0 +1,42 @@
+# System and caches
+*.deb
+*.iso
+*.zip
+*.tar.gz
+*.tgz
+*.log
+*.csv
+.cache/
+.local/
+.Trash-*
+.Trash/
+# user profiles
+.mozilla/
+.snap/
+snap/
+# vscode server and extensions
+.vscode-server/
+.vscode/
+# editor/IDE
+.idea/
+__pycache__/
+*.py[cod]
+# build/ros artifacts
+build/
+install/
+log/
+log/*
+# node
+node_modules/
+# archives and large packages
+*.7z
+*.rar
+*.bak
+# temp and system files
+*~
+*.swp
+# common large files
+ros_workspace.zip
+ros1_bridge.zip
+# exclude large package caches
+.local/share/Trash/

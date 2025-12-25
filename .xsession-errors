@@ -1,0 +1,2390 @@
+Xsession: X session started for b24me1066 at Tue Dec  2 05:19:46 PM UTC 2025
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+localuser:b24me1066 being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting USER=b24me1066
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting LD_LIBRARY_PATH=/usr/lib/mesa-diverted/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu/mesa:/usr/lib/x86_64-linux-gnu/dri:/usr/lib/x86_64-linux-gnu/gallium-pipe
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting HOME=/home/b24me1066
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting PULSE_SINK=chrome_remote_desktop_session
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting SYSTEMD_EXEC_PID=32759
+dbus-update-activation-environment: setting PULSE_STATE_PATH=/run/user/1001/crd_audio#4mUwUOyMII
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LOGNAME=b24me1066
+dbus-update-activation-environment: setting GTK_IM_MODULE=ibus
+dbus-update-activation-environment: setting JOURNAL_STREAM=8:77505
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting TERM=vt220
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting INVOCATION_ID=1ae8ed995fa2492ab19ae3609fdb454b
+dbus-update-activation-environment: setting PULSE_RUNTIME_PATH=/run/user/1001/crd_audio#4mUwUOyMII
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1001
+dbus-update-activation-environment: setting GDK_BACKEND=x11
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting LANG=en_US.UTF-8
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+dbus-update-activation-environment: setting XMODIFIERS=@im=ibus
+dbus-update-activation-environment: setting SSH_AUTH_SOCK=/tmp/chromoting.b24me1066.ssh_auth_sock
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting PULSE_CONFIG_PATH=/run/user/1001/crd_audio#4mUwUOyMII
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1001/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting QT_IM_MODULE=ibus
+dbus-update-activation-environment: setting PWD=/home/b24me1066
+dbus-update-activation-environment: setting LC_ALL=en_US.UTF-8
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_SESSION=1
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting CLUTTER_IM_MODULE=ibus
+Xsession: X session started for b24me1066 at Tue Dec  2 05:38:16 PM UTC 2025
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+localuser:b24me1066 being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting USER=b24me1066
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting LD_LIBRARY_PATH=/usr/lib/mesa-diverted/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu/mesa:/usr/lib/x86_64-linux-gnu/dri:/usr/lib/x86_64-linux-gnu/gallium-pipe
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting HOME=/home/b24me1066
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting PULSE_SINK=chrome_remote_desktop_session
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting SYSTEMD_EXEC_PID=1598
+dbus-update-activation-environment: setting PULSE_STATE_PATH=/run/user/1001/crd_audio#nG7yRE3EEL
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LOGNAME=b24me1066
+dbus-update-activation-environment: setting GTK_IM_MODULE=ibus
+dbus-update-activation-environment: setting JOURNAL_STREAM=8:11031
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting TERM=vt220
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting INVOCATION_ID=57cb5ae8d46142768f76aaf91a6bb4f8
+dbus-update-activation-environment: setting PULSE_RUNTIME_PATH=/run/user/1001/crd_audio#nG7yRE3EEL
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1001
+dbus-update-activation-environment: setting GDK_BACKEND=x11
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting LANG=en_US.UTF-8
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+dbus-update-activation-environment: setting XMODIFIERS=@im=ibus
+dbus-update-activation-environment: setting SSH_AUTH_SOCK=/tmp/chromoting.b24me1066.ssh_auth_sock
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting PULSE_CONFIG_PATH=/run/user/1001/crd_audio#nG7yRE3EEL
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1001/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting QT_IM_MODULE=ibus
+dbus-update-activation-environment: setting PWD=/home/b24me1066
+dbus-update-activation-environment: setting LC_ALL=en_US.UTF-8
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_SESSION=1
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting CLUTTER_IM_MODULE=ibus
+/usr/bin/iceauth:  creating new authority file /run/user/1001/ICEauthority
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:1834): GLib-CRITICAL **: 17:38:17.339: g_str_has_prefix: assertion 'prefix != NULL' failed
+
+(xfwm4:1834): xfwm4-WARNING **: 17:38:17.754: Another compositing manager is running on screen 0
+
+(xfsettingsd:1874): GLib-CRITICAL **: 17:38:17.833: g_str_has_prefix: assertion 'prefix != NULL' failed
+
+(xfsettingsd:1874): GLib-GObject-CRITICAL **: 17:38:17.838: g_value_get_string: assertion 'G_VALUE_HOLDS_STRING (value)' failed
+
+(xfsettingsd:1874): GLib-GObject-CRITICAL **: 17:38:17.841: g_value_get_string: assertion 'G_VALUE_HOLDS_STRING (value)' failed
+
+(xfsettingsd:1874): GLib-GObject-CRITICAL **: 17:38:17.865: g_value_get_string: assertion 'G_VALUE_HOLDS_STRING (value)' failed
+
+** (xfce4-power-manager:1902): WARNING **: 17:38:18.283: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.freedesktop.PowerManagement': no such name
+
+
+** (xfce4-power-manager:1902): WARNING **: 17:38:18.283: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.xfce.PowerManager': no such name
+
+Connection failure: Connection refused
+pa_context_connect() failed: Connection refused
+Xlib:  extension "DPMS" missing on display ":20.0".
+
+(xfce4-power-manager:1902): xfce4-power-manager-WARNING **: 17:38:18.386: Monitor is not DPMS capable
+
+** (xiccd:1948): WARNING **: 17:38:18.394: EDID is empty
+
+** (xiccd:1948): CRITICAL **: 17:38:18.407: failed to create colord device: failed to obtain org.freedesktop.color-manager.create-device auth
+
+ERROR: NVIDIA driver is not loaded
+
+
+(xfce4-power-manager:1902): GLib-GObject-WARNING **: 17:38:18.483: ../../../gobject/gsignal.c:2613: signal 'Changed' is invalid for instance '0x5d99d505c930' of type 'GDBusProxy'
+
+(xfce4-power-manager:1902): xfce4-power-manager-WARNING **: 17:38:18.513: could not map keysym 1008ffa8 to keycode
+
+
+(xfce4-power-manager:1902): xfce4-power-manager-WARNING **: 17:38:18.521: Unable to inhibit systemd sleep: GDBus.Error:org.freedesktop.DBus.Error.AccessDenied: Permission denied
+
+** (xfce4-power-manager:1902): WARNING **: 17:38:18.521: No outputs have backlight property
+
+(xfce4-power-manager:1902): xfce4-power-manager-WARNING **: 17:38:18.528: Failed to get keyboard max brightness level : GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: Object does not exist at path “/org/freedesktop/UPower/KbdBacklight”
+
+** (xfce4-screensaver:1928): WARNING **: 17:38:18.539: screensaver already running in this session
+xfce4-panel-Message: 17:38:18.678: Plugin "(null)-7" was not found and has been removed from the configuration
+
+** (wrapper-2.0:2020): WARNING **: 17:38:19.412: No outputs have backlight property
+
+(wrapper-2.0:2023): GLib-GIO-CRITICAL **: 17:38:19.428: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:2023): GLib-GIO-CRITICAL **: 17:38:19.428: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:2023): GLib-GObject-WARNING **: 17:38:19.428: invalid (NULL) pointer instance
+
+(wrapper-2.0:2023): GLib-GObject-CRITICAL **: 17:38:19.428: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:2023): Gtk-WARNING **: 17:38:19.428: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:2020): Gtk-CRITICAL **: 17:38:19.448: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:2020): xfce4-power-manager-plugin-WARNING **: 17:38:19.450: Xfce4-power-manager: The panel plugin is present, so the tray icon gets disabled.
+
+(wrapper-2.0:2020): Gtk-CRITICAL **: 17:38:19.453: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:2020): Gtk-CRITICAL **: 17:38:19.453: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:2023): Gtk-WARNING **: 17:38:19.495: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+(wrapper-2.0:2020): Gtk-CRITICAL **: 17:38:19.504: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:2017): Gtk-WARNING **: 17:38:19.513: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+(wrapper-2.0:2020): Gtk-WARNING **: 17:38:19.522: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PowerManagerButton)
+
+** (xiccd:1948): WARNING **: 17:38:52.060: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:38:52.064: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:13.715: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:13.723: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:20.070: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:20.079: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:23.633: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:23.637: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:24.535: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:24.541: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:29.819: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:29.831: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:30.928: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:30.931: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:45.591: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:45.598: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:46.610: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:39:46.614: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:40:00.706: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:40:00.708: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:44:22.236: EDID is empty
+
+** (xiccd:1948): WARNING **: 17:44:22.240: EDID is empty
+
+(xfce4-power-manager:1902): libxfce4ui-WARNING **: 17:44:46.467: ICE I/O Error
+
+(xfce4-power-manager:1902): libxfce4ui-WARNING **: 17:44:46.467: Disconnected from session manager.
+
+(xfdesktop:1893): libxfce4ui-WARNING **: 17:44:46.467: ICE I/O Error
+
+(xfdesktop:1893): libxfce4ui-WARNING **: 17:44:46.467: Disconnected from session manager.
+
+(xfce4-panel:1879): libxfce4ui-WARNING **: 17:44:46.467: ICE I/O Error
+
+(xfce4-panel:1879): libxfce4ui-WARNING **: 17:44:46.467: Disconnected from session manager.
+
+(xfsettingsd:1874): libxfce4ui-WARNING **: 17:44:46.467: ICE I/O Error
+
+(xfsettingsd:1874): libxfce4ui-WARNING **: 17:44:46.468: Disconnected from session manager.
+
+(xfwm4:1834): libxfce4ui-WARNING **: 17:44:46.467: ICE I/O Error
+
+(xfwm4:1834): libxfce4ui-WARNING **: 17:44:46.468: Disconnected from session manager.
+X connection to :20.0 broken (explicit kill or server shutdown).
+Xsession: X session started for b24me1066 at Tue Dec  2 05:52:36 PM UTC 2025
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+localuser:b24me1066 being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting USER=b24me1066
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting LD_LIBRARY_PATH=/usr/lib/mesa-diverted/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu/mesa:/usr/lib/x86_64-linux-gnu/dri:/usr/lib/x86_64-linux-gnu/gallium-pipe
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting HOME=/home/b24me1066
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting PULSE_SINK=chrome_remote_desktop_session
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting SYSTEMD_EXEC_PID=9322
+dbus-update-activation-environment: setting PULSE_STATE_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LOGNAME=b24me1066
+dbus-update-activation-environment: setting GTK_IM_MODULE=ibus
+dbus-update-activation-environment: setting JOURNAL_STREAM=8:31978
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting TERM=vt220
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting INVOCATION_ID=9b6eca3c6cad44c883d576b7a768986c
+dbus-update-activation-environment: setting PULSE_RUNTIME_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1001
+dbus-update-activation-environment: setting GDK_BACKEND=x11
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting LANG=en_US.UTF-8
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+dbus-update-activation-environment: setting XMODIFIERS=@im=ibus
+dbus-update-activation-environment: setting SSH_AUTH_SOCK=/tmp/chromoting.b24me1066.ssh_auth_sock
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting PULSE_CONFIG_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1001/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting QT_IM_MODULE=ibus
+dbus-update-activation-environment: setting PWD=/home/b24me1066
+dbus-update-activation-environment: setting LC_ALL=en_US.UTF-8
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_SESSION=1
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting CLUTTER_IM_MODULE=ibus
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:9507): xfwm4-WARNING **: 17:52:36.557: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 256 bits)).
+Connection failure: Connection refused
+pa_context_connect() failed: Connection refused
+
+** (xfce4-power-manager:9562): WARNING **: 17:52:37.086: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.freedesktop.PowerManagement': no such name
+
+
+** (xfce4-power-manager:9562): WARNING **: 17:52:37.087: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.xfce.PowerManager': no such name
+
+Xlib:  extension "DPMS" missing on display ":20.0".
+
+(xfce4-power-manager:9562): xfce4-power-manager-WARNING **: 17:52:37.131: Monitor is not DPMS capable
+
+** (xiccd:9597): WARNING **: 17:52:37.228: EDID is empty
+
+** (xiccd:9597): CRITICAL **: 17:52:37.243: failed to create colord device: failed to obtain org.freedesktop.color-manager.create-device auth
+Process already running (98:Address already in use). Exiting.
+
+** (xfce4-screensaver:9576): WARNING **: 17:52:37.320: screensaver already running in this session
+
+(xfce4-power-manager:9562): GLib-GObject-WARNING **: 17:52:37.324: ../../../gobject/gsignal.c:2613: signal 'Changed' is invalid for instance '0x5c3d7c8da920' of type 'GDBusProxy'
+
+(xfce4-power-manager:9562): xfce4-power-manager-WARNING **: 17:52:37.362: could not map keysym 1008ffa8 to keycode
+
+
+(xfce4-power-manager:9562): xfce4-power-manager-WARNING **: 17:52:37.407: Unable to inhibit systemd sleep: GDBus.Error:org.freedesktop.DBus.Error.AccessDenied: Permission denied
+
+** (xfce4-power-manager:9562): WARNING **: 17:52:37.409: No outputs have backlight property
+
+(xfce4-power-manager:9562): xfce4-power-manager-WARNING **: 17:52:37.421: Failed to get keyboard max brightness level : GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: Object does not exist at path “/org/freedesktop/UPower/KbdBacklight”
+
+(tracker-miner-fs-3:9594): Tracker-CRITICAL **: 17:52:37.830: Could not request DBus name 'org.freedesktop.Tracker3.Miner.Files': D-Bus service name:'org.freedesktop.Tracker3.Miner.Files' is already taken, perhaps the application is already running?
+
+** (wrapper-2.0:9639): WARNING **: 17:52:38.007: No outputs have backlight property
+
+(wrapper-2.0:9639): Gtk-CRITICAL **: 17:52:38.066: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:9639): Gtk-CRITICAL **: 17:52:38.070: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:9639): Gtk-CRITICAL **: 17:52:38.070: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:9640): GLib-GIO-CRITICAL **: 17:52:38.078: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:9640): GLib-GIO-CRITICAL **: 17:52:38.078: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:9640): GLib-GObject-WARNING **: 17:52:38.078: invalid (NULL) pointer instance
+
+(wrapper-2.0:9640): GLib-GObject-CRITICAL **: 17:52:38.078: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:9640): Gtk-WARNING **: 17:52:38.078: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+ERROR: NVIDIA driver is not loaded
+
+
+(wrapper-2.0:9639): Gtk-CRITICAL **: 17:52:38.125: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:9639): Gtk-WARNING **: 17:52:38.146: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PowerManagerButton)
+
+(wrapper-2.0:9638): Gtk-WARNING **: 17:52:38.158: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+(wrapper-2.0:9640): Gtk-WARNING **: 17:52:38.172: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+** (xiccd:9597): WARNING **: 17:53:13.588: EDID is empty
+
+** (xiccd:9597): WARNING **: 17:53:13.592: EDID is empty
+
+** (xiccd:9597): WARNING **: 17:53:17.071: EDID is empty
+
+** (xiccd:9597): WARNING **: 17:53:17.074: EDID is empty
+update.go:85: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/local/share/doc /usr/local/share/doc none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/local/share/doc" because it would affect the host in "/var/lib/snapd"
+update.go:85: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/gimp/2.0/help /usr/share/gimp/2.0/help none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/gimp/2.0/help" because it would affect the host in "/var/lib/snapd"
+update.go:85: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/libreoffice/help /usr/share/libreoffice/help none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/libreoffice/help" because it would affect the host in "/var/lib/snapd"
+update.go:85: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/sphinx_rtd_theme /usr/share/sphinx_rtd_theme none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/sphinx_rtd_theme" because it would affect the host in "/var/lib/snapd"
+update.go:85: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/xubuntu-docs /usr/share/xubuntu-docs none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/xubuntu-docs" because it would affect the host in "/var/lib/snapd"
+Gtk-Message: 17:53:30.273: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
+Gtk-Message: 17:53:31.579: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
+Gtk-Message: 17:53:32.626: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
+Gtk-Message: 17:53:32.860: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
+
+** (xiccd:9597): WARNING **: 17:55:54.312: EDID is empty
+
+** (xiccd:9597): WARNING **: 17:55:54.317: EDID is empty
+
+(xfce4-power-manager:9562): libxfce4ui-WARNING **: 17:55:54.871: ICE I/O Error
+
+(xfce4-power-manager:9562): libxfce4ui-WARNING **: 17:55:54.871: Disconnected from session manager.
+
+(xfce4-panel:9540): libxfce4ui-WARNING **: 17:55:54.871: ICE I/O Error
+
+(xfce4-panel:9540): libxfce4ui-WARNING **: 17:55:54.871: Disconnected from session manager.
+
+(xfdesktop:9549): libxfce4ui-WARNING **: 17:55:54.871: ICE I/O Error
+
+(xfdesktop:9549): libxfce4ui-WARNING **: 17:55:54.871: Disconnected from session manager.
+
+(xfsettingsd:9535): libxfce4ui-WARNING **: 17:55:54.871: ICE I/O Error
+
+(xfsettingsd:9535): libxfce4ui-WARNING **: 17:55:54.871: Disconnected from session manager.
+
+(xfwm4:9507): libxfce4ui-WARNING **: 17:55:54.871: ICE I/O Error
+
+(xfwm4:9507): libxfce4ui-WARNING **: 17:55:54.871: Disconnected from session manager.
+X connection to :20.0 broken (explicit kill or server shutdown).
+Xsession: X session started for b24me1066 at Tue Dec  2 05:55:55 PM UTC 2025
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+localuser:b24me1066 being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting USER=b24me1066
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting LD_LIBRARY_PATH=/usr/lib/mesa-diverted/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu/mesa:/usr/lib/x86_64-linux-gnu/dri:/usr/lib/x86_64-linux-gnu/gallium-pipe
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting HOME=/home/b24me1066
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting PULSE_SINK=chrome_remote_desktop_session
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting SYSTEMD_EXEC_PID=11145
+dbus-update-activation-environment: setting PULSE_STATE_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LOGNAME=b24me1066
+dbus-update-activation-environment: setting GTK_IM_MODULE=ibus
+dbus-update-activation-environment: setting JOURNAL_STREAM=8:36667
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting TERM=vt220
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting INVOCATION_ID=a88d4b8d26914643a9f949a9007168c0
+dbus-update-activation-environment: setting PULSE_RUNTIME_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1001
+dbus-update-activation-environment: setting GDK_BACKEND=x11
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting LANG=en_US.UTF-8
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+dbus-update-activation-environment: setting XMODIFIERS=@im=ibus
+dbus-update-activation-environment: setting SSH_AUTH_SOCK=/tmp/chromoting.b24me1066.ssh_auth_sock
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting PULSE_CONFIG_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1001/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting QT_IM_MODULE=ibus
+dbus-update-activation-environment: setting PWD=/home/b24me1066
+dbus-update-activation-environment: setting LC_ALL=en_US.UTF-8
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_SESSION=1
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting CLUTTER_IM_MODULE=ibus
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_DEFAULT_DESKTOP_SIZES=3024x1964,2560x1600,1920x1200,1512x982
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:11334): xfwm4-WARNING **: 17:55:56.148: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 256 bits)).
+
+** (xfce4-power-manager:11383): WARNING **: 17:55:56.650: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.freedesktop.PowerManagement': no such name
+
+
+** (xfce4-power-manager:11383): WARNING **: 17:55:56.651: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.xfce.PowerManager': no such name
+
+Xlib:  extension "DPMS" missing on display ":20.0".
+
+(xfce4-power-manager:11383): xfce4-power-manager-WARNING **: 17:55:56.711: Monitor is not DPMS capable
+
+** (xiccd:11418): WARNING **: 17:55:56.740: EDID is empty
+
+** (xiccd:11418): CRITICAL **: 17:55:56.754: failed to create colord device: failed to obtain org.freedesktop.color-manager.create-device auth
+
+(xfce4-power-manager:11383): GLib-GObject-WARNING **: 17:55:56.878: ../../../gobject/gsignal.c:2613: signal 'Changed' is invalid for instance '0x57d7901a0930' of type 'GDBusProxy'
+
+(xfce4-power-manager:11383): xfce4-power-manager-WARNING **: 17:55:56.919: could not map keysym 1008ffa8 to keycode
+
+
+(xfce4-power-manager:11383): xfce4-power-manager-WARNING **: 17:55:56.928: Unable to inhibit systemd sleep: GDBus.Error:org.freedesktop.DBus.Error.AccessDenied: Permission denied
+
+** (xfce4-power-manager:11383): WARNING **: 17:55:56.937: No outputs have backlight property
+
+(xfce4-power-manager:11383): xfce4-power-manager-WARNING **: 17:55:56.950: Failed to get keyboard max brightness level : GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: Object does not exist at path “/org/freedesktop/UPower/KbdBacklight”
+Process already running (98:Address already in use). Exiting.
+
+** (xfce4-screensaver:11396): WARNING **: 17:55:57.017: screensaver already running in this session
+
+(tracker-miner-fs-3:11416): Tracker-CRITICAL **: 17:55:57.292: Could not request DBus name 'org.freedesktop.Tracker3.Miner.Files': D-Bus service name:'org.freedesktop.Tracker3.Miner.Files' is already taken, perhaps the application is already running?
+
+ERROR: NVIDIA driver is not loaded
+
+
+** (wrapper-2.0:11504): WARNING **: 17:55:57.761: No outputs have backlight property
+
+(wrapper-2.0:11505): GLib-GIO-CRITICAL **: 17:55:57.764: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:11505): GLib-GIO-CRITICAL **: 17:55:57.764: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:11505): GLib-GObject-WARNING **: 17:55:57.764: invalid (NULL) pointer instance
+
+(wrapper-2.0:11505): GLib-GObject-CRITICAL **: 17:55:57.765: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:11505): Gtk-WARNING **: 17:55:57.765: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:11504): Gtk-CRITICAL **: 17:55:57.812: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:11504): Gtk-CRITICAL **: 17:55:57.813: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:11504): Gtk-CRITICAL **: 17:55:57.813: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:11504): Gtk-CRITICAL **: 17:55:57.861: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:11520): Gtk-WARNING **: 17:55:57.881: Negative content width -1 (allocation 1, extents 1x1) while allocating gadget (node button, owner XfceArrowButton)
+
+(wrapper-2.0:11504): Gtk-WARNING **: 17:55:57.884: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PowerManagerButton)
+
+(wrapper-2.0:11503): Gtk-WARNING **: 17:55:57.885: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+(wrapper-2.0:11505): Gtk-WARNING **: 17:55:57.888: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+** (xiccd:11418): WARNING **: 17:56:27.649: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:56:27.653: EDID is empty
+
+(xfce4-panel:11364): xfce4-panel-CRITICAL **: 17:56:28.647: panel-window.c:2391 (panel_window_active_window_geometry_changed): expression 'WNCK_IS_WINDOW (active_window)' failed.
+
+** (xiccd:11418): WARNING **: 17:56:47.838: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:56:47.840: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:56:48.798: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:56:48.801: EDID is empty
+
+(xfce4-display-settings:11828): Gtk-WARNING **: 17:57:10.332: Content added to the action area of a dialog using header bars
+
+(xfce4-display-settings:11828): Gtk-WARNING **: 17:57:10.332: Content added to the action area of a dialog using header bars
+
+(xfsettingsd:11359): xfsettingsd-CRITICAL **: 17:57:16.125: Failed to apply display settings
+
+** (xiccd:11418): WARNING **: 17:57:16.135: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:57:31.879: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:57:31.883: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:57:39.760: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:57:39.764: EDID is empty
+
+(xfce4-display-settings:11885): Gtk-WARNING **: 17:57:48.443: Content added to the action area of a dialog using header bars
+
+(xfce4-display-settings:11885): Gtk-WARNING **: 17:57:48.443: Content added to the action area of a dialog using header bars
+
+(xfsettingsd:11359): xfsettingsd-WARNING **: 17:57:56.027: Your screen can't handle the requested size. 6048x3780 exceeds the maximum: 3024x1964
+
+(xfsettingsd:11359): xfsettingsd-CRITICAL **: 17:57:56.027: Failed to apply display settings
+
+(xfsettingsd:11359): xfsettingsd-CRITICAL **: 17:58:00.914: Failed to apply display settings
+
+(xfsettingsd:11359): xfsettingsd-WARNING **: 17:58:12.289: Unknown mode '3024x1964 @ -nan' for output screen, aborting.
+
+(xfsettingsd:11359): xfsettingsd-WARNING **: 17:58:24.833: Your screen can't handle the requested size. 6048x3780 exceeds the maximum: 3024x1964
+
+(xfsettingsd:11359): xfsettingsd-CRITICAL **: 17:58:24.833: Failed to apply display settings
+
+(xfsettingsd:11359): xfsettingsd-WARNING **: 17:58:31.025: Your screen can't handle the requested size. 3840x2400 exceeds the maximum: 3024x1964
+
+(xfsettingsd:11359): xfsettingsd-CRITICAL **: 17:58:31.025: Failed to apply display settings
+
+** (xiccd:11418): WARNING **: 17:58:31.037: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:58:38.278: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:58:38.283: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:58:43.732: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:58:43.740: EDID is empty
+
+(xfsettingsd:11359): xfsettingsd-CRITICAL **: 17:58:52.629: Failed to apply display settings
+
+** (xiccd:11418): WARNING **: 17:58:52.640: EDID is empty
+
+(xfsettingsd:11359): xfsettingsd-WARNING **: 17:59:50.535: Unknown mode '3024x1964 @ -nan' for output screen, aborting.
+
+** (xiccd:11418): WARNING **: 17:59:55.310: EDID is empty
+
+** (xiccd:11418): WARNING **: 17:59:55.316: EDID is empty
+
+(xfsettingsd:11359): xfsettingsd-WARNING **: 17:59:58.295: Unknown mode '3024x1964 @ -nan' for output screen, aborting.
+
+** (xiccd:11418): WARNING **: 17:59:58.302: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:00:06.784: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:00:06.789: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:00:14.666: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:00:14.671: EDID is empty
+
+(xfce4-display-settings:11946): Gtk-WARNING **: 18:00:25.570: Content added to the action area of a dialog using header bars
+
+(xfce4-display-settings:11946): Gtk-WARNING **: 18:00:25.570: Content added to the action area of a dialog using header bars
+
+** (xiccd:11418): WARNING **: 18:01:22.355: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:01:22.358: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:01:23.440: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:01:23.443: EDID is empty
+
+(xfsettingsd:11359): xfsettingsd-WARNING **: 18:01:36.688: Your screen can't handle the requested size. 4536x2835 exceeds the maximum: 3024x1964
+
+(xfsettingsd:11359): xfsettingsd-CRITICAL **: 18:01:36.688: Failed to apply display settings
+
+** (xiccd:11418): WARNING **: 18:02:51.128: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:02:51.159: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:03:00.682: EDID is empty
+
+(xfsettingsd:11359): xfsettingsd-WARNING **: 18:03:08.253: Your screen can't handle the requested size. 4536x2946 exceeds the maximum: 3024x1964
+
+(xfsettingsd:11359): xfsettingsd-CRITICAL **: 18:03:08.254: Failed to apply display settings
+
+** (xiccd:11418): WARNING **: 18:03:59.368: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:03:59.373: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:04:53.811: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:04:53.818: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:06:20.281: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:06:20.282: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:08:42.005: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:08:42.183: EDID is empty
+
+** (xiccd:11418): WARNING **: 18:08:42.185: EDID is empty
+
+(xfce4-power-manager:11383): libxfce4ui-WARNING **: 18:08:42.758: ICE I/O Error
+
+(xfdesktop:11373): libxfce4ui-WARNING **: 18:08:42.758: ICE I/O Error
+
+(xfce4-power-manager:11383): libxfce4ui-WARNING **: 18:08:42.758: Disconnected from session manager.
+
+(xfdesktop:11373): libxfce4ui-WARNING **: 18:08:42.758: Disconnected from session manager.
+
+(xfce4-panel:11364): libxfce4ui-WARNING **: 18:08:42.758: ICE I/O Error
+
+(xfce4-panel:11364): libxfce4ui-WARNING **: 18:08:42.758: Disconnected from session manager.
+
+(xfsettingsd:11359): libxfce4ui-WARNING **: 18:08:42.758: ICE I/O Error
+
+(xfsettingsd:11359): libxfce4ui-WARNING **: 18:08:42.758: Disconnected from session manager.
+
+(xfwm4:11334): libxfce4ui-WARNING **: 18:08:42.758: ICE I/O Error
+
+(xfwm4:11334): libxfce4ui-WARNING **: 18:08:42.758: Disconnected from session manager.
+X connection to :20.0 broken (explicit kill or server shutdown).
+Xsession: X session started for b24me1066 at Tue Dec  2 06:08:43 PM UTC 2025
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+localuser:b24me1066 being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting USER=b24me1066
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting LD_LIBRARY_PATH=/usr/lib/mesa-diverted/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu/mesa:/usr/lib/x86_64-linux-gnu/dri:/usr/lib/x86_64-linux-gnu/gallium-pipe
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting HOME=/home/b24me1066
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting PULSE_SINK=chrome_remote_desktop_session
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting SYSTEMD_EXEC_PID=12356
+dbus-update-activation-environment: setting PULSE_STATE_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LOGNAME=b24me1066
+dbus-update-activation-environment: setting GTK_IM_MODULE=ibus
+dbus-update-activation-environment: setting JOURNAL_STREAM=8:46127
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting TERM=vt220
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting INVOCATION_ID=87ad2e0a605b4480a0036ecfdc7cbd88
+dbus-update-activation-environment: setting PULSE_RUNTIME_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1001
+dbus-update-activation-environment: setting GDK_BACKEND=x11
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting LANG=en_US.UTF-8
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+dbus-update-activation-environment: setting XMODIFIERS=@im=ibus
+dbus-update-activation-environment: setting SSH_AUTH_SOCK=/tmp/chromoting.b24me1066.ssh_auth_sock
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting PULSE_CONFIG_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1001/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting QT_IM_MODULE=ibus
+dbus-update-activation-environment: setting PWD=/home/b24me1066
+dbus-update-activation-environment: setting LC_ALL=en_US.UTF-8
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_SESSION=1
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting CLUTTER_IM_MODULE=ibus
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_DEFAULT_DESKTOP_SIZES=3024x1964,2560x1600,1920x1200,1512x982
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:12546): xfwm4-WARNING **: 18:08:44.049: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 256 bits)).
+
+(xfsettingsd:12571): xfsettingsd-CRITICAL **: 18:08:44.100: Failed to apply display settings
+
+** (xfce4-power-manager:12597): WARNING **: 18:08:44.651: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.freedesktop.PowerManagement': no such name
+
+
+** (xfce4-power-manager:12597): WARNING **: 18:08:44.652: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.xfce.PowerManager': no such name
+
+
+** (xiccd:12627): WARNING **: 18:08:44.653: EDID is empty
+Xlib:  extension "DPMS" missing on display ":20.0".
+
+(xfce4-power-manager:12597): xfce4-power-manager-WARNING **: 18:08:44.660: Monitor is not DPMS capable
+
+** (xiccd:12627): CRITICAL **: 18:08:44.673: failed to create colord device: failed to obtain org.freedesktop.color-manager.create-device auth
+
+(xfce4-power-manager:12597): GLib-GObject-WARNING **: 18:08:44.792: ../../../gobject/gsignal.c:2613: signal 'Changed' is invalid for instance '0x5aaa9404f140' of type 'GDBusProxy'
+
+(xfce4-power-manager:12597): xfce4-power-manager-WARNING **: 18:08:44.863: could not map keysym 1008ffa8 to keycode
+
+
+(xfce4-power-manager:12597): xfce4-power-manager-WARNING **: 18:08:44.870: Unable to inhibit systemd sleep: GDBus.Error:org.freedesktop.DBus.Error.AccessDenied: Permission denied
+
+** (xfce4-power-manager:12597): WARNING **: 18:08:44.870: No outputs have backlight property
+
+(xfce4-power-manager:12597): xfce4-power-manager-WARNING **: 18:08:44.885: Failed to get keyboard max brightness level : GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: Object does not exist at path “/org/freedesktop/UPower/KbdBacklight”
+
+** (xfce4-screensaver:12612): WARNING **: 18:08:44.908: screensaver already running in this session
+Process already running (98:Address already in use). Exiting.
+
+(tracker-miner-fs-3:12623): Tracker-CRITICAL **: 18:08:45.282: Could not request DBus name 'org.freedesktop.Tracker3.Miner.Files': D-Bus service name:'org.freedesktop.Tracker3.Miner.Files' is already taken, perhaps the application is already running?
+
+** (wrapper-2.0:12685): WARNING **: 18:08:45.520: No outputs have backlight property
+
+(wrapper-2.0:12685): Gtk-CRITICAL **: 18:08:45.576: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:12685): Gtk-CRITICAL **: 18:08:45.579: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:12685): Gtk-CRITICAL **: 18:08:45.580: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:12687): GLib-GIO-CRITICAL **: 18:08:45.603: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:12687): GLib-GIO-CRITICAL **: 18:08:45.603: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:12687): GLib-GObject-WARNING **: 18:08:45.603: invalid (NULL) pointer instance
+
+(wrapper-2.0:12687): GLib-GObject-CRITICAL **: 18:08:45.603: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:12687): Gtk-WARNING **: 18:08:45.603: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:12685): Gtk-CRITICAL **: 18:08:45.697: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+ERROR: NVIDIA driver is not loaded
+
+
+(wrapper-2.0:12685): Gtk-WARNING **: 18:08:45.732: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PowerManagerButton)
+
+(wrapper-2.0:12684): Gtk-WARNING **: 18:08:45.732: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+(wrapper-2.0:12687): Gtk-WARNING **: 18:08:45.732: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+** (xiccd:12627): WARNING **: 18:08:58.991: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:08:59.006: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:09:02.381: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:09:02.383: EDID is empty
+
+(xfwm4:12546): xfwm4-WARNING **: 18:17:40.706: unmanaged net_wm_state (window 0x4a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:12627): WARNING **: 18:21:02.219: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:21:02.222: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:34:52.107: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:34:52.120: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:35:23.720: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:35:23.722: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:36:08.541: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:36:08.546: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:36:28.230: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:36:28.235: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:39:02.060: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:39:02.088: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:39:13.163: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:39:13.174: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:39:25.783: EDID is empty
+
+** (xiccd:12627): WARNING **: 18:39:25.787: EDID is empty
+Gtk-Message: 18:39:30.481: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
+Gtk-Message: 18:39:31.688: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.654: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(file-roller:19643): Gtk-CRITICAL **: 18:41:55.655: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(xfwm4:12546): xfwm4-WARNING **: 18:48:05.446: unmanaged net_wm_state (window 0x5200006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 19:57:22.484: unmanaged net_wm_state (window 0x5200006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 19:57:52.465: XSync timeout for client "Gazebo" (0x5200013)
+
+(xfwm4:12546): xfwm4-WARNING **: 20:04:12.344: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:07:53.499: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:16:55.252: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:23:40.628: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:33:38.715: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:43:06.530: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:44:33.236: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:50:30.721: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:53:09.467: XSync timeout for client "Gazebo" (0x5800013)
+
+** (xiccd:12627): WARNING **: 20:59:50.972: EDID is empty
+
+** (xiccd:12627): WARNING **: 20:59:50.977: EDID is empty
+
+** (xiccd:12627): WARNING **: 13:22:59.881: EDID is empty
+
+** (xiccd:12627): WARNING **: 13:22:59.996: EDID is empty
+Gtk-Message: 13:24:08.991: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
+
+** (evince:53468): WARNING **: 13:26:52.197: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_STAMP.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_STAMP.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_STAMP.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_STAMP.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_CIRCLE, please post a bug report in Evince issue tracker (https://gitlab.gnome.org/GNOME/evince/issues) with a testcase.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_CIRCLE, please post a bug report in Evince issue tracker (https://gitlab.gnome.org/GNOME/evince/issues) with a testcase.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_STAMP.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_STAMP.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_STAMP.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.198: Unimplemented annotation: POPPLER_ANNOT_FREE_TEXT.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_STAMP.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_STAMP.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_STAMP.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_STAMP.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_CIRCLE, please post a bug report in Evince issue tracker (https://gitlab.gnome.org/GNOME/evince/issues) with a testcase.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_CIRCLE, please post a bug report in Evince issue tracker (https://gitlab.gnome.org/GNOME/evince/issues) with a testcase.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_STAMP.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+** (evince:53468): WARNING **: 13:26:52.220: Unimplemented annotation: POPPLER_ANNOT_LINE.  It is a known issue and it might be implemented in the future.
+
+(xfwm4:12546): xfwm4-WARNING **: 15:13:55.977: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:17:01.809: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:33:15.661: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:12627): WARNING **: 15:42:37.057: EDID is empty
+
+** (xiccd:12627): WARNING **: 15:42:37.064: EDID is empty
+
+** (xiccd:12627): WARNING **: 16:45:11.751: EDID is empty
+
+** (xiccd:12627): WARNING **: 16:45:11.753: EDID is empty
+
+(xfwm4:12546): xfwm4-WARNING **: 16:45:51.127: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:12627): WARNING **: 17:49:54.690: EDID is empty
+
+** (xiccd:12627): WARNING **: 17:49:54.695: EDID is empty
+
+** (xiccd:12627): WARNING **: 20:06:12.858: EDID is empty
+
+** (xiccd:12627): WARNING **: 20:06:12.861: EDID is empty
+
+(xfwm4:12546): xfwm4-WARNING **: 20:24:14.183: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:27:16.114: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:27:56.697: XSync timeout for client "Gazebo" (0x5800013)
+
+(xfwm4:12546): xfwm4-WARNING **: 20:39:59.082: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 21:05:35.267: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 21:16:58.195: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 21:19:20.900: XSync timeout for client "src/scuttle_navigation2/config/nav2_scuttle.rviz* - RViz" (0x5a00092)
+
+(xfwm4:12546): xfwm4-WARNING **: 21:19:58.354: XSync timeout for client "Gazebo" (0x5800013)
+
+(xfwm4:12546): xfwm4-WARNING **: 21:26:33.865: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 21:28:19.025: XSync timeout for client "Gazebo" (0x5800013)
+
+(xfwm4:12546): xfwm4-WARNING **: 21:44:52.523: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 21:46:38.263: XSync timeout for client "Gazebo" (0x5800013)
+
+(xfwm4:12546): xfwm4-WARNING **: 22:21:26.353: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:12627): WARNING **: 22:28:57.523: EDID is empty
+
+** (xiccd:12627): WARNING **: 22:28:57.544: EDID is empty
+
+** (xiccd:12627): WARNING **: 00:38:26.803: EDID is empty
+
+** (xiccd:12627): WARNING **: 00:38:26.820: EDID is empty
+Gtk-Message: 00:39:55.672: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
+
+(xfwm4:12546): xfwm4-WARNING **: 00:58:15.865: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 00:59:45.914: unmanaged net_wm_state (window 0x5200006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:01:02.326: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:02:32.325: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:18:14.191: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:20:04.998: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:25:15.596: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:30:40.814: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:30:41.083: unmanaged net_wm_state (window 0x6000006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:30:54.272: unmanaged net_wm_state (window 0x6000006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:33:08.394: unmanaged net_wm_state (window 0x6e00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+Killed
+
+(xfwm4:12546): xfwm4-WARNING **: 01:41:39.626: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:44:48.076: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:46:01.341: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:53:59.364: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:54:23.764: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 01:56:42.166: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 02:00:15.560: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 02:00:41.219: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:12627): WARNING **: 02:05:47.219: EDID is empty
+
+** (xiccd:12627): WARNING **: 02:05:47.225: EDID is empty
+
+** (xiccd:12627): WARNING **: 10:43:33.219: EDID is empty
+
+** (xiccd:12627): WARNING **: 10:43:33.238: EDID is empty
+
+(xfwm4:12546): xfwm4-WARNING **: 10:45:51.431: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 10:46:53.488: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 10:47:06.509: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 10:47:55.226: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 10:54:09.197: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 10:58:33.991: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 10:59:28.689: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:05:32.611: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:10:31.607: unmanaged net_wm_state (window 0x5000006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:13:56.546: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:25:23.124: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:26:12.140: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:31:22.383: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:36:14.743: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:41:15.310: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:43:20.419: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:47:07.303: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:47:45.392: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:51:01.382: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:54:20.926: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 11:56:48.346: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 12:00:55.485: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 12:04:05.099: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 12:05:19.005: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 12:17:03.791: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 12:18:38.091: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 12:24:17.324: unmanaged net_wm_state (window 0x5000006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 12:26:02.319: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 12:29:13.942: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 12:32:50.099: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 12:37:19.222: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:12627): WARNING **: 12:43:56.366: EDID is empty
+
+** (xiccd:12627): WARNING **: 12:43:56.368: EDID is empty
+
+** (xiccd:12627): WARNING **: 14:13:25.208: EDID is empty
+
+** (xiccd:12627): WARNING **: 14:13:25.246: EDID is empty
+
+(xfwm4:12546): xfwm4-WARNING **: 14:52:47.358: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 14:54:34.064: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:03:32.618: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:03:48.449: XSync timeout for client "Gazebo" (0x5a00013)
+
+(xfwm4:12546): xfwm4-WARNING **: 15:05:56.015: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:07:52.458: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:10:30.574: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:20:01.727: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:30:52.279: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:31:31.920: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:43:12.262: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:44:45.388: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:45:20.151: XSync timeout for client "Gazebo" (0x5a00013)
+
+(xfwm4:12546): xfwm4-WARNING **: 15:53:22.090: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:53:55.812: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 15:59:30.800: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 16:01:36.470: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 16:03:26.494: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:12627): WARNING **: 16:10:59.281: EDID is empty
+
+** (xiccd:12627): WARNING **: 16:10:59.291: EDID is empty
+
+** (xiccd:12627): WARNING **: 17:02:28.052: EDID is empty
+
+** (xiccd:12627): WARNING **: 17:02:28.058: EDID is empty
+
+(xfwm4:12546): xfwm4-WARNING **: 17:20:12.480: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 17:20:50.107: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 17:21:37.582: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 17:28:26.893: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 18:15:59.245: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 18:22:44.042: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 18:29:43.439: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 18:33:45.000: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 18:58:31.049: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 19:04:57.487: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+Gazebo multi-robot simulator, version 11.10.2
+Copyright (C) 2012 Open Source Robotics Foundation.
+Released under the Apache 2 License.
+http://gazebosim.org
+
+[1;31m[Err] [Plugin.hh:212] [0m[1;31mFailed to load plugin libgazebo_ros_init.so: libgazebo_ros_init.so: cannot open shared object file: No such file or directory
+[0m[1;31m[Err] [Plugin.hh:212] [0m[1;31mFailed to load plugin libgazebo_ros_factory.so: libgazebo_ros_factory.so: cannot open shared object file: No such file or directory
+[0m[1;31m[Err] [Plugin.hh:212] [0m[1;31mFailed to load plugin libgazebo_ros_force_system.so: libgazebo_ros_force_system.so: cannot open shared object file: No such file or directory
+[0m[1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:11345[0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m10.190.0.2[0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mLoading world file [[0m[1;32m/home/b24me1066/eternal_ws/install/scuttle_gazebo_ros2/share/scuttle_gazebo_ros2/worlds/warehouse.world[0m[1;32m][0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;33m[Wrn] [ModelDatabase.cc:340] [0m[1;33mGetting models from[[0m[1;33mhttp://models.gazebosim.org/[0m[1;33m]. This may take a few seconds.
+[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [MeshShape.cc:64] [0m[1;31mFailed to find mesh file [[0m[1;31mmodel://rack/rack.stl[0m[1;31m][0m[1;31m
+[0m[1;31m[0m[1;31m[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [MeshShape.cc:64] [0m[1;31mFailed to find mesh file [[0m[1;31mmodel://rack/rack.stl[0m[1;31m][0m[1;31m
+[0m[1;31m[0m[1;31m[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [MeshShape.cc:64] [0m[1;31mFailed to find mesh file [[0m[1;31mmodel://rack/rack.stl[0m[1;31m][0m[1;31m
+[0m[1;31m[0m[1;31m[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [MeshShape.cc:64] [0m[1;31mFailed to find mesh file [[0m[1;31mmodel://rack/rack.stl[0m[1;31m][0m[1;31m
+[0m[1;31m[0m[1;31m[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [MeshShape.cc:64] [0m[1;31mFailed to find mesh file [[0m[1;31mmodel://rack/rack.stl[0m[1;31m][0m[1;31m
+[0m[1;31m[0m[1;31m[0m
+(xfwm4:12546): xfwm4-WARNING **: 19:13:51.228: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+Killed
+
+(xfwm4:12546): xfwm4-WARNING **: 19:14:24.284: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 19:25:39.806: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 19:26:08.183: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 19:34:29.773: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:12627): WARNING **: 19:51:20.993: EDID is empty
+
+** (xiccd:12627): WARNING **: 19:51:20.996: EDID is empty
+
+** (xiccd:12627): WARNING **: 20:36:18.434: EDID is empty
+
+** (xiccd:12627): WARNING **: 20:36:18.445: EDID is empty
+
+(xfwm4:12546): xfwm4-WARNING **: 20:39:04.457: unmanaged net_wm_state (window 0x6200006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:41:00.286: unmanaged net_wm_state (window 0x6200006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:45:55.630: unmanaged net_wm_state (window 0x6200006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:49:07.550: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 20:52:30.883: XSync timeout for client "Gazebo" (0x5a00013)
+
+(xfwm4:12546): xfwm4-WARNING **: 20:54:42.484: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:12627): WARNING **: 21:01:15.260: EDID is empty
+
+** (xiccd:12627): WARNING **: 21:01:15.262: EDID is empty
+
+** (xiccd:12627): WARNING **: 21:21:35.292: EDID is empty
+
+** (xiccd:12627): WARNING **: 21:21:35.344: EDID is empty
+
+(xfwm4:12546): xfwm4-WARNING **: 21:23:15.807: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 21:24:16.476: XSync timeout for client "Gazebo" (0x5400013)
+
+(xfwm4:12546): xfwm4-WARNING **: 21:27:33.995: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 21:30:04.107: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 21:34:31.291: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 21:35:12.853: XSync timeout for client "b24me1066@ubuntu22: ~" (0x4c2ff33)
+
+(xfwm4:12546): xfwm4-WARNING **: 21:41:34.548: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 21:57:22.832: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 22:01:47.289: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 22:05:07.045: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 22:10:31.379: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 22:26:52.668: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 22:31:40.415: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 22:33:51.349: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:12546): xfwm4-WARNING **: 22:43:12.197: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:12627): WARNING **: 23:16:48.534: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:16:48.541: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:26:33.410: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:26:33.424: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:39:10.145: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:39:10.147: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:40:34.972: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:40:34.993: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:40:37.057: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:40:37.060: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:40:47.861: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:40:47.864: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:41:13.684: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:41:13.691: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:41:14.690: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:41:14.692: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:41:35.817: EDID is empty
+
+** (xiccd:12627): WARNING **: 23:41:35.822: EDID is empty
+
+** (xiccd:12627): WARNING **: 01:35:04.819: EDID is empty
+
+** (xiccd:12627): WARNING **: 01:35:04.827: EDID is empty
+
+** (xiccd:12627): WARNING **: 01:45:43.469: EDID is empty
+
+** (xiccd:12627): WARNING **: 01:45:43.472: EDID is empty
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 04:07:05.186: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 04:09:22.983: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 04:21:27.006: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 04:29:34.658: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 04:37:48.895: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 04:55:53.560: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 05:11:49.588: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 05:17:20.400: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 05:18:54.130: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 05:19:51.560: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 05:21:12.030: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 05:26:22.675: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 05:30:23.260: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 05:31:57.468: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 05:43:42.086: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 05:54:53.979: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 06:01:37.270: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 06:13:33.134: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 06:25:35.496: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 06:36:51.437: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 06:45:17.038: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 06:56:03.351: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 07:06:26.115: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 07:17:51.137: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 07:30:39.470: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 07:40:59.409: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 07:55:30.477: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 08:05:34.651: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:12684): pulseaudio-plugin-CRITICAL **: 09:00:54.829: Could not get a list of names registered on the session bus, Timeout was reached
+Xsession: X session started for b24me1066 at Fri Dec  5 10:49:49 AM UTC 2025
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+localuser:b24me1066 being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting USER=b24me1066
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting LD_LIBRARY_PATH=/usr/lib/mesa-diverted/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu/mesa:/usr/lib/x86_64-linux-gnu/dri:/usr/lib/x86_64-linux-gnu/gallium-pipe
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting HOME=/home/b24me1066
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting PULSE_SINK=chrome_remote_desktop_session
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting SYSTEMD_EXEC_PID=680
+dbus-update-activation-environment: setting PULSE_STATE_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LOGNAME=b24me1066
+dbus-update-activation-environment: setting GTK_IM_MODULE=ibus
+dbus-update-activation-environment: setting JOURNAL_STREAM=8:5769
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting TERM=vt220
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting INVOCATION_ID=4f9647b04d864271b2eaba89aa8ed903
+dbus-update-activation-environment: setting PULSE_RUNTIME_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1001
+dbus-update-activation-environment: setting GDK_BACKEND=x11
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting LANG=en_US.UTF-8
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+dbus-update-activation-environment: setting XMODIFIERS=@im=ibus
+dbus-update-activation-environment: setting SSH_AUTH_SOCK=/tmp/chromoting.b24me1066.ssh_auth_sock
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting PULSE_CONFIG_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1001/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting QT_IM_MODULE=ibus
+dbus-update-activation-environment: setting PWD=/home/b24me1066
+dbus-update-activation-environment: setting LC_ALL=en_US.UTF-8
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_SESSION=1
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting CLUTTER_IM_MODULE=ibus
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_DEFAULT_DESKTOP_SIZES=3024x1964,2560x1600,1920x1200,1512x982
+/usr/bin/iceauth:  creating new authority file /run/user/1001/ICEauthority
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:1435): xfwm4-WARNING **: 10:49:50.034: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 256 bits)).
+
+(xfsettingsd:1496): xfsettingsd-CRITICAL **: 10:49:50.090: Failed to apply display settings
+Connection failure: Connection refused
+pa_context_connect() failed: Connection refused
+
+** (xfce4-power-manager:1571): WARNING **: 10:49:50.780: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.freedesktop.PowerManagement': no such name
+
+
+** (xfce4-power-manager:1571): WARNING **: 10:49:50.780: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.xfce.PowerManager': no such name
+
+Xlib:  extension "DPMS" missing on display ":20.0".
+
+(xfce4-power-manager:1571): xfce4-power-manager-WARNING **: 10:49:50.832: Monitor is not DPMS capable
+
+** (xiccd:1604): WARNING **: 10:49:50.843: EDID is empty
+
+** (xiccd:1604): CRITICAL **: 10:49:50.872: failed to create colord device: failed to obtain org.freedesktop.color-manager.create-device auth
+
+ERROR: NVIDIA driver is not loaded
+
+
+(xfce4-power-manager:1571): GLib-GObject-WARNING **: 10:49:50.971: ../../../gobject/gsignal.c:2613: signal 'Changed' is invalid for instance '0x603c88b3c950' of type 'GDBusProxy'
+
+** (xfce4-screensaver:1588): WARNING **: 10:49:50.999: screensaver already running in this session
+
+(xfce4-power-manager:1571): xfce4-power-manager-WARNING **: 10:49:51.000: could not map keysym 1008ffa8 to keycode
+
+
+(xfce4-power-manager:1571): xfce4-power-manager-WARNING **: 10:49:51.008: Unable to inhibit systemd sleep: GDBus.Error:org.freedesktop.DBus.Error.AccessDenied: Permission denied
+
+** (xfce4-power-manager:1571): WARNING **: 10:49:51.013: No outputs have backlight property
+
+(xfce4-power-manager:1571): xfce4-power-manager-WARNING **: 10:49:51.022: Failed to get keyboard max brightness level : GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: Object does not exist at path “/org/freedesktop/UPower/KbdBacklight”
+
+** (wrapper-2.0:1648): WARNING **: 10:49:51.908: No outputs have backlight property
+
+(wrapper-2.0:1649): GLib-GIO-CRITICAL **: 10:49:51.934: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:1649): GLib-GIO-CRITICAL **: 10:49:51.935: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:1649): GLib-GObject-WARNING **: 10:49:51.935: invalid (NULL) pointer instance
+
+(wrapper-2.0:1649): GLib-GObject-CRITICAL **: 10:49:51.935: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:1649): Gtk-WARNING **: 10:49:51.935: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:1648): Gtk-CRITICAL **: 10:49:51.961: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1648): Gtk-CRITICAL **: 10:49:51.962: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1648): Gtk-CRITICAL **: 10:49:51.962: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1648): Gtk-CRITICAL **: 10:49:52.044: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1647): Gtk-WARNING **: 10:49:52.075: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+(wrapper-2.0:1648): Gtk-WARNING **: 10:49:52.103: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PowerManagerButton)
+
+(wrapper-2.0:1649): Gtk-WARNING **: 10:49:52.117: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+(wrapper-2.0:1692): Gtk-WARNING **: 10:49:52.145: Negative content width -1 (allocation 1, extents 1x1) while allocating gadget (node button, owner XfceArrowButton)
+
+** (xiccd:1604): WARNING **: 10:53:41.103: EDID is empty
+
+** (xiccd:1604): WARNING **: 10:53:41.112: EDID is empty
+
+** (xiccd:1604): WARNING **: 10:53:45.387: EDID is empty
+
+** (xiccd:1604): WARNING **: 10:53:45.391: EDID is empty
+
+** (xiccd:1604): WARNING **: 10:53:46.394: EDID is empty
+
+** (xiccd:1604): WARNING **: 10:53:46.397: EDID is empty
+
+(xfce4-panel:1509): xfce4-panel-CRITICAL **: 10:53:46.444: panel-window.c:2391 (panel_window_active_window_geometry_changed): expression 'WNCK_IS_WINDOW (active_window)' failed.
+
+** (xiccd:1604): WARNING **: 10:55:03.273: EDID is empty
+
+** (xiccd:1604): WARNING **: 10:55:03.292: EDID is empty
+
+** (xiccd:1604): WARNING **: 11:11:18.305: EDID is empty
+
+** (xiccd:1604): WARNING **: 11:11:18.332: EDID is empty
+
+** (xiccd:1604): WARNING **: 11:22:52.288: EDID is empty
+
+** (xiccd:1604): WARNING **: 11:22:52.296: EDID is empty
+update.go:85: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/local/share/doc /usr/local/share/doc none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/local/share/doc" because it would affect the host in "/var/lib/snapd"
+update.go:85: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/gimp/2.0/help /usr/share/gimp/2.0/help none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/gimp/2.0/help" because it would affect the host in "/var/lib/snapd"
+update.go:85: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/libreoffice/help /usr/share/libreoffice/help none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/libreoffice/help" because it would affect the host in "/var/lib/snapd"
+update.go:85: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/sphinx_rtd_theme /usr/share/sphinx_rtd_theme none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/sphinx_rtd_theme" because it would affect the host in "/var/lib/snapd"
+update.go:85: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/xubuntu-docs /usr/share/xubuntu-docs none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/xubuntu-docs" because it would affect the host in "/var/lib/snapd"
+Gtk-Message: 16:27:52.880: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
+
+** (xiccd:1604): WARNING **: 16:29:43.933: EDID is empty
+
+** (xiccd:1604): WARNING **: 16:29:43.951: EDID is empty
+Xsession: X session started for b24me1066 at Fri Dec  5 06:03:11 PM UTC 2025
+dbus-update-activation-environment: systemd --user not found, ignoring --systemd argument
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+localuser:b24me1066 being added to access control list
+dbus-update-activation-environment: systemd --user not found, ignoring --systemd argument
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: systemd --user not found, ignoring --systemd argument
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: systemd --user not found, ignoring --systemd argument
+dbus-update-activation-environment: setting USER=b24me1066
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting LD_LIBRARY_PATH=/usr/lib/mesa-diverted/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu/mesa:/usr/lib/x86_64-linux-gnu/dri:/usr/lib/x86_64-linux-gnu/gallium-pipe
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting HOME=/home/b24me1066
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting PULSE_SINK=chrome_remote_desktop_session
+dbus-update-activation-environment: setting SYSTEMD_EXEC_PID=692
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:abstract=/tmp/dbus-vCY9RDKwXJ,guid=00b4536a5663caad40d265ad69331e5f
+dbus-update-activation-environment: setting PULSE_STATE_PATH=/tmp/pyxdg-runtime-dir-fallback-b24me1066/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LOGNAME=b24me1066
+dbus-update-activation-environment: setting GTK_IM_MODULE=ibus
+dbus-update-activation-environment: setting JOURNAL_STREAM=8:5993
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting TERM=vt220
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting INVOCATION_ID=836d3355763e4686b51c8621789925fb
+dbus-update-activation-environment: setting PULSE_RUNTIME_PATH=/tmp/pyxdg-runtime-dir-fallback-b24me1066/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting GDK_BACKEND=x11
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting LANG=en_US.UTF-8
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+dbus-update-activation-environment: setting XMODIFIERS=@im=ibus
+dbus-update-activation-environment: setting SSH_AUTH_SOCK=/tmp/chromoting.b24me1066.ssh_auth_sock
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting PULSE_CONFIG_PATH=/tmp/pyxdg-runtime-dir-fallback-b24me1066/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1001/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting QT_IM_MODULE=ibus
+dbus-update-activation-environment: setting PWD=/home/b24me1066
+dbus-update-activation-environment: setting LC_ALL=en_US.UTF-8
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_SESSION=1
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting CLUTTER_IM_MODULE=ibus
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_DEFAULT_DESKTOP_SIZES=3024x1964,2560x1600,1920x1200,1512x982
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:1417): xfwm4-WARNING **: 18:03:12.578: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 256 bits)).
+
+(xfsettingsd:1513): xfsettingsd-CRITICAL **: 18:03:12.651: Failed to apply display settings
+Connection failure: Connection refused
+pa_context_connect() failed: Connection refused
+
+** (xfce4-power-manager:1615): WARNING **: 18:03:13.491: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.freedesktop.PowerManagement': no such name
+
+
+** (xfce4-power-manager:1615): WARNING **: 18:03:13.493: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.xfce.PowerManager': no such name
+
+Xlib:  extension "DPMS" missing on display ":20.0".
+
+(xfce4-power-manager:1615): xfce4-power-manager-WARNING **: 18:03:13.608: Monitor is not DPMS capable
+
+ERROR: NVIDIA driver is not loaded
+
+
+** (xiccd:1703): WARNING **: 18:03:13.636: EDID is empty
+
+** (xiccd:1703): CRITICAL **: 18:03:13.655: failed to create colord device: failed to obtain org.freedesktop.color-manager.create-device auth
+
+(xfce4-power-manager:1615): GLib-GObject-WARNING **: 18:03:13.695: ../../../gobject/gsignal.c:2613: signal 'Changed' is invalid for instance '0x57db50f4b930' of type 'GDBusProxy'
+
+(xfce4-power-manager:1615): xfce4-power-manager-WARNING **: 18:03:13.737: could not map keysym 1008ffa8 to keycode
+
+
+(xfce4-power-manager:1615): xfce4-power-manager-WARNING **: 18:03:13.749: Unable to inhibit systemd sleep: GDBus.Error:org.freedesktop.DBus.Error.AccessDenied: Permission denied
+
+** (xfce4-power-manager:1615): WARNING **: 18:03:13.751: No outputs have backlight property
+
+(xfce4-power-manager:1615): xfce4-power-manager-WARNING **: 18:03:13.765: Failed to get keyboard max brightness level : GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: Object does not exist at path “/org/freedesktop/UPower/KbdBacklight”
+
+** (xfce4-screensaver:1665): WARNING **: 18:03:13.855: screensaver already running in this session
+
+** (wrapper-2.0:1757): WARNING **: 18:03:14.644: No outputs have backlight property
+
+(wrapper-2.0:1758): GLib-GIO-CRITICAL **: 18:03:14.690: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:1758): GLib-GIO-CRITICAL **: 18:03:14.690: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:1758): GLib-GObject-WARNING **: 18:03:14.690: invalid (NULL) pointer instance
+
+(wrapper-2.0:1758): GLib-GObject-CRITICAL **: 18:03:14.690: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:1758): Gtk-WARNING **: 18:03:14.690: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:1757): Gtk-CRITICAL **: 18:03:14.715: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1757): Gtk-CRITICAL **: 18:03:14.721: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1757): Gtk-CRITICAL **: 18:03:14.721: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1757): Gtk-CRITICAL **: 18:03:14.769: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1756): Gtk-WARNING **: 18:03:14.787: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+(wrapper-2.0:1757): Gtk-WARNING **: 18:03:14.799: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PowerManagerButton)
+
+(wrapper-2.0:1758): Gtk-WARNING **: 18:03:14.840: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+** (xiccd:1703): WARNING **: 18:03:35.669: EDID is empty
+
+** (xiccd:1703): WARNING **: 18:03:35.684: EDID is empty
+2025/12/05 18:06:41.213751 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:07:30.111908 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:07:34.191270 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:07:40.414516 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:07:41.257672 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:07:41.469827 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:07:41.625817 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:08:05.845776 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:08:06.747939 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:08:08.373126 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:08:08.563492 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:08:10.607265 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:08:10.750153 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+2025/12/05 18:08:41.770133 cmd_run.go:1420: WARNING: cannot start document portal: Expected portal at "/run/user/1001/doc", got "/home/b24me1066/.cache/doc"
+/user.slice/user-1001.slice/session-c1.scope is not a snap cgroup
+
+** (xiccd:1703): WARNING **: 18:13:44.056: EDID is empty
+
+** (xiccd:1703): WARNING **: 18:13:44.076: EDID is empty
+
+** (xiccd:1703): WARNING **: 20:56:43.954: EDID is empty
+
+** (xiccd:1703): WARNING **: 20:56:43.965: EDID is empty
+
+** (xiccd:1703): WARNING **: 01:35:24.998: EDID is empty
+
+** (xiccd:1703): WARNING **: 01:35:25.002: EDID is empty
+
+** (xiccd:1703): WARNING **: 06:08:08.562: EDID is empty
+
+** (xiccd:1703): WARNING **: 06:08:08.677: EDID is empty
+
+** (xiccd:1703): WARNING **: 06:26:48.410: EDID is empty
+
+** (xiccd:1703): WARNING **: 06:26:48.421: EDID is empty
+
+(wrapper-2.0:1756): pulseaudio-plugin-CRITICAL **: 13:04:18.436: Could not get a list of names registered on the session bus, Timeout was reached
+
+(wrapper-2.0:1756): pulseaudio-plugin-CRITICAL **: 13:07:11.998: Could not get a list of names registered on the session bus, Timeout was reached
+Xsession: X session started for b24me1066 at Sat Dec  6 01:41:37 PM UTC 2025
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+localuser:b24me1066 being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting USER=b24me1066
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting LD_LIBRARY_PATH=/usr/lib/mesa-diverted/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu/mesa:/usr/lib/x86_64-linux-gnu/dri:/usr/lib/x86_64-linux-gnu/gallium-pipe
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting HOME=/home/b24me1066
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting PULSE_SINK=chrome_remote_desktop_session
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting SYSTEMD_EXEC_PID=679
+dbus-update-activation-environment: setting PULSE_STATE_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LOGNAME=b24me1066
+dbus-update-activation-environment: setting GTK_IM_MODULE=ibus
+dbus-update-activation-environment: setting JOURNAL_STREAM=8:7539
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting TERM=vt220
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting INVOCATION_ID=e5edd9786b2848ccaae573f624e2c8e1
+dbus-update-activation-environment: setting PULSE_RUNTIME_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1001
+dbus-update-activation-environment: setting GDK_BACKEND=x11
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting LANG=en_US.UTF-8
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+dbus-update-activation-environment: setting XMODIFIERS=@im=ibus
+dbus-update-activation-environment: setting SSH_AUTH_SOCK=/tmp/chromoting.b24me1066.ssh_auth_sock
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting PULSE_CONFIG_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1001/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting QT_IM_MODULE=ibus
+dbus-update-activation-environment: setting PWD=/home/b24me1066
+dbus-update-activation-environment: setting LC_ALL=en_US.UTF-8
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_SESSION=1
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting CLUTTER_IM_MODULE=ibus
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_DEFAULT_DESKTOP_SIZES=3024x1964,2560x1600,1920x1200,1512x982
+/usr/bin/iceauth:  creating new authority file /run/user/1001/ICEauthority
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:1419): xfwm4-WARNING **: 13:41:38.245: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 256 bits)).
+
+(xfsettingsd:1472): xfsettingsd-CRITICAL **: 13:41:38.297: Failed to apply display settings
+Connection failure: Connection refused
+pa_context_connect() failed: Connection refused
+
+** (xiccd:1585): WARNING **: 13:41:39.138: EDID is empty
+
+** (xiccd:1585): CRITICAL **: 13:41:39.153: failed to create colord device: failed to obtain org.freedesktop.color-manager.create-device auth
+
+** (xfce4-power-manager:1554): WARNING **: 13:41:39.223: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.freedesktop.PowerManagement': no such name
+
+
+** (xfce4-power-manager:1554): WARNING **: 13:41:39.223: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.xfce.PowerManager': no such name
+
+Xlib:  extension "DPMS" missing on display ":20.0".
+
+(xfce4-power-manager:1554): xfce4-power-manager-WARNING **: 13:41:39.232: Monitor is not DPMS capable
+
+ERROR: NVIDIA driver is not loaded
+
+
+(xfce4-power-manager:1554): GLib-GObject-WARNING **: 13:41:39.343: ../../../gobject/gsignal.c:2613: signal 'Changed' is invalid for instance '0x5bfaf4ec2130' of type 'GDBusProxy'
+
+** (xfce4-screensaver:1571): WARNING **: 13:41:39.391: screensaver already running in this session
+
+(xfce4-power-manager:1554): xfce4-power-manager-WARNING **: 13:41:39.593: could not map keysym 1008ffa8 to keycode
+
+
+(xfce4-power-manager:1554): xfce4-power-manager-WARNING **: 13:41:39.615: Unable to inhibit systemd sleep: GDBus.Error:org.freedesktop.DBus.Error.AccessDenied: Permission denied
+
+** (xfce4-power-manager:1554): WARNING **: 13:41:39.615: No outputs have backlight property
+
+(xfce4-power-manager:1554): xfce4-power-manager-WARNING **: 13:41:39.625: Failed to get keyboard max brightness level : GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: Object does not exist at path “/org/freedesktop/UPower/KbdBacklight”
+
+** (wrapper-2.0:1650): WARNING **: 13:41:40.218: No outputs have backlight property
+
+(wrapper-2.0:1651): GLib-GIO-CRITICAL **: 13:41:40.258: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:1651): GLib-GIO-CRITICAL **: 13:41:40.258: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:1651): GLib-GObject-WARNING **: 13:41:40.258: invalid (NULL) pointer instance
+
+(wrapper-2.0:1651): GLib-GObject-CRITICAL **: 13:41:40.258: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:1651): Gtk-WARNING **: 13:41:40.258: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:1650): Gtk-CRITICAL **: 13:41:40.311: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1650): Gtk-CRITICAL **: 13:41:40.318: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1650): Gtk-CRITICAL **: 13:41:40.318: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1651): Gtk-WARNING **: 13:41:40.384: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+(wrapper-2.0:1650): Gtk-CRITICAL **: 13:41:40.436: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1649): Gtk-WARNING **: 13:41:40.446: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+(wrapper-2.0:1650): Gtk-WARNING **: 13:41:40.458: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PowerManagerButton)
+
+** (xiccd:1585): WARNING **: 14:33:18.513: EDID is empty
+
+** (xiccd:1585): WARNING **: 14:33:18.519: EDID is empty
+
+(xfwm4:1419): xfwm4-WARNING **: 14:39:01.015: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(wrapper-2.0:1645): LIBDBUSMENU-GLIB-WARNING **: 14:42:31.534: Getting layout failed: GDBus.Error:org.freedesktop.DBus.Error.UnknownObject: No such object path '/MenuBar'
+
+(xfwm4:1419): xfwm4-WARNING **: 14:43:00.698: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1419): xfwm4-WARNING **: 14:47:16.090: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:1585): WARNING **: 14:48:27.152: EDID is empty
+
+** (xiccd:1585): WARNING **: 14:48:27.157: EDID is empty
+
+** (xiccd:1585): WARNING **: 14:48:40.041: EDID is empty
+
+** (xiccd:1585): WARNING **: 14:48:40.071: EDID is empty
+
+(xfwm4:1419): xfwm4-WARNING **: 14:48:45.289: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:1585): WARNING **: 14:55:34.223: EDID is empty
+
+** (xiccd:1585): WARNING **: 14:55:34.243: EDID is empty
+
+** (xiccd:1585): WARNING **: 15:08:17.274: EDID is empty
+
+** (xiccd:1585): WARNING **: 15:08:17.295: EDID is empty
+
+(xfwm4:1419): xfwm4-WARNING **: 15:12:29.706: unmanaged net_wm_state (window 0x4e00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1419): xfwm4-WARNING **: 15:14:49.385: unmanaged net_wm_state (window 0x5800006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1419): xfwm4-WARNING **: 15:16:18.766: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+Gazebo multi-robot simulator, version 11.10.2
+Copyright (C) 2012 Open Source Robotics Foundation.
+Released under the Apache 2 License.
+http://gazebosim.org
+
+
+(xfwm4:1419): xfwm4-WARNING **: 15:17:53.141: unmanaged net_wm_state (window 0x6600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+[1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:11345[0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m10.190.0.2[0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;31m[Err] [Plugin.hh:212] [0m[1;31mFailed to load plugin libgazebo_ros_eol_gui.so: libgazebo_ros_eol_gui.so: cannot open shared object file: No such file or directory
+[0m[1;31m[Err] [RenderWidget.cc:308] [0m[1;31mUnable to create gui overlay plugin with filename[[0m[1;31mlibgazebo_ros_eol_gui.so[0m[1;31m]
+[0m[1;33m[Wrn] [Event.cc:61] [0m[1;33mWarning: Deleting a connection right after creation. [0m[1;33mMake sure to save the ConnectionPtr from a Connect call
+[0m[1;33m[0m[1;36m[0m[1;31m[0m[1;32m[0m
+(xfwm4:1419): xfwm4-WARNING **: 15:24:59.707: unmanaged net_wm_state (window 0x4a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1419): xfwm4-WARNING **: 15:25:36.050: unmanaged net_wm_state (window 0x5000006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+Created TensorFlow Lite XNNPACK delegate for CPU.
+Opening in existing browser session.
+[21769:21796:1206/153120.355182:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[21809:21809:1206/153134.228704:ERROR:gpu/command_buffer/service/context_group.cc:130] ContextResult::kFatalFailure: WebGL1 blocklisted
+[21769:21796:1206/153147.619084:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5178:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5178:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1334:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5178:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5701:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2664:(snd_pcm_open_noupdate) Unknown PCM default
+[22025:22025:1206/153152.602023:ERROR:media/audio/alsa/alsa_util.cc:204] PcmOpen: default,No such file or directory
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5178:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5178:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1334:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5178:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5701:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2664:(snd_pcm_open_noupdate) Unknown PCM default
+[22025:22025:1206/153152.603873:ERROR:media/audio/alsa/alsa_util.cc:204] PcmOpen: plug:default,No such file or directory
+[21809:21809:1206/153152.835917:ERROR:gpu/command_buffer/service/context_group.cc:130] ContextResult::kFatalFailure: WebGL1 blocklisted
+[21769:21796:1206/153236.147263:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+
+(xfwm4:1419): xfwm4-WARNING **: 15:33:19.096: unmanaged net_wm_state (window 0x5000006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1419): xfwm4-WARNING **: 15:35:33.081: unmanaged net_wm_state (window 0x5000006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1419): xfwm4-WARNING **: 15:38:30.147: unmanaged net_wm_state (window 0x5000006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1419): xfwm4-WARNING **: 15:42:00.986: unmanaged net_wm_state (window 0x5000006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+Xsession: X session started for b24me1066 at Sat Dec  6 04:08:07 PM UTC 2025
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+localuser:b24me1066 being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting USER=b24me1066
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting LD_LIBRARY_PATH=/usr/lib/mesa-diverted/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu/mesa:/usr/lib/x86_64-linux-gnu/dri:/usr/lib/x86_64-linux-gnu/gallium-pipe
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting HOME=/home/b24me1066
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting PULSE_SINK=chrome_remote_desktop_session
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting SYSTEMD_EXEC_PID=677
+dbus-update-activation-environment: setting PULSE_STATE_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LOGNAME=b24me1066
+dbus-update-activation-environment: setting GTK_IM_MODULE=ibus
+dbus-update-activation-environment: setting JOURNAL_STREAM=8:4843
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting TERM=vt220
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting INVOCATION_ID=e49f4d80de19482aaf8e8f953a8f7a3f
+dbus-update-activation-environment: setting PULSE_RUNTIME_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1001
+dbus-update-activation-environment: setting GDK_BACKEND=x11
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting LANG=en_US.UTF-8
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+dbus-update-activation-environment: setting XMODIFIERS=@im=ibus
+dbus-update-activation-environment: setting SSH_AUTH_SOCK=/tmp/chromoting.b24me1066.ssh_auth_sock
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting PULSE_CONFIG_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1001/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting QT_IM_MODULE=ibus
+dbus-update-activation-environment: setting PWD=/home/b24me1066
+dbus-update-activation-environment: setting LC_ALL=en_US.UTF-8
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_SESSION=1
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting CLUTTER_IM_MODULE=ibus
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_DEFAULT_DESKTOP_SIZES=3024x1964,2560x1600,1920x1200,1512x982
+/usr/bin/iceauth:  creating new authority file /run/user/1001/ICEauthority
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:1423): xfwm4-WARNING **: 16:08:08.569: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 256 bits)).
+
+(xfsettingsd:1458): xfsettingsd-CRITICAL **: 16:08:08.614: Failed to apply display settings
+
+** (xfce4-power-manager:1566): WARNING **: 16:08:09.310: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.freedesktop.PowerManagement': no such name
+
+
+** (xfce4-power-manager:1566): WARNING **: 16:08:09.310: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.xfce.PowerManager': no such name
+
+Connection failure: Connection refused
+pa_context_connect() failed: Connection refused
+Xlib:  extension "DPMS" missing on display ":20.0".
+
+(xfce4-power-manager:1566): xfce4-power-manager-WARNING **: 16:08:09.507: Monitor is not DPMS capable
+
+** (xiccd:1604): WARNING **: 16:08:09.513: EDID is empty
+
+** (xiccd:1604): CRITICAL **: 16:08:09.533: failed to create colord device: failed to obtain org.freedesktop.color-manager.create-device auth
+
+ERROR: NVIDIA driver is not loaded
+
+
+(xfce4-power-manager:1566): GLib-GObject-WARNING **: 16:08:09.716: ../../../gobject/gsignal.c:2613: signal 'Changed' is invalid for instance '0x5e78938be110' of type 'GDBusProxy'
+
+** (xfce4-screensaver:1590): WARNING **: 16:08:09.934: screensaver already running in this session
+
+(xfce4-power-manager:1566): xfce4-power-manager-WARNING **: 16:08:09.939: could not map keysym 1008ffa8 to keycode
+
+
+(xfce4-power-manager:1566): xfce4-power-manager-WARNING **: 16:08:09.949: Unable to inhibit systemd sleep: GDBus.Error:org.freedesktop.DBus.Error.AccessDenied: Permission denied
+
+** (xfce4-power-manager:1566): WARNING **: 16:08:09.950: No outputs have backlight property
+
+(xfce4-power-manager:1566): xfce4-power-manager-WARNING **: 16:08:09.953: Failed to get keyboard max brightness level : GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: Object does not exist at path “/org/freedesktop/UPower/KbdBacklight”
+
+** (wrapper-2.0:1660): WARNING **: 16:08:10.836: No outputs have backlight property
+
+(wrapper-2.0:1661): GLib-GIO-CRITICAL **: 16:08:10.838: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:1661): GLib-GIO-CRITICAL **: 16:08:10.839: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:1661): GLib-GObject-WARNING **: 16:08:10.839: invalid (NULL) pointer instance
+
+(wrapper-2.0:1661): GLib-GObject-CRITICAL **: 16:08:10.839: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:1661): Gtk-WARNING **: 16:08:10.839: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:1660): Gtk-CRITICAL **: 16:08:10.881: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1660): Gtk-CRITICAL **: 16:08:10.883: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1660): Gtk-CRITICAL **: 16:08:10.884: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1661): Gtk-WARNING **: 16:08:10.967: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+(wrapper-2.0:1660): Gtk-CRITICAL **: 16:08:10.970: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1660): Gtk-WARNING **: 16:08:11.000: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PowerManagerButton)
+
+(wrapper-2.0:1654): Gtk-WARNING **: 16:08:11.024: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+** (xiccd:1604): WARNING **: 16:08:51.592: EDID is empty
+
+** (xiccd:1604): WARNING **: 16:08:51.603: EDID is empty
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[2326:2353:1206/160946.149795:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[2326:2353:1206/161016.172206:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[2326:2353:1206/161103.672173:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[2367:2367:1206/161106.869806:ERROR:gpu/command_buffer/service/context_group.cc:130] ContextResult::kFatalFailure: WebGL1 blocklisted
+[2326:2326:1206/161238.020924:ERROR:services/on_device_model/public/cpp/service_client.cc:36] Unexpected on_device_model service disconnect: Error loading backend.
+[2326:2353:1206/161253.321939:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[2326:2353:1206/161646.970197:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+
+** (xiccd:1604): WARNING **: 16:17:03.486: EDID is empty
+
+** (xiccd:1604): WARNING **: 16:17:03.489: EDID is empty
+[2326:2353:1206/162439.670996:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+
+** (xiccd:1604): WARNING **: 16:30:50.944: EDID is empty
+
+** (xiccd:1604): WARNING **: 16:30:50.953: EDID is empty
+
+** (xiccd:1604): WARNING **: 16:44:01.453: EDID is empty
+
+** (xiccd:1604): WARNING **: 16:44:01.457: EDID is empty
+Xsession: X session started for b24me1066 at Wed Dec 10 02:41:37 PM UTC 2025
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+localuser:b24me1066 being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting USER=b24me1066
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting LD_LIBRARY_PATH=/usr/lib/mesa-diverted/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu/mesa:/usr/lib/x86_64-linux-gnu/dri:/usr/lib/x86_64-linux-gnu/gallium-pipe
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting HOME=/home/b24me1066
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting PULSE_SINK=chrome_remote_desktop_session
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting SYSTEMD_EXEC_PID=674
+dbus-update-activation-environment: setting PULSE_STATE_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LOGNAME=b24me1066
+dbus-update-activation-environment: setting GTK_IM_MODULE=ibus
+dbus-update-activation-environment: setting JOURNAL_STREAM=8:8251
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting TERM=vt220
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting INVOCATION_ID=c0a6c44694b24306b9e542b5bad1ba02
+dbus-update-activation-environment: setting PULSE_RUNTIME_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1001
+dbus-update-activation-environment: setting GDK_BACKEND=x11
+dbus-update-activation-environment: setting DISPLAY=:20
+dbus-update-activation-environment: setting LANG=en_US.UTF-8
+dbus-update-activation-environment: setting XAUTHORITY=/home/b24me1066/.Xauthority
+dbus-update-activation-environment: setting XMODIFIERS=@im=ibus
+dbus-update-activation-environment: setting SSH_AUTH_SOCK=/tmp/chromoting.b24me1066.ssh_auth_sock
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting PULSE_CONFIG_PATH=/run/user/1001/crd_audio#2dJtFZe6tC
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1001/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting QT_IM_MODULE=ibus
+dbus-update-activation-environment: setting PWD=/home/b24me1066
+dbus-update-activation-environment: setting LC_ALL=en_US.UTF-8
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_SESSION=1
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting CLUTTER_IM_MODULE=ibus
+dbus-update-activation-environment: setting CHROME_REMOTE_DESKTOP_DEFAULT_DESKTOP_SIZES=3024x1964,2560x1600,1920x1200,1512x982
+/usr/bin/iceauth:  creating new authority file /run/user/1001/ICEauthority
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:1438): xfwm4-WARNING **: 14:41:38.751: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 256 bits)).
+
+(xfsettingsd:1459): xfsettingsd-CRITICAL **: 14:41:38.818: Failed to apply display settings
+
+** (xfce4-power-manager:1549): WARNING **: 14:41:39.475: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.freedesktop.PowerManagement': no such name
+
+
+** (xfce4-power-manager:1549): WARNING **: 14:41:39.476: Failed to get name owner: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Could not get owner of name 'org.xfce.PowerManager': no such name
+
+Connection failure: Connection refused
+pa_context_connect() failed: Connection refused
+Xlib:  extension "DPMS" missing on display ":20.0".
+
+(xfce4-power-manager:1549): xfce4-power-manager-WARNING **: 14:41:39.639: Monitor is not DPMS capable
+
+** (xiccd:1590): WARNING **: 14:41:39.706: EDID is empty
+
+** (xiccd:1590): CRITICAL **: 14:41:39.717: failed to create colord device: failed to obtain org.freedesktop.color-manager.create-device auth
+
+ERROR: NVIDIA driver is not loaded
+
+
+(xfce4-power-manager:1549): GLib-GObject-WARNING **: 14:41:39.901: ../../../gobject/gsignal.c:2613: signal 'Changed' is invalid for instance '0x6018a07cb900' of type 'GDBusProxy'
+
+** (xfce4-screensaver:1576): WARNING **: 14:41:40.062: screensaver already running in this session
+
+(xfce4-power-manager:1549): xfce4-power-manager-WARNING **: 14:41:40.137: could not map keysym 1008ffa8 to keycode
+
+
+(xfce4-power-manager:1549): xfce4-power-manager-WARNING **: 14:41:40.156: Unable to inhibit systemd sleep: GDBus.Error:org.freedesktop.DBus.Error.AccessDenied: Permission denied
+
+** (xfce4-power-manager:1549): WARNING **: 14:41:40.162: No outputs have backlight property
+
+(xfce4-power-manager:1549): xfce4-power-manager-WARNING **: 14:41:40.173: Failed to get keyboard max brightness level : GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: Object does not exist at path “/org/freedesktop/UPower/KbdBacklight”
+
+** (wrapper-2.0:1661): WARNING **: 14:41:40.873: No outputs have backlight property
+
+(wrapper-2.0:1662): GLib-GIO-CRITICAL **: 14:41:40.886: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:1662): GLib-GIO-CRITICAL **: 14:41:40.886: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:1662): GLib-GObject-WARNING **: 14:41:40.886: invalid (NULL) pointer instance
+
+(wrapper-2.0:1662): GLib-GObject-CRITICAL **: 14:41:40.886: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:1662): Gtk-WARNING **: 14:41:40.886: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:1661): Gtk-CRITICAL **: 14:41:40.952: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1661): Gtk-CRITICAL **: 14:41:40.958: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1661): Gtk-CRITICAL **: 14:41:40.958: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(wrapper-2.0:1661): Gtk-CRITICAL **: 14:41:41.025: gtk_icon_theme_has_icon: assertion 'icon_name != NULL' failed
+
+(nm-applet:1564): Gdk-CRITICAL **: 14:41:41.034: gdk_window_thaw_toplevel_updates: assertion 'window->update_and_descendants_freeze_count > 0' failed
+
+(wrapper-2.0:1662): Gtk-WARNING **: 14:41:41.039: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+(wrapper-2.0:1658): Gtk-WARNING **: 14:41:41.042: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+(wrapper-2.0:1661): Gtk-WARNING **: 14:41:41.054: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PowerManagerButton)
+
+** (xiccd:1590): WARNING **: 20:40:41.639: EDID is empty
+
+** (xiccd:1590): WARNING **: 20:40:41.672: EDID is empty
+
+(xfwm4:1438): xfwm4-WARNING **: 20:50:45.374: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1438): xfwm4-WARNING **: 20:54:06.580: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+Gazebo multi-robot simulator, version 11.10.2
+Copyright (C) 2012 Open Source Robotics Foundation.
+Released under the Apache 2 License.
+http://gazebosim.org
+
+
+(xfwm4:1438): xfwm4-WARNING **: 20:57:18.246: unmanaged net_wm_state (window 0x6400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+[1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:11345[0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m10.190.0.2[0m[1;32m
+[0m[1;32m[0m[1;32m[0m[1;31m[Err] [Plugin.hh:212] [0m[1;31mFailed to load plugin libgazebo_ros_eol_gui.so: libgazebo_ros_eol_gui.so: cannot open shared object file: No such file or directory
+[0m[1;31m[Err] [RenderWidget.cc:308] [0m[1;31mUnable to create gui overlay plugin with filename[[0m[1;31mlibgazebo_ros_eol_gui.so[0m[1;31m]
+[0m[1;32m[Msg] [0m[1;32mWaiting for model database update to complete...
+[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [Visual.cc:2956] [0m[1;31mNo mesh specified
+[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [Visual.cc:2956] [0m[1;31mNo mesh specified
+[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [Visual.cc:2956] [0m[1;31mNo mesh specified
+[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [Visual.cc:2956] [0m[1;31mNo mesh specified
+[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [Visual.cc:2956] [0m[1;31mNo mesh specified
+[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [Visual.cc:2956] [0m[1;31mNo mesh specified
+[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [Visual.cc:2956] [0m[1;31mNo mesh specified
+[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [Visual.cc:2956] [0m[1;31mNo mesh specified
+[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [Visual.cc:2956] [0m[1;31mNo mesh specified
+[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;31m[Err] [Visual.cc:2956] [0m[1;31mNo mesh specified
+[0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://rack/rack.stl[0m[1;33m][0m[1;33m
+[0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [Publisher.cc:135] [0m[1;33mQueue limit reached for topic [0m[1;33m/gazebo/warehouse_with_racks_and_path/user_camera/pose[0m[1;33m, deleting message. [0m[1;33mThis warning is printed only once.[0m[1;33m
+[0m[1;33m[0m[1;33m[0m
+** (xiccd:1590): WARNING **: 21:20:31.684: EDID is empty
+
+** (xiccd:1590): WARNING **: 21:20:31.692: EDID is empty
+
+** (xiccd:1590): WARNING **: 22:10:43.416: EDID is empty
+
+** (xiccd:1590): WARNING **: 22:10:43.444: EDID is empty
+
+(xfwm4:1438): xfwm4-WARNING **: 23:03:28.317: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1438): xfwm4-WARNING **: 23:04:05.440: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1438): xfwm4-WARNING **: 23:22:37.168: unmanaged net_wm_state (window 0x5e00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+Killed
+
+(xfwm4:1438): xfwm4-WARNING **: 23:24:27.405: unmanaged net_wm_state (window 0x5e00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1438): xfwm4-WARNING **: 23:34:34.027: unmanaged net_wm_state (window 0x5e00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1438): xfwm4-WARNING **: 23:51:30.896: unmanaged net_wm_state (window 0x5e00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1438): xfwm4-WARNING **: 23:52:58.911: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1438): xfwm4-WARNING **: 23:57:29.377: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1438): xfwm4-WARNING **: 00:00:51.302: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:1590): WARNING **: 00:05:59.324: EDID is empty
+
+** (xiccd:1590): WARNING **: 00:05:59.336: EDID is empty
+WARNING:root:found new dist 'noble' but it is on the ignore list
+
+** (xiccd:1590): WARNING **: 07:57:24.144: EDID is empty
+
+** (xiccd:1590): WARNING **: 07:57:24.230: EDID is empty
+
+** (xiccd:1590): WARNING **: 08:01:53.201: EDID is empty
+
+** (xiccd:1590): WARNING **: 08:01:53.207: EDID is empty
+
+** (xiccd:1590): WARNING **: 14:06:42.803: EDID is empty
+
+** (xiccd:1590): WARNING **: 14:06:42.811: EDID is empty
+
+(xfwm4:1438): xfwm4-WARNING **: 14:26:03.923: unmanaged net_wm_state (window 0x5000006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1438): xfwm4-WARNING **: 14:26:46.220: unmanaged net_wm_state (window 0x5200006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1438): xfwm4-WARNING **: 14:31:31.990: unmanaged net_wm_state (window 0x5200006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1438): xfwm4-WARNING **: 14:52:27.326: unmanaged net_wm_state (window 0x5400006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+(xfwm4:1438): xfwm4-WARNING **: 15:00:16.623: unmanaged net_wm_state (window 0x5a00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:1590): WARNING **: 15:29:09.423: EDID is empty
+
+** (xiccd:1590): WARNING **: 15:29:09.432: EDID is empty
+
+** (xiccd:1590): WARNING **: 12:59:51.722: EDID is empty
+
+** (xiccd:1590): WARNING **: 12:59:51.727: EDID is empty
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[178890:178917:1219/130048.577259:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[178890:178917:1219/130113.545461:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[178890:178917:1219/130208.324903:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[178890:178917:1219/130345.606056:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[178890:178917:1219/130741.121350:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[178890:178917:1219/131530.843693:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+
+(xfwm4:1438): xfwm4-WARNING **: 13:22:57.709: unmanaged net_wm_state (window 0x5e00006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:1590): WARNING **: 13:29:13.955: EDID is empty
+
+** (xiccd:1590): WARNING **: 13:29:13.960: EDID is empty
+[178890:178917:1219/132922.987326:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+[178890:178913:1224/101944.099789:ERROR:components/sync/engine/get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_ADDRESS_UNREACHABLE)
+[178935:178940:1224/101944.330156:ERROR:net/socket/ssl_client_socket_impl.cc:916] handshake failed; returned -1, SSL error code 1, net_error -101
+[178890:178917:1224/101945.113289:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[178890:178890:1224/101945.371044:ERROR:components/signin/internal/identity_manager/account_info_fetcher.cc:65] OnGetTokenFailure: Invalid credentials (credentials rejected by server).
+[178890:178917:1224/102005.738515:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+[178890:178917:1224/102046.182326:ERROR:google_apis/gcm/engine/registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+
+** (xiccd:1590): WARNING **: 10:21:28.034: EDID is empty
+
+** (xiccd:1590): WARNING **: 10:21:28.038: EDID is empty
+[178890:178890:1224/102202.240975:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (138.16s) location=Button@ui/views/controls/button/button.cc:668
+
+(xfwm4:1438): xfwm4-WARNING **: 10:46:36.556: unmanaged net_wm_state (window 0x5600006, atom "_NET_WM_STATE_STAYS_ON_TOP")
+
+** (xiccd:1590): WARNING **: 11:38:24.242: EDID is empty
+
+** (xiccd:1590): WARNING **: 11:38:24.277: EDID is empty
+
+** (xiccd:1590): WARNING **: 08:36:29.808: EDID is empty
+
+** (xiccd:1590): WARNING **: 08:36:29.850: EDID is empty
+
+** (xiccd:1590): WARNING **: 08:49:42.969: EDID is empty
+
+** (xiccd:1590): WARNING **: 08:49:43.007: EDID is empty
+
+** (xiccd:1590): WARNING **: 09:09:26.157: EDID is empty
+
+** (xiccd:1590): WARNING **: 09:09:26.163: EDID is empty
+
+** (xiccd:1590): WARNING **: 09:09:54.556: EDID is empty
+
+** (xiccd:1590): WARNING **: 09:09:54.644: EDID is empty
+
+** (xiccd:1590): WARNING **: 12:12:25.923: EDID is empty
+
+** (xiccd:1590): WARNING **: 12:12:25.931: EDID is empty
+
+** (xiccd:1590): WARNING **: 12:56:54.733: EDID is empty
+
+** (xiccd:1590): WARNING **: 12:56:54.742: EDID is empty

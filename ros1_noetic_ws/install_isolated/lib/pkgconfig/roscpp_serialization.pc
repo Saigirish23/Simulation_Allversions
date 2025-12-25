@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: roscpp_serialization
+Description: Description of roscpp_serialization
+Version: 0.7.3
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lroscpp_serialization
+Requires: cpp_common roscpp_traits rostime

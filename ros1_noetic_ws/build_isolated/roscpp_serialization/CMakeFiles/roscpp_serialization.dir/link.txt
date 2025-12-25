@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O3 -DNDEBUG -shared -Wl,-soname,libroscpp_serialization.so -o /home/b24me1066/ros1_noetic_ws/devel_isolated/roscpp_serialization/lib/libroscpp_serialization.so CMakeFiles/roscpp_serialization.dir/src/serialization.cpp.o   -L/home/b24me1066/ros1_noetic_ws/install_isolated/lib 

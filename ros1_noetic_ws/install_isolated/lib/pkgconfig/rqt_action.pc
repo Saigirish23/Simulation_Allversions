@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: rqt_action
+Description: Description of rqt_action
+Version: 0.4.11
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

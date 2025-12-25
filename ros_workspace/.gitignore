@@ -1,0 +1,47 @@
+# ROS 2 Build Artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Bags and Logs
+*.bag
+*.db3
+*.log
+
+# Competition Data
+scanned_qrs.json
+checkpoint.json
+*.pgm
+*.yaml.backup
+
+# Large Files
+*.mp4
+*.avi
+*.mkv
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.bak
+*~

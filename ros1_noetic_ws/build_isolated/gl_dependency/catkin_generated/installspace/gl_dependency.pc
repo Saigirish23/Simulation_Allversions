@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: gl_dependency
+Description: Description of gl_dependency
+Version: 1.1.4
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

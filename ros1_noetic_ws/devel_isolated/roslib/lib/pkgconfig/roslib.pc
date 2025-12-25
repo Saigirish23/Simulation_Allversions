@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/roslib
+
+Name: roslib
+Description: Description of roslib
+Version: 1.15.10
+Cflags: -I/home/b24me1066/ros1_noetic_ws/src/ros/core/roslib/include
+Libs: -L${prefix}/lib -lroslib
+Requires: rospack

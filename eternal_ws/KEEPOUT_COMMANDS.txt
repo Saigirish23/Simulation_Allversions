@@ -1,0 +1,266 @@
+================================================================================
+KEEPOUT FILTER - COMPLETE TERMINAL COMMANDS (Nav2 Official Method)
+================================================================================
+
+PREREQUISITES:
+✓ You have scuttle_slam_map.pgm and scuttle_slam_map.yaml in maps/
+✓ You have created keepout_mask.pgm in GIMP (BLACK = keepout, WHITE = free)
+✓ You have keepout_mask.yaml with correct origin and resolution
+✓ Packages rebuilt with keepout filter enabled
+
+================================================================================
+TERMINAL COMMANDS - 4 TERMINALS NEEDED
+================================================================================
+
+TERMINAL 1: Launch Gazebo with Robot and Obstacles
+---------------------------------------------------
+cd /home/b24me1066/eternal_ws
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+ros2 launch scuttle_gazebo_ros2 empty_world_launch.py
+
+Wait for Gazebo to fully load (~10 seconds)
+
+
+TERMINAL 2: Launch Keepout Filter Servers
+---------------------------------------------------
+cd /home/b24me1066/eternal_ws
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+ros2 launch scuttle_gazebo_ros2 keepout_filter.launch.py
+
+This launches:
+  ✓ Map Server for keepout mask
+  ✓ Costmap Filter Info Server
+  ✓ Lifecycle Manager for both
+
+Wait for all nodes to activate (~5 seconds)
+
+
+TERMINAL 3: Launch SLAM + Navigation
+---------------------------------------------------
+cd /home/b24me1066/eternal_ws
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+ros2 launch scuttle_gazebo_ros2 slam_navigation.launch.py
+
+This launches:
+  ✓ SLAM Toolbox
+  ✓ Nav2 with keepout filter enabled
+  ✓ RViz2
+
+Wait for RViz to open
+
+
+TERMINAL 4: Teleop (Optional - for manual driving)
+---------------------------------------------------
+cd /home/b24me1066/eternal_ws
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
+Keys: i=forward, j=left, l=right, k=stop, ,=backward
+
+
+================================================================================
+VERIFICATION IN RVIZ
+================================================================================
+
+When RViz opens (from Terminal 3):
+
+1. Add Keepout Mask Display:
+   - Click "Add" button (bottom left)
+   - By topic → /keepout_filter_mask → Map
+   - Click OK
+   
+2. Add Global Costmap (to see keepout applied):
+   - Click "Add" button
+   - By topic → /global_costmap/costmap → Map
+   - Click OK
+
+3. Set Initial Pose:
+   - Click "2D Pose Estimate" button (top toolbar)
+   - Click on robot's location in map
+   - Drag arrow to match robot orientation
+
+4. Test Navigation with Keepout:
+   - Click "Nav2 Goal" button (top toolbar)
+   - Click destination (in WHITE/free area, NOT in BLACK keepout)
+   - Observe: Path should route AROUND black keepout zones!
+
+5. Try setting goal through keepout zone:
+   - Click "Nav2 Goal" in middle of BLACK area
+   - Result: Should either fail or route around the keepout
+
+
+================================================================================
+VERIFY TOPICS ARE PUBLISHING
+================================================================================
+
+Terminal 5 (new terminal for verification):
+cd /home/b24me1066/eternal_ws
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+
+# Check keepout mask is publishing
+ros2 topic hz /keepout_filter_mask
+
+# Check costmap filter info
+ros2 topic echo /costmap_filter_info --once
+
+# Check global costmap includes keepout
+ros2 topic hz /global_costmap/costmap
+
+# List all topics (should see keepout-related topics)
+ros2 topic list | grep -E "(keepout|filter)"
+
+Expected output:
+  /costmap_filter_info
+  /keepout_filter_mask
+
+
+================================================================================
+HOW TO CREATE KEEPOUT MASK IN GIMP
+================================================================================
+
+Step 1: Open your saved map
+  gimp /home/b24me1066/eternal_ws/maps/scuttle_slam_map.pgm
+
+Step 2: Convert to RGB if needed
+  Image → Mode → RGB
+
+Step 3: Draw keepout zones
+  - Select Paintbrush tool (P)
+  - Set foreground color to BLACK (0, 0, 0)
+  - Paint BLACK over areas where robot should NOT go:
+    * Around obstacles with safety margin
+    * Dangerous areas
+    * Restricted zones
+    * Narrow passages to avoid
+
+  Tips:
+  - Rectangle Select tool (R) for rectangular zones
+  - Free Select tool (F) for irregular shapes
+  - Bucket Fill (Shift+B) to fill selections
+  - WHITE = robot CAN navigate
+  - BLACK = robot CANNOT navigate (keepout)
+
+Step 4: Export keepout mask
+  File → Export As
+  - Name: keepout_mask.pgm
+  - Location: /home/b24me1066/eternal_ws/maps/
+  - File Type: PGM Image
+  - Click Export
+  - Select "Raw" format in PGM options
+  - Click Export
+
+Step 5: Verify dimensions match
+  cd /home/b24me1066/eternal_ws/maps
+  identify scuttle_slam_map.pgm
+  identify keepout_mask.pgm
+  
+  Both should have SAME dimensions!
+
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Issue: keepout_filter_mask_server fails to start
+Solution:
+  - Check keepout_mask.yaml exists: ls /home/b24me1066/eternal_ws/maps/keepout_mask.yaml
+  - Check keepout_mask.pgm exists: ls /home/b24me1066/eternal_ws/maps/keepout_mask.pgm
+  - Verify YAML format is correct (no tabs, proper indentation)
+
+Issue: Robot still plans through keepout zones
+Solution:
+  - Verify filter is enabled in both costmaps (global and local)
+  - Check costmap_filter_info is publishing: ros2 topic hz /costmap_filter_info
+  - Check keepout mask is publishing: ros2 topic hz /keepout_filter_mask
+  - In RViz, check global_costmap shows keepout areas as obstacles
+
+Issue: Keepout mask dimensions don't match map
+Solution:
+  - Mask MUST have exact same dimensions as your map
+  - Check: identify /home/b24me1066/eternal_ws/maps/scuttle_slam_map.pgm
+  - In GIMP: Image → Scale Image → match map dimensions exactly
+
+Issue: Map server errors "bad file"
+Solution:
+  - Check YAML syntax: cat /home/b24me1066/eternal_ws/maps/keepout_mask.yaml
+  - Ensure no tabs (use spaces only)
+  - Verify image path is correct
+  - Check origin format: origin: [-0.317, -4.63, 0.0]
+
+Issue: Lifecycle manager errors
+Solution:
+  - Wait longer between terminal launches (10 sec for T1, 5 sec for T2)
+  - Check all nodes are running: ros2 node list
+  - Restart keepout filter: Ctrl+C Terminal 2, relaunch
+
+
+================================================================================
+COMPLETE WORKFLOW SUMMARY
+================================================================================
+
+1. Create keepout mask in GIMP:
+   gimp /home/b24me1066/eternal_ws/maps/scuttle_slam_map.pgm
+   → Paint BLACK keepout zones
+   → Export as keepout_mask.pgm (Raw PGM)
+
+2. Verify keepout_mask.yaml has correct origin/resolution:
+   cat /home/b24me1066/eternal_ws/maps/keepout_mask.yaml
+
+3. Launch (4 terminals in sequence):
+   T1: ros2 launch scuttle_gazebo_ros2 empty_world_launch.py
+   T2 (wait 10 sec): ros2 launch scuttle_gazebo_ros2 keepout_filter.launch.py
+   T3 (wait 5 sec): ros2 launch scuttle_gazebo_ros2 slam_navigation.launch.py
+   T4: ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
+4. In RViz:
+   - Add /keepout_filter_mask display
+   - Add /global_costmap/costmap display
+   - Set 2D Pose Estimate
+   - Set Nav2 Goal → Watch robot avoid keepout zones!
+
+
+================================================================================
+PARAMETERS CONFIGURED
+================================================================================
+
+nav2_params.yaml has been updated with:
+
+global_costmap:
+  filters: ["keepout_filter"]
+  keepout_filter:
+    plugin: "nav2_costmap_2d::KeepoutFilter"
+    enabled: True
+    filter_info_topic: "costmap_filter_info"
+
+local_costmap:
+  filters: ["keepout_filter"]
+  keepout_filter:
+    plugin: "nav2_costmap_2d::KeepoutFilter"
+    enabled: True
+    filter_info_topic: "costmap_filter_info"
+
+This ensures keepout zones work for both planning and local control!
+
+
+================================================================================
+QUICK REFERENCE - COPY/PASTE COMMANDS
+================================================================================
+
+# T1: Gazebo
+cd /home/b24me1066/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_gazebo_ros2 empty_world_launch.py
+
+# T2: Keepout Filter (wait 10 sec after T1)
+cd /home/b24me1066/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_gazebo_ros2 keepout_filter.launch.py
+
+# T3: SLAM + Nav2 (wait 5 sec after T2)
+cd /home/b24me1066/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 launch scuttle_gazebo_ros2 slam_navigation.launch.py
+
+# T4: Teleop
+cd /home/b24me1066/eternal_ws && source /opt/ros/humble/setup.bash && source install/setup.bash && ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
+================================================================================

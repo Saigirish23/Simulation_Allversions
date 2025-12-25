@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/urdf_parser_plugin
+
+Name: urdf_parser_plugin
+Description: Description of urdf_parser_plugin
+Version: 1.13.4
+Cflags: -I/home/b24me1066/ros1_noetic_ws/src/urdf/urdf_parser_plugin/include -I/usr/include
+Libs: -L${prefix}/lib 
+Requires: 

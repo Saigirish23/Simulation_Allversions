@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: smach
+Description: Description of smach
+Version: 2.5.3
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,10 @@
+Info: Slave server running with pid 1975.
+Info: Listening to slave connections on port 25001.
+Info: Starting NoMachine Monitor version '9.2.18'.
+Info: Loaded translation files for 'English'.
+1879 1879 2025-12-05 18:03:14 591.604 OsDetect: Setting os type to 'Ubuntu'.
+1879 1879 2025-12-05 18:03:14 591.629 Main: Creating a new connection monitor.
+1879 2015 2025-12-05 18:03:14 737.139 AudioIoPulseaudioServer: WARNING! Cannot connect to PulseAudio server.
+1879 2015 2025-12-05 18:03:14 737.174 AudioIoPulseaudioServer: Failed to get devices list.
+1879 1879 2025-12-05 18:03:15 100.858 MonitorService: Enabled drag and drop feature.
+Info: Server subscription reported as 'valid'.

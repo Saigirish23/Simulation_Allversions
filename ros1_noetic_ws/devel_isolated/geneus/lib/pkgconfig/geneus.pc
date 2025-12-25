@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/geneus
+
+Name: geneus
+Description: Description of geneus
+Version: 3.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: genmsg

@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/angles
+
+Name: angles
+Description: Description of angles
+Version: 1.9.14
+Cflags: -I/home/b24me1066/ros1_noetic_ws/src/angles/include
+Libs: -L${prefix}/lib 
+Requires: 

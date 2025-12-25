@@ -1,0 +1,181 @@
+================================================================================
+SLAM NAVIGATION - SEPARATE TERMINAL COMMANDS
+================================================================================
+
+TERMINAL 1: Launch Gazebo with Robot and Obstacles
+================================================================================
+cd /home/b24me1066/eternal_ws
+source install/setup.bash
+ros2 launch scuttle_gazebo_ros2 empty_world_launch.py
+
+Wait for:
+  ✓ Gazebo window opens
+  ✓ Robot appears (SCUTTLE at origin)
+  ✓ Two cylinders appear (at x=2m, y=±1m)
+  (~10 seconds)
+
+
+TERMINAL 2: Launch SLAM Toolbox (wait 10 seconds after Terminal 1)
+================================================================================
+cd /home/b24me1066/eternal_ws
+source install/setup.bash
+ros2 launch slam_toolbox online_async_launch.py use_sim_time:=true
+
+OR use the full slam_navigation launch:
+ros2 launch scuttle_gazebo_ros2 slam_navigation.launch.py
+
+This starts:
+  ✓ SLAM Toolbox for real-time mapping
+  ✓ Nav2 navigation stack
+  ✓ RViz2 visualization
+
+
+TERMINAL 3: Teleop for Manual Driving (to build initial map)
+================================================================================
+cd /home/b24me1066/eternal_ws
+source install/setup.bash
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
+Keys:
+  i = forward
+  k = stop
+  , = backward
+  j = turn left
+  l = turn right
+  u/o = diagonal movements
+  q/z = increase/decrease max speeds
+
+Drive around for 30-60 seconds to build the map!
+
+
+TERMINAL 4: RViz2 (if not launched automatically)
+================================================================================
+cd /home/b24me1066/eternal_ws
+source install/setup.bash
+ros2 run rviz2 rviz2
+
+In RViz:
+1. Set Fixed Frame to "map" (top left dropdown)
+2. Add displays:
+   - Add → By topic → /map → Map
+   - Add → By topic → /scan → LaserScan
+   - Add → RobotModel
+   - Add → TF
+3. Click "2D Pose Estimate" to set robot's initial position
+4. Click "Nav2 Goal" to send navigation goals
+
+
+TERMINAL 5: Check Topics (Verification)
+================================================================================
+cd /home/b24me1066/eternal_ws
+source install/setup.bash
+
+# List all topics
+ros2 topic list
+
+# Check LiDAR scan rate
+ros2 topic hz /scan
+
+# Check odometry
+ros2 topic echo /odom
+
+# Check map is being published
+ros2 topic hz /map
+
+# Check transforms
+ros2 run tf2_ros tf2_echo map base_link
+
+
+TERMINAL 6: Save Map (after mapping complete)
+================================================================================
+cd /home/b24me1066/eternal_ws
+source install/setup.bash
+mkdir -p maps
+ros2 run nav2_map_server map_saver_cli -f maps/scuttle_slam_map
+
+Creates:
+  - maps/scuttle_slam_map.yaml
+  - maps/scuttle_slam_map.pgm
+
+
+QUICK START SEQUENCE:
+================================================================================
+
+Step 1: Terminal 1 → Launch Gazebo
+  ros2 launch scuttle_gazebo_ros2 empty_world_launch.py
+
+Step 2: Wait 10 seconds, then Terminal 2 → Launch SLAM + Nav2
+  ros2 launch scuttle_gazebo_ros2 slam_navigation.launch.py
+
+Step 3: In RViz (opens automatically):
+  - Click "2D Pose Estimate" (top toolbar)
+  - Click on robot location and drag to set orientation
+
+Step 4: Terminal 3 → Teleop to build map
+  ros2 run teleop_twist_keyboard teleop_twist_keyboard
+  Drive around the cylinders!
+
+Step 5: In RViz → Send navigation goal
+  - Click "Nav2 Goal" (top toolbar)
+  - Click destination on map
+  - Watch autonomous navigation!
+
+
+TROUBLESHOOTING:
+================================================================================
+
+Problem: Robot not visible in Gazebo
+Solution: 
+  - Check terminal 1 for spawn errors
+  - Verify SCUTTLE model loaded: ros2 topic echo /robot_description
+  - Try respawn: ros2 run gazebo_ros spawn_entity.py -topic robot_description -entity scuttle
+
+Problem: No /scan topic
+Solution:
+  - Check LiDAR plugin in URDF
+  - List topics: ros2 topic list | grep scan
+  - Restart Gazebo
+
+Problem: RViz shows "No tf data"
+Solution:
+  - Set use_sim_time: ros2 param set /rviz2 use_sim_time true
+  - Check Fixed Frame is "map" or "odom"
+
+Problem: SLAM not building map
+Solution:
+  - Drive robot around manually first (teleop)
+  - Check scan topic: ros2 topic hz /scan
+  - Verify SLAM node running: ros2 node list | grep slam
+
+Problem: Navigation not working
+Solution:
+  - Build map first (drive around 30 seconds)
+  - Set initial pose in RViz accurately
+  - Check Nav2 nodes: ros2 node list | grep nav
+
+
+MINIMAL TEST (Just Gazebo + Robot):
+================================================================================
+Terminal 1:
+  cd /home/b24me1066/eternal_ws && source install/setup.bash
+  ros2 launch scuttle_gazebo_ros2 empty_world_launch.py
+
+Terminal 2:
+  cd /home/b24me1066/eternal_ws && source install/setup.bash
+  ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
+Should see robot moving in Gazebo!
+
+
+CYLINDER POSITIONS:
+================================================================================
+Cylinder 1: x=2.0m, y=1.0m, z=0.5m (north)
+Cylinder 2: x=2.0m, y=-1.0m, z=0.5m (south)
+Radius: 0.05m (5cm)
+Height: 1.0m
+
+To change positions, edit:
+  /home/b24me1066/eternal_ws/src/scuttle_gazebo_ros2/launch/empty_world_launch.py
+  (lines with spawn_cylinder_1 and spawn_cylinder_2)
+
+================================================================================

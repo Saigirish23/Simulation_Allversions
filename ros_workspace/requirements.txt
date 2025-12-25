@@ -1,0 +1,31 @@
+# Python Dependencies for Warehouse Robot Competition
+
+# ROS 2 Python bindings (installed via apt)
+# sudo apt install python3-rclpy
+# sudo apt install ros-humble-cv-bridge
+# sudo apt install ros-humble-tf2-ros
+
+# Computer Vision
+opencv-python>=4.8.0       # Image processing and enhancement
+numpy>=1.24.0              # Array operations
+
+# QR Code Detection
+pyzbar>=0.1.9              # QR/barcode decoding with Reed-Solomon error correction
+
+# Data Handling
+PyYAML>=6.0                # YAML configuration files
+python-dateutil>=2.8.2     # Timestamp parsing
+
+# HMI Backend - WebSocket Server
+aiohttp>=3.9.0             # Async HTTP server framework
+python-socketio>=5.10.0    # WebSocket/SocketIO for real-time data
+aiohttp-cors>=0.7.0        # CORS support for web requests
+
+# Optional: Development Tools
+# pytest>=7.4.0            # Unit testing
+# black>=23.0.0            # Code formatting
+# pylint>=2.17.0           # Code linting
+
+# Hardware Interface (for real robot)
+# RPi.GPIO>=0.7.1          # Raspberry Pi GPIO (emergency stop button)
+# pigpio>=1.78             # Alternative GPIO library with PWM support

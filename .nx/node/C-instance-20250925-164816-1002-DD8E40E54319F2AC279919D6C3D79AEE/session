@@ -1,0 +1,25 @@
+
+NXAGENT - Version 9.1.24
+
+Copyright (C) 2001, 2025 NoMachine.
+See http://www.nomachine.com/ for more information.
+
+Session: Starting session at Tue Dec  2 17:20:16 2025.
+Info: Agent running with pid 33547.
+Info: Slave server running with pid 33560.
+Info: Display running with pid 33561.
+Info: Listening to slave connections on port 12002.
+Info: Audio server started with pid 33568.
+Info: Audio client started with pid 33569.
+Info: Display server started with pid 33577.
+"The XKEYBOARD keymap compiler (nxkb) reports:"
+"> "Warning:          Unsupported high keycode 372 for name <I372> ignored
+"> "                  X11 cannot support keycodes above 255.
+"> "                  This warning only shows for the first high keycode.
+"Errors from nxkb are not fatal to the X server"
+Session: Session started at Tue Dec  2 17:20:16 2025.
+"The XKEYBOARD keymap compiler (nxkb) reports:"
+"> "Warning:          Unsupported high keycode 372 for name <I372> ignored
+"> "                  X11 cannot support keycodes above 255.
+"> "                  This warning only shows for the first high keycode.
+"Errors from nxkb are not fatal to the X server"

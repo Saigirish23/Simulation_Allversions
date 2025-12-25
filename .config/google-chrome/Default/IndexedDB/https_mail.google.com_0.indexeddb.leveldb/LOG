@@ -1,0 +1,6 @@
+2025/12/06-16:11:04.209 92d Reusing MANIFEST /home/b24me1066/.config/google-chrome/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/06-16:11:04.209 92d Recovering log #3
+2025/12/06-16:11:04.209 92d Reusing old log /home/b24me1066/.config/google-chrome/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/000003.log 
+2025/12/06-16:11:23.806 92d Level-0 table #5: started
+2025/12/06-16:11:23.833 92d Level-0 table #5: 3197100 bytes OK
+2025/12/06-16:11:23.835 92d Delete type=0 #3

@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: gencpp
+Description: Description of gencpp
+Version: 0.7.2
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: genmsg

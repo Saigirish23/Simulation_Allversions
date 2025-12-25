@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/install_isolated
+
+Name: media_export
+Description: Description of media_export
+Version: 0.3.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

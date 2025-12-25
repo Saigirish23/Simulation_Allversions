@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/pluginlib
+
+Name: pluginlib
+Description: Description of pluginlib
+Version: 1.13.2
+Cflags: -I/home/b24me1066/ros1_noetic_ws/src/pluginlib/pluginlib/include -I/usr/include
+Libs: -L${prefix}/lib /usr/lib/x86_64-linux-gnu/libboost_filesystem.so.1.74.0 /usr/lib/x86_64-linux-gnu/libtinyxml2.so
+Requires: class_loader rosconsole roslib

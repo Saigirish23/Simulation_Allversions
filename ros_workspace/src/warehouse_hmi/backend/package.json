@@ -1,0 +1,17 @@
+{
+  "name": "warehouse-hmi-backend",
+  "version": "1.0.0",
+  "description": "ROS 2 WebSocket Bridge for Warehouse HMI Dashboard",
+  "main": "ros2_bridge.py",
+  "scripts": {
+    "start": "python3 ros2_bridge.py",
+    "dev": "python3 ros2_bridge.py"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "python_dependencies": [
+    "aiohttp>=3.9.0",
+    "python-socketio>=5.10.0",
+    "aiohttp-cors>=0.7.0"
+  ]
+}

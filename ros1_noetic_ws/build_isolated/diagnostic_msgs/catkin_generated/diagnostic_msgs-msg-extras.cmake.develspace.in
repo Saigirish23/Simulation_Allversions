@@ -1,0 +1,2 @@
+set(diagnostic_msgs_MESSAGE_FILES "/home/b24me1066/ros1_noetic_ws/src/common_msgs/diagnostic_msgs/msg/DiagnosticArray.msg;/home/b24me1066/ros1_noetic_ws/src/common_msgs/diagnostic_msgs/msg/DiagnosticStatus.msg;/home/b24me1066/ros1_noetic_ws/src/common_msgs/diagnostic_msgs/msg/KeyValue.msg")
+set(diagnostic_msgs_SERVICE_FILES "/home/b24me1066/ros1_noetic_ws/src/common_msgs/diagnostic_msgs/srv/AddDiagnostics.srv;/home/b24me1066/ros1_noetic_ws/src/common_msgs/diagnostic_msgs/srv/SelfTest.srv")

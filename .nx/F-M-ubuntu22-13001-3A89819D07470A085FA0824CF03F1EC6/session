@@ -1,0 +1,10 @@
+Info: Slave server running with pid 1958.
+Info: Listening to slave connections on port 25001.
+Info: Starting NoMachine Monitor version '9.2.18'.
+Info: Loaded translation files for 'English'.
+1902 1902 2025-12-06 16:08:10 993.472 OsDetect: Setting os type to 'Ubuntu'.
+1902 1902 2025-12-06 16:08:10 993.497 Main: Creating a new connection monitor.
+1902 1975 2025-12-06 16:08:10 996.397 ClientSlaveThread: WARNING! Could not find options file '/home/b24me1066/.nx/M-ubuntu22-13001-BF88255CA3C819E31C4CDCAEDD4930E8/options'.
+1902 1975 2025-12-06 16:08:10 996.462 ClientSlaveThread: WARNING! Could not find options file '/home/b24me1066/.nx/M-ubuntu22-13001-6823E4F6396BBE3AB2DC5F81F408C853/options'.
+1902 1902 2025-12-06 16:08:11 505.458 MonitorService: Enabled drag and drop feature.
+Info: Server subscription reported as 'valid'.

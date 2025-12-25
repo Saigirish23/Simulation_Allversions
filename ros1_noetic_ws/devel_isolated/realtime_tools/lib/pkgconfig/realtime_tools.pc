@@ -1,0 +1,8 @@
+prefix=/home/b24me1066/ros1_noetic_ws/devel_isolated/realtime_tools
+
+Name: realtime_tools
+Description: Description of realtime_tools
+Version: 1.16.1
+Cflags: -I/home/b24me1066/ros1_noetic_ws/src/realtime_tools/include
+Libs: -L${prefix}/lib -lrealtime_tools
+Requires: roscpp

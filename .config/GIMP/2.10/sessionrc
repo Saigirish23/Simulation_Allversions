@@ -1,0 +1,46 @@
+# GIMP sessionrc
+# 
+# This file takes session-specific info (that is info, you want to keep
+# between two GIMP sessions).  You are not supposed to edit it manually, but
+# of course you can do.  The sessionrc will be entirely rewritten every time
+# you quit GIMP.  If this file isn't found, defaults are used.
+
+(session-info "toplevel"
+    (factory-entry "gimp-empty-image-window")
+    (position 0 27)
+    (size 640 480)
+    (open-on-exit))
+(session-info "toplevel"
+    (factory-entry "gimp-single-image-window")
+    (position 0 27)
+    (size 1512 893)
+    (open-on-exit))
+(session-info "toplevel"
+    (factory-entry "gimp-toolbox-color-dialog")
+    (position 0 0))
+(session-info "toplevel"
+    (factory-entry "gimp-file-export-dialog")
+    (position 0 84)
+    (size 948 643))
+(session-info "toplevel"
+    (factory-entry "gimp-preferences-dialog")
+    (position 0 432)
+    (size 796 450))
+(session-info "toplevel"
+    (factory-entry "gimp-toolbox-window")
+    (position 51 183)
+    (size 296 290)
+    (open-on-exit)
+    (gimp-toolbox))
+(session-info "toplevel"
+    (factory-entry "gimp-file-save-dialog")
+    (position 193 267)
+    (size 948 643))
+
+(hide-docks no)
+(single-window-mode no)
+(show-tabs yes)
+(tabs-position 0)
+(last-tip-shown 0)
+
+# end of sessionrc

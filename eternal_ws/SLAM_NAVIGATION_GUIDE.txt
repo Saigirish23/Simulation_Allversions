@@ -1,0 +1,182 @@
+================================================================================
+SLAM NAVIGATION QUICK START GUIDE
+================================================================================
+
+SETUP COMPLETE! Two cylinders (5cm radius) added to the world.
+
+LAUNCH COMMANDS:
+================================================================================
+
+Option 1: All-in-One Launch (Recommended)
+------------------------------------------
+cd /home/b24me1066/eternal_ws
+./launch_slam_nav.sh
+
+This will start:
+  ✓ Gazebo with empty world
+  ✓ SCUTTLE robot spawned
+  ✓ Two cylinder obstacles (5cm radius) at:
+      - Cylinder 1: x=2.0m, y=1.0m
+      - Cylinder 2: x=2.0m, y=-1.0m
+  ✓ SLAM Toolbox (online mapping)
+  ✓ Nav2 navigation stack
+  ✓ RViz2 for visualization
+
+
+Option 2: Step-by-Step Launch
+------------------------------------------
+Terminal 1 - Gazebo with obstacles:
+  cd /home/b24me1066/eternal_ws
+  source install/setup.bash
+  ros2 launch scuttle_gazebo_ros2 empty_world_launch.py
+
+Terminal 2 - SLAM + Navigation (wait 8 seconds after Terminal 1):
+  cd /home/b24me1066/eternal_ws
+  source install/setup.bash
+  ros2 launch scuttle_gazebo_ros2 slam_navigation.launch.py
+
+
+NAVIGATION INSTRUCTIONS:
+================================================================================
+
+1. Wait for RViz2 to open (~10 seconds)
+
+2. In RViz2, set the initial pose:
+   - Click "2D Pose Estimate" button (top toolbar)
+   - Click on the map where the robot is located
+   - Drag arrow to match robot's orientation
+   
+3. Start mapping by driving around:
+   Terminal 3 - Teleoperation:
+     ros2 run teleop_twist_keyboard teleop_twist_keyboard
+   
+   Keys:
+     i = forward
+     j = turn left
+     l = turn right
+     k = stop
+     , = backward
+   
+   Drive around to build the map. You'll see:
+   - Red laser scans in RViz
+   - Map appearing in real-time
+   - Two cylinder obstacles detected
+
+4. Send navigation goals:
+   - Click "Nav2 Goal" button (top toolbar)
+   - Click on the map where you want the robot to go
+   - Drag arrow to set desired final orientation
+   - Robot will plan path and navigate autonomously, avoiding cylinders
+
+5. Save the map (after mapping is complete):
+   Terminal 4:
+     cd /home/b24me1066/eternal_ws
+     ros2 run nav2_map_server map_saver_cli -f maps/scuttle_map
+   
+   This creates:
+     - maps/scuttle_map.yaml
+     - maps/scuttle_map.pgm
+
+
+TROUBLESHOOTING:
+================================================================================
+
+Issue: Cylinders not visible in Gazebo
+  Solution: Check Gazebo models downloaded
+    ros2 run gazebo_ros spawn_entity.py -database cylinder -entity test_cyl
+
+Issue: Robot not localizing
+  Solution: Set initial pose accurately in RViz using "2D Pose Estimate"
+
+Issue: SLAM Toolbox not publishing map
+  Solution: Check /scan topic is publishing
+    ros2 topic hz /scan
+
+Issue: Navigation not working
+  Solution: Ensure map is being built first (drive robot around manually)
+
+Issue: RViz2 shows no data
+  Solution: 
+    1. Check "Fixed Frame" is set to "map" (top left)
+    2. Add displays: Map, LaserScan, RobotModel, TF
+    3. Set use_sim_time=true: ros2 param set /rviz2 use_sim_time true
+
+
+VERIFY COMPONENTS:
+================================================================================
+
+Check all topics are publishing:
+  ros2 topic list
+
+Expected topics:
+  /scan              (LiDAR data)
+  /odom              (Odometry)
+  /map               (SLAM-generated map)
+  /cmd_vel           (Velocity commands)
+  /tf                (Transform tree)
+  /goal_pose         (Navigation goals)
+
+Check transforms:
+  ros2 run tf2_tools view_frames
+  evince frames.pdf
+
+Expected TF tree:
+  map → odom → base_footprint → base_link → lidar_link
+
+
+CUSTOMIZE CYLINDERS:
+================================================================================
+
+To change cylinder positions, edit:
+  /home/b24me1066/eternal_ws/src/scuttle_gazebo_ros2/launch/empty_world_launch.py
+
+Modify spawn_cylinder_1 and spawn_cylinder_2:
+  -x: X position (meters, forward)
+  -y: Y position (meters, left)
+  -z: Z position (meters, height - keep at 0.5 for 1m tall cylinder)
+
+Example positions:
+  Close together:     x=1.5, y=0.3 and x=1.5, y=-0.3
+  Far apart:          x=3.0, y=2.0 and x=3.0, y=-2.0
+  Create corridor:    x=2.0, y=0.5 and x=4.0, y=0.5
+
+After editing, rebuild:
+  cd /home/b24me1066/eternal_ws
+  colcon build --packages-select scuttle_gazebo_ros2 --symlink-install
+  source install/setup.bash
+
+
+DEMO WORKFLOW:
+================================================================================
+
+1. Launch: ./launch_slam_nav.sh
+2. Wait for RViz2 to open
+3. Set initial pose in RViz (2D Pose Estimate)
+4. Open teleop terminal: ros2 run teleop_twist_keyboard teleop_twist_keyboard
+5. Drive around to map the environment (30 seconds)
+6. Send navigation goal in RViz (Nav2 Goal button)
+7. Watch robot autonomously navigate around cylinders!
+8. Save map: ros2 run nav2_map_server map_saver_cli -f maps/scuttle_map
+
+
+PERFORMANCE TIPS:
+================================================================================
+
+- Keep linear velocity < 0.5 m/s for better SLAM accuracy
+- Drive in loops to close loop for better map consistency
+- Ensure good laser scan coverage (360° RPLiDAR should see cylinders)
+- If navigation fails, try setting a closer intermediate goal
+- Use "Clear Costmap" in RViz if robot thinks path is blocked
+
+
+NEXT STEPS:
+================================================================================
+
+✓ Cylinders added to world (5cm radius)
+✓ SLAM Toolbox configured for online mapping
+✓ Nav2 navigation stack ready
+✓ Launch scripts created
+
+Ready to test! Run: ./launch_slam_nav.sh
+
+================================================================================

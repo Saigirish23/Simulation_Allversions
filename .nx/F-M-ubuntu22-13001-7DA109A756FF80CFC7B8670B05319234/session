@@ -1,0 +1,9 @@
+Info: Slave server running with pid 12934.
+Info: Listening to slave connections on port 25001.
+Info: Starting NoMachine Monitor version '9.2.18'.
+Info: Loaded translation files for 'English'.
+12923 12923 2025-12-02 18:09:13 355.321 OsDetect: Setting os type to 'Ubuntu'.
+12923 12923 2025-12-02 18:09:13 355.349 Main: Creating a new connection monitor.
+12923 12923 2025-12-02 18:09:13 524.787 MonitorService: Enabled drag and drop feature.
+Info: Server subscription reported as 'valid'.
+12923 12961 2025-12-02 18:09:43 412.866 AudioIoPulseaudioServer: Failed to get devices list.
